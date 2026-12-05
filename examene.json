@@ -1,0 +1,58 @@
+{
+  "titlu": "Modulul 2 · Neuroștiințe și mișcare · Seria 2 · grupa 16",
+  "actualizat": "2026-12-06",
+  "nota": "Data, ora și sala se actualizează aici când se schimbă. data = null apare pe site ca „dată de confirmat”. confirmat = true doar când data, ora și locul sunt sigure.",
+  "examene": [
+    {
+      "id": "ospe-m2",
+      "subj": "ospe",
+      "materie": "OSPE · Farmacologie, Fiziologie, Histologie",
+      "tip": "Examen OSPE",
+      "format": "3 stații × 7 minute (21 de minute în total)",
+      "data": "2027-01-26",
+      "dataPana": "2027-01-28",
+      "ora": null,
+      "oraProbabila": "un interval din 08–12, 12–16 sau 16–20; ziua și ora fiecăruia: de confirmat",
+      "loc": "Histologie-Genetică (Clădirea Principală, et. 2), Biologie Celulară–Epidemiologie și Microbiologie (Clădirea Principală, et. 3)",
+      "confirmat": false,
+      "detalii": "Perioada 26–28.01.2027 e anunțată oficial (înștiințarea OSPE Modul II, Teams). Repartizarea pe zile și ore: de confirmat."
+    },
+    {
+      "id": "genetica-lp",
+      "subj": "genetica",
+      "materie": "Genetică",
+      "tip": "Examen de LP",
+      "format": "Oral",
+      "data": null,
+      "confirmat": false,
+      "detalii": "Pe parcurs: teste-surpriză grilă la începutul LP-urilor (contează la nota finală)."
+    },
+    {
+      "id": "anatopat-lp",
+      "subj": "anatopat",
+      "materie": "Anatomie patologică",
+      "tip": "Examen de LP",
+      "format": null,
+      "data": null,
+      "confirmat": false
+    },
+    {
+      "id": "fiziopat-lp",
+      "subj": "fiziopat",
+      "materie": "Fiziopatologie",
+      "tip": "Examen practic",
+      "format": null,
+      "data": null,
+      "confirmat": false
+    },
+    {
+      "id": "unix-m2",
+      "subj": "unix",
+      "materie": "Examenele UNIX (cursurile)",
+      "tip": "Grile",
+      "format": "Grile cu 5 variante, Full Match",
+      "data": null,
+      "confirmat": false
+    }
+  ]
+}

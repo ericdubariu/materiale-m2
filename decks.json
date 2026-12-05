@@ -1,0 +1,56 @@
+{
+ "subjects": {
+  "genetica": {
+   "name": "Genetică",
+   "color": "#2E9E5B"
+  },
+  "histo": {
+   "name": "Histologie",
+   "color": "#B0457A"
+  },
+  "farma": {
+   "name": "Farmacologie",
+   "color": "#A86A0C"
+  },
+  "fizio": {
+   "name": "Fiziologie",
+   "color": "#1F5FD1"
+  },
+  "anatopat": {
+   "name": "Anatomie patologică",
+   "color": "#A3213F"
+  },
+  "fiziopat": {
+   "name": "Fiziopatologie",
+   "color": "#6B3FC7"
+  }
+ },
+ "decks": [
+  {
+   "id": "genetica-lp01-anim",
+   "subj": "genetica",
+   "tip": "lp",
+   "modul": 2,
+   "title": "LP 1 · Cromozomii umani și erorile de diviziune",
+   "sub": "Cromozomii, elementele obligatorii și facultative, ciclul celular, mitoza, meioza · cum arată testul pe slide-urile 3–4, baza pe 5–10",
+   "slides": 36,
+   "path": "lp/genetica-lp01-anim/index.html",
+   "added": "2026-11-23",
+   "updated": "2026-12-06",
+   "ord": 10
+  },
+  {
+   "id": "genetica-lp02-anim",
+   "subj": "genetica",
+   "tip": "lp",
+   "modul": 2,
+   "title": "LP 2 · Tehnici de citogenetică și cariotipul uman normal",
+   "sub": "Preparatul, bandarea G, FISH, CGH, grupele A–G, indicațiile · cum arată testul pe slide-urile 3–4, baza pe 5–10",
+   "slides": 24,
+   "path": "lp/genetica-lp02-anim/index.html",
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "ord": 20
+  }
+ ]
+}
