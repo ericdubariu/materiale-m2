@@ -51,6 +51,19 @@
    "added": "2026-12-06",
    "updated": "2026-12-06",
    "ord": 20
+  },
+  {
+   "id": "genetica-test1-anim",
+   "subj": "genetica",
+   "tip": "lp",
+   "modul": 2,
+   "title": "Test 1 · LP 1–2 pe scurt",
+   "sub": "Tot LP 1 și LP 2 la nivelul grilelor: cromozomul, ciclul celular, mitoza, meioza, fecundarea, preparatul, bandarea G, FISH, CGH, grupele A–G, indicațiile + capcanele",
+   "slides": 32,
+   "path": "lp/genetica-test1-anim/index.html",
+   "added": "2026-12-07",
+   "updated": "2026-12-07",
+   "ord": 25
   }
  ]
 }
