@@ -64,6 +64,19 @@
    "added": "2026-12-07",
    "updated": "2026-12-07",
    "ord": 25
+  },
+  {
+   "id": "histo-lp01-anim",
+   "subj": "histo",
+   "tip": "lp",
+   "modul": 2,
+   "title": "LP 1 · Țesutul conjunctiv (III): cartilaj și os",
+   "sub": "Cartilaj hialin (HE, trahee), os compact uscat și șlefuit, os spongios (HE) · script OSPE + DD la fiecare lamă · conspect pentru caiet pe ultimul slide",
+   "slides": 29,
+   "path": "lp/histo-lp01-anim/index.html",
+   "added": "2026-12-08",
+   "updated": "2026-12-08",
+   "ord": 10
   }
  ]
 }
