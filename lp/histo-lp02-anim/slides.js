@@ -324,7 +324,7 @@ export const SLIDES = [
   {
     scene: 'atlas', sceneOpts: { img: 'astro2', W: 1600, H: 916, marks: [
       { x: 482, y: 354, rx: 95, lab: 'corp mic + prelungiri scurte, groase', ly: 240 },
-      { x: 799, y: 371, rx: 85, lab: 'astrocit protoplasmatic', ly: 262 },
+      { x: 799, y: 371, rx: 85, lab: 'astrocit protoplasmatic' },
       { x: 585, y: 575, rx: 95, lab: 'astrocit protoplasmatic', ly: 692 },
     ] },
     kick: 'Lama 3 · Pe lama reală · Ob. mare', title: 'La ob. mare: corp mic, prelungiri scurte și groase',
