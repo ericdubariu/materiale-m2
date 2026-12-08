@@ -90,6 +90,19 @@
    "added": "2026-12-08",
    "updated": "2026-12-08",
    "ord": 30
+  },
+  {
+   "id": "histo-lp02-anim",
+   "subj": "histo",
+   "tip": "lp",
+   "modul": 2,
+   "title": "LP 2 · Țesutul nervos: neuronul piramidal și astrocitul",
+   "sub": "Neuron piramidal (HE și impregnație Golgi), astrocit protoplasmatic (impregnație argentică) · script OSPE + DD la fiecare lamă · conspect pentru caiet pe ultimul slide",
+   "slides": 28,
+   "path": "lp/histo-lp02-anim/index.html",
+   "added": "2026-12-08",
+   "updated": "2026-12-08",
+   "ord": 20
   }
  ]
 }

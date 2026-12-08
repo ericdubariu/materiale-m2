@@ -177,7 +177,7 @@ function ospe() {
   const segs = [[0, 1, '#6d6178'], [1, 1.5, '#e07bb0'], [1.5, 3, '#c2558c'], [3, 3.75, '#9a2f66'], [3.75, 4, '#ff9fd0'], [4, 7, '#4a3d58']];
   const ang = (m) => -Math.PI / 2 + (m / 7) * Math.PI * 2;
   const clk = (m, out) => [C0[0] + Math.cos(ang(m)) * (R + out), C0[1] + Math.sin(ang(m)) * (R + out)];
-  const pil = [[330, 150], [500, 210], [670, 270]]; const tA = [0.5, 1.25, 2.4, 3.4];
+  const pil = [[330, 90], [500, 300], [670, 140]]; const tA = [0.5, 1.25, 2.4, 3.4];
   return {
     home: HOME, cams: [cam(500, 700, 1.25), cam(500, 690, 1.25), cam(500, 680, 1.25)], anchors: pil.map(([x, h]) => [x, 900 - h - 30]),
     labels: [lbl(clk(0, 50), '0:00 · 7 min'), lbl(clk(0.5, 70), '1 min: citești'), lbl(clk(2.4, 90), 'scriptul: 2–3 min'), lbl(clk(6, 80), '6:00 · „mai e 1 minut”')],
