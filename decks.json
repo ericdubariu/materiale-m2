@@ -103,6 +103,19 @@
    "added": "2026-12-08",
    "updated": "2026-12-08",
    "ord": 20
+  },
+  {
+   "id": "genetica-lp04-anim",
+   "subj": "genetica",
+   "tip": "lp",
+   "modul": 2,
+   "title": "LP 4 · Anomaliile cromozomiale structurale",
+   "sub": "Echilibrate vs. neechilibrate, deleții, inel, duplicații, inversii, izocromozom, translocații reciproce și robertsoniene (purtătorul 14/21), Cri du chat, Wolf-Hirschhorn, Prader-Willi, Angelman, Williams, DiGeorge, cancerul · cum arată testul pe slide-urile 3–4, baza pe 5–10",
+   "slides": 29,
+   "path": "lp/genetica-lp04-anim/index.html",
+   "added": "2026-12-09",
+   "updated": "2026-12-09",
+   "ord": 31
   }
  ]
 }

@@ -14,7 +14,10 @@ Completează `tools/BRIEF_deck.md` (regulile comune) și skill-ul `materiale-ani
 |---|---|---|
 | 1 | cartea 1 pag. 7–10, 15–18, 31–32 + caiet 3–16 | `genetica-lp01-anim` (36 sl.) |
 | 2 | cartea 1 pag. 33, 39–40 + caiet 17–32 | `genetica-lp02-anim` (24 sl.) |
-| 3 | probabil caiet 33–42 (Mutațiile de număr), de confirmat | `genetica-lp03-anim` |
+| 3 | caiet 33–42 (Mutațiile de număr) + cartea 1 cap. IV–V | `genetica-lp03-anim` (30 sl.) |
+| 4 | PRESUPUS: caiet 43–50 (Anomalii structurale) + cartea 1 cap. VI pag. 58–78, de confirmat după LP 4 (15.12) | `genetica-lp04-anim` (29 sl.) |
+| 5 | presupus: capitolul următor din caiet (Tehnici de diagnostic molecular p52, eventual Arborele genealogic p60) | `genetica-lp05-anim` (de făcut) |
+| 6 | presupus: ce rămâne (Ereditatea monogenică p64, ABO și Rh p74 …) | `genetica-lp06-anim` (de făcut) |
 
 ## Cum se dă
 - Test-surpriză la începutul LP-ului: foaie tipărită, 9 grile, 4 variante (A–D), 1–2 corecte, ~10 min, totul sau nimic, V1/V2.
@@ -24,5 +27,6 @@ Completează `tools/BRIEF_deck.md` (regulile comune) și skill-ul `materiale-ani
 1. Coperta. 2. Harta (scena `guide2`). 3. „Așa arată testul” (scena `testFmt`) + 4. capcanele din grile (tabel). 5–10. „Test-surpriză · baza”. Apoi tot LP-ul, pe părți, cu „La oral spui așa”. La final: Capcane + Recapitulare. Fără autoteste. Eric vrea materia „nu prea în detaliu”: tot ce e în pagini, scurt.
 
 ## Motorul și kitul
+- `sF.js` (din LP 4): cromozomi „pe segmente” cu litere ca schemele din caiet (`TILES` + scena `tiles`), scene animate prin morfare între stări (`delAnim`, `ringAnim`, `invAnim`, `isoAnim`, `rcpAnim`, `robAnim`), `pwas` (Prader-Willi / Angelman), `rob1421`, `brkTab`, `cover4`.
 - `gk.js` (cromozomi, celule, fus), `sA.js` (anatomia cromozomului, tipuri, cariotip), `sD.js` (scenele din 06.12: `guide2`, `testFmt`, `fragile`, `criteria`, `bandGen`, `cytoMap`, `prep`, `gband`, `lists`, `fish`, `cgh`, `groups`, `bandTypes`, `kflow`, `cover2`, `recap2`). `sD.js` e identic în LP 1 și LP 2: o schimbare se copiază în ambele.
 - Verificare: `python3 tools/check_deck.py lp/<id> --src <sursa.txt> [--sheet out.png] [--only 3,4]`.
