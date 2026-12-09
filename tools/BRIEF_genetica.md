@@ -16,8 +16,9 @@ Completează `tools/BRIEF_deck.md` (regulile comune) și skill-ul `materiale-ani
 | 2 | cartea 1 pag. 33, 39–40 + caiet 17–32 | `genetica-lp02-anim` (24 sl.) |
 | 3 | caiet 33–42 (Mutațiile de număr) + cartea 1 cap. IV–V | `genetica-lp03-anim` (30 sl.) |
 | 4 | PRESUPUS: caiet 43–50 (Anomalii structurale) + cartea 1 cap. VI pag. 58–78, de confirmat după LP 4 (15.12) | `genetica-lp04-anim` (29 sl.) |
-| 5 | presupus: capitolul următor din caiet (Tehnici de diagnostic molecular p52, eventual Arborele genealogic p60) | `genetica-lp05-anim` (de făcut) |
-| 6 | presupus: ce rămâne (Ereditatea monogenică p64, ABO și Rh p74 …) | `genetica-lp06-anim` (de făcut) |
+| 5 | presupus: capitolul următor din caiet (Tehnici de diagnostic molecular p52, eventual Arborele genealogic p60) | `genetica-lp05-anim` (23 sl., făcut 9.12 pe capitolul presupus: caiet 52–58 + cartea 1 pag. 130–144) |
+| 6 | presupus: ce rămâne (Ereditatea monogenică p64, ABO și Rh p74 …) | `genetica-lp06-anim` (27 sl., făcut 9.12 pe capitolul presupus: caiet 59–78 arbore + ereditate + ABO/Rh, cartea 1 cap. IX–X) |
+| recap | LP 1–6 pentru oral | `genetica-recap-anim` (16 sl.; trimite la slide-urile deck-urilor: dacă se schimbă numerotarea unui deck, se actualizează) |
 
 ## Cum se dă
 - Test-surpriză la începutul LP-ului: foaie tipărită, 9 grile, 4 variante (A–D), 1–2 corecte, ~10 min, totul sau nimic, V1/V2.

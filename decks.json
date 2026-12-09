@@ -129,6 +129,32 @@
    "added": "2026-12-09",
    "updated": "2026-12-09",
    "ord": 32
+  },
+  {
+   "id": "genetica-lp06-anim",
+   "subj": "genetica",
+   "tip": "lp",
+   "modul": 2,
+   "title": "LP 6 · Arborele genealogic, ereditatea monogenică, ABO și Rh",
+   "sub": "Ancheta și simbolurile, AD, AR, XD, XR, legată de Y, Punnett și tabelele de segregare, Hardy-Weinberg, ABO (H, Bombay, secretor), paternitatea, Rh și boala hemolitică · exercițiile din caiet rezolvate",
+   "slides": 27,
+   "path": "lp/genetica-lp06-anim/index.html",
+   "added": "2026-12-09",
+   "updated": "2026-12-09",
+   "ord": 33
+  },
+  {
+   "id": "genetica-recap-anim",
+   "subj": "genetica",
+   "tip": "lp",
+   "modul": 2,
+   "title": "Recapitulare LP 1–6 pentru oral",
+   "sub": "Pe fiecare LP: subiectele de oral și ce spui, cu trimitere la slide-urile din deck-ul LP-ului; capcanele din toate LP-urile; schema unui răspuns bun",
+   "slides": 16,
+   "path": "lp/genetica-recap-anim/index.html",
+   "added": "2026-12-09",
+   "updated": "2026-12-09",
+   "ord": 34
   }
  ]
 }
