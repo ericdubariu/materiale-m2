@@ -181,6 +181,19 @@
    "added": "2026-12-10",
    "updated": "2026-12-10",
    "ord": 10
+  },
+  {
+   "id": "fizio-lp02-anim",
+   "subj": "fizio",
+   "tip": "lp",
+   "modul": 2,
+   "title": "LP 2 · Analizatorul vizual și electrooculografia",
+   "sub": "globul ocular, sistemul optic, acomodarea, viciile de refracție și cataracta, bancul optic, optotipul, Purkinje-Sanson, reflexul pupilar, pata oarbă, câmpul vizual, iluziile, sacadele și EOG cu BIOPAC · tema OSPE 5 · recapitulare la final (sl. 28–33)",
+   "slides": 33,
+   "path": "lp/fizio-lp02-anim/index.html",
+   "added": "2026-12-10",
+   "updated": "2026-12-10",
+   "ord": 20
   }
  ]
 }
