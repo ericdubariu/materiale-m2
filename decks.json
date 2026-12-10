@@ -155,6 +155,19 @@
    "added": "2026-12-09",
    "updated": "2026-12-09",
    "ord": 34
+  },
+  {
+   "id": "fizio-lp01-anim",
+   "subj": "fizio",
+   "tip": "lp",
+   "modul": 2,
+   "title": "LP 1 · Reflexele și timpul de reacție",
+   "sub": "arcul reflex, reflexele osteotendinoase și cutanate, semnul Babinski, reflexograma achileană și tiroida, timpul de reacție · teme OSPE 3 și 4 · recapitulare la final (sl. 23–28)",
+   "slides": 28,
+   "path": "lp/fizio-lp01-anim/index.html",
+   "added": "2026-12-10",
+   "updated": "2026-12-10",
+   "ord": 10
   }
  ]
 }
