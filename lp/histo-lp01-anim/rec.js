@@ -29,7 +29,7 @@ export function recLama({ spec }) {
   });
   const H = y;
   const s0 = Math.min(WELL[0] / WW, WELL[1] / H);
-  const camRow = (r) => { const s = Math.min(WELL[0] / (WW + 70), WELL[1] / (r.h + GAP * 1.6)); return { x: WW / 2, y: r.y + r.h / 2 - GAP * 0.28, z: s / s0 }; };
+  const camRow = (r) => { const s = Math.min(WELL[0] / (WW + 70), WELL[1] / (r.h + GAP * (r.h / WW > 0.75 ? 2.6 : 1.6))); return { x: WW / 2, y: r.y + r.h / 2 - GAP * 0.28, z: s / s0 }; };
   const nP = Math.max(...rows.flatMap((r) => r.pts)) + 1;
   const rowOf = Array.from({ length: nP }, (_, i) => rows.findIndex((r) => r.pts.includes(i)));
   rows.forEach((r) => { r.M = r.lit == null ? [] : r.ims.flatMap((p) => (p.marks || []).map((m) => ({ ...m, x: p.x + m.x * p.s, y: r.y + m.y * p.s, rx: m.rx * p.s, ry: (m.ry ?? m.rx) * p.s, lx: m.lx != null ? p.x + m.lx * p.s : null, ly: m.ly != null ? r.y + m.ly * p.s : null }))); });

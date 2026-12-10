@@ -152,7 +152,7 @@ export const SLIDES = [
         ['Klinefelter 47,XXY', '85% omogen; înalt, ginecomastie, azoospermie; !!principala cauză de infertilitate masculină!! (' + DECK(3, '27') + ')'],
         ['XYY', 'intelect normal; acnee nodulochistică; dificultăți de vorbire (' + DECK(3, '26') + ')'],
         ['Regula heterozomilor', 'mai ușoare decât autozomalele; cu cât mai mulți X, cu atât DI și dismorfismul mai mari (' + DECK(3, '10, 24') + ')'],
-        ['Originea paternă', 'monosomia X peste 50%, XYY 100%, XXY 60%; celelalte trisomii mai ales materne (' + DECK(3, '29') + ')'],
+        ['Originea paternă', 'monosomia X peste 50%, XYY 100%, XXY 60%; celelalte trisomii mai ales materne (' + DECK(3, '32') + ')'],
       ],
     },
   },

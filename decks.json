@@ -32,11 +32,11 @@
    "tip": "lp",
    "modul": 2,
    "title": "LP 1 · Cromozomii umani și erorile de diviziune",
-   "sub": "Cromozomii, elementele obligatorii și facultative, ciclul celular, mitoza, meioza · cum arată testul pe slide-urile 3–4, baza pe 5–10",
-   "slides": 36,
+   "sub": "Cromozomii, elementele obligatorii și facultative, ciclul celular, mitoza, meioza · cum arată testul pe slide-urile 3–4, baza pe 5–10 · recapitularea pe sl. 35–39",
+   "slides": 39,
    "path": "lp/genetica-lp01-anim/index.html",
    "added": "2026-11-23",
-   "updated": "2026-12-06",
+   "updated": "2026-12-10",
    "ord": 10
   },
   {
@@ -45,11 +45,11 @@
    "tip": "lp",
    "modul": 2,
    "title": "LP 2 · Tehnici de citogenetică și cariotipul uman normal",
-   "sub": "Preparatul, bandarea G, FISH, CGH, grupele A–G, indicațiile · cum arată testul pe slide-urile 3–4, baza pe 5–10",
-   "slides": 24,
+   "sub": "Preparatul, bandarea G, FISH, CGH, grupele A–G, indicațiile · cum arată testul pe slide-urile 3–4, baza pe 5–10 · recapitularea pe sl. 23–27",
+   "slides": 27,
    "path": "lp/genetica-lp02-anim/index.html",
    "added": "2026-12-06",
-   "updated": "2026-12-06",
+   "updated": "2026-12-10",
    "ord": 20
   },
   {
@@ -71,11 +71,11 @@
    "tip": "lp",
    "modul": 2,
    "title": "LP 1 · Țesutul conjunctiv (III): cartilaj și os",
-   "sub": "Cartilaj hialin (HE, trahee), os compact uscat și șlefuit, os spongios (HE) · script OSPE + DD la fiecare lamă · conspect pentru caiet pe ultimul slide",
-   "slides": 29,
+   "sub": "Cartilaj hialin (HE, trahee), os compact uscat și șlefuit, os spongios (HE) · script OSPE + DD la fiecare lamă · recapitularea pe sl. 28–33 (conspectul pe ultimul)",
+   "slides": 33,
    "path": "lp/histo-lp01-anim/index.html",
    "added": "2026-12-08",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "ord": 10
   },
   {
@@ -84,11 +84,11 @@
    "tip": "lp",
    "modul": 2,
    "title": "LP 3 · Mutațiile de număr ale cromozomilor",
-   "sub": "Aneuploidii și poliploidii, omogen vs. mozaic, Down, Patau, Edwards, translocația robertsoniană, Turner, triplo X, Klinefelter, XYY, exercițiile din caiet · cum arată testul pe slide-urile 3–4, baza pe 5–10",
-   "slides": 30,
+   "sub": "Aneuploidii și poliploidii, omogen vs. mozaic, Down, Patau, Edwards, translocația robertsoniană, Turner, triplo X, Klinefelter, XYY, exercițiile din caiet · cum arată testul pe slide-urile 3–4, baza pe 5–10 · recapitularea pe sl. 29–33",
+   "slides": 33,
    "path": "lp/genetica-lp03-anim/index.html",
    "added": "2026-12-08",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "ord": 30
   },
   {
@@ -97,11 +97,11 @@
    "tip": "lp",
    "modul": 2,
    "title": "LP 2 · Țesutul nervos: neuronul piramidal și astrocitul",
-   "sub": "Neuron piramidal (HE și impregnație Golgi), astrocit protoplasmatic (impregnație argentică) · script OSPE + DD la fiecare lamă · conspect pentru caiet pe ultimul slide",
-   "slides": 28,
+   "sub": "Neuron piramidal (HE și impregnație Golgi), astrocit protoplasmatic (impregnație argentică) · script OSPE + DD la fiecare lamă · recapitularea pe sl. 27–32 (conspectul pe ultimul)",
+   "slides": 32,
    "path": "lp/histo-lp02-anim/index.html",
    "added": "2026-12-08",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "ord": 20
   },
   {
@@ -110,11 +110,11 @@
    "tip": "lp",
    "modul": 2,
    "title": "LP 4 · Anomaliile cromozomiale structurale",
-   "sub": "Echilibrate vs. neechilibrate, deleții, inel, duplicații, inversii, izocromozom, translocații reciproce și robertsoniene (purtătorul 14/21), Cri du chat, Wolf-Hirschhorn, Prader-Willi, Angelman, Williams, DiGeorge, cancerul · cum arată testul pe slide-urile 3–4, baza pe 5–10",
-   "slides": 29,
+   "sub": "Echilibrate vs. neechilibrate, deleții, inel, duplicații, inversii, izocromozom, translocații reciproce și robertsoniene (purtătorul 14/21), Cri du chat, Wolf-Hirschhorn, Prader-Willi, Angelman, Williams, DiGeorge, cancerul · cum arată testul pe slide-urile 3–4, baza pe 5–10 · recapitularea pe sl. 29–33",
+   "slides": 33,
    "path": "lp/genetica-lp04-anim/index.html",
    "added": "2026-12-09",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "ord": 31
   },
   {
@@ -123,11 +123,11 @@
    "tip": "lp",
    "modul": 2,
    "title": "LP 5 · Tehnici de diagnostic molecular",
-   "sub": "Extracția ADN și puritatea (A260/A280), PCR pas cu pas, multiplex, PCR-RFLP, ARMS-PCR, real-time, citirea gelului, secvențierea Sanger, Southern, ASO, microarray, RFLP, linkage · cum arată testul pe slide-urile 3–4, baza pe 5–10",
-   "slides": 23,
+   "sub": "Extracția ADN și puritatea (A260/A280), PCR pas cu pas, multiplex, PCR-RFLP, ARMS-PCR, real-time, citirea gelului, secvențierea Sanger, Southern, ASO, microarray, RFLP, linkage · cum arată testul pe slide-urile 3–4, baza pe 5–10 · recapitularea pe sl. 23–27",
+   "slides": 27,
    "path": "lp/genetica-lp05-anim/index.html",
    "added": "2026-12-09",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "ord": 32
   },
   {
@@ -136,11 +136,11 @@
    "tip": "lp",
    "modul": 2,
    "title": "LP 6 · Arborele genealogic, ereditatea monogenică, ABO și Rh",
-   "sub": "Ancheta și simbolurile, AD, AR, XD, XR, legată de Y, Punnett și tabelele de segregare, Hardy-Weinberg, ABO (H, Bombay, secretor), paternitatea, Rh și boala hemolitică · exercițiile din caiet rezolvate",
-   "slides": 27,
+   "sub": "Ancheta și simbolurile, AD, AR, XD, XR, legată de Y, Punnett și tabelele de segregare, Hardy-Weinberg, ABO (H, Bombay, secretor), paternitatea, Rh și boala hemolitică · exercițiile din caiet rezolvate · recapitularea pe sl. 27–31",
+   "slides": 31,
    "path": "lp/genetica-lp06-anim/index.html",
    "added": "2026-12-09",
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "ord": 33
   },
   {

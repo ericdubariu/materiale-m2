@@ -554,3 +554,38 @@ export const SLIDES = [
     },
   },
 ];
+
+// ================= SECȚIUNEA DE RECAPITULARE (adăugată 10.12.2026) =================
+// Din ea înveți singur în zilele de recap din calendar (linkul duce direct la primul ei slide).
+// Start → cele 2 slide-uri de oral ale LP-ului (copiate din genetica-recap-anim) → capcanele → tot LP-ul pe o pagină.
+import { ORAL, GLOS_ADD, TERMS_ADD } from './rec_oral.js';
+{
+  const N = 1;
+  const iEnd = SLIDES.findIndex((s) => s.kick === 'Capcane' || s.kick === 'Recapitulare');
+  const recScene = SLIDES[SLIDES.length - 1].scene;
+  const hasCap = SLIDES[iEnd].kick === 'Capcane';
+  const capT = SLIDES.find((s) => /^Așa arată testul · capcanele/.test(s.kick));
+  const START = {
+    scene: recScene, anim: false, spec: 'Static: desenul de pe copertă, fără badge-uri.',
+    kick: `Recapitulare · LP ${N} · Start`, title: `Recapitularea LP ${N}: ce spui la oral și unde se greșește la grile`,
+    hud: [],
+    points: [
+      { h: 'Subiectele de oral', d: ['2 slide-uri: subiectul și ce spui, cu voce tare', 'în paranteză: slide-ul din LP unde e explicat'] },
+      { h: 'Capcanele', d: ['!!perechile care se confundă!! la grilă și la oral'] },
+      { h: 'Tot LP-ul pe o pagină', d: ['ultimul slide: schema întregului LP'] },
+    ],
+  };
+  const CAP = hasCap ? [] : [{ ...capT, kick: 'Recapitulare · Capcanele din grile' }];
+  const REC = [START, ...ORAL.map((s) => ({ ...s, scene: recScene })), ...CAP];
+  // trimiterile din slide-urile de oral sunt în numerotarea veche: tot ce e de la iEnd+1 încolo se decalează
+  const shift = (t) => (typeof t === 'string' ? t.replace(/sl\. ([\d–, ]+)/g, (m, g) => 'sl. ' + g.replace(/\d+/g, (x) => (+x > iEnd ? +x + REC.length : +x))) : t);
+  ORAL.length && REC.slice(1, 1 + ORAL.length).forEach((s) => { if (s.table) s.table = { ...s.table, rows: s.table.rows.map((r) => r.map(shift)) }; });
+  SLIDES.splice(iEnd, 0, ...REC);
+  SLIDES.slice(iEnd + REC.length).forEach((s) => { s.kick = 'Recapitulare · ' + (s.kick === 'Capcane' ? 'Capcane' : 'Tot LP-ul pe o pagină'); });
+  const last = SLIDES.length;
+  START.hud = [`secțiunea de recapitulare · sl. ${iEnd + 1}–${last}`];
+  START.xtra = `Cum o folosești (~${(last - iEnd) * 4} min): citești subiectul, acoperi răspunsul, îl spui cu voce tare, apoi verifici. Înainte de un test-surpriză din LP ${N}: și baza testului, sl. 5–10. Formatul oralului nu e încă anunțat; e presupus un oral pe subiecte din LP-uri.`;
+}
+for (const g of GLOS_ADD) if (!GLOS.some((x) => x[0] === g[0])) GLOS.push(g);
+for (const t of TERMS_ADD) if (!TERMS.some((x) => x[0] === t[0])) TERMS.push(t);
+if (!GLOS.some((x) => x[0] === 'min')) GLOS.push(['min', 'minute']);

@@ -388,3 +388,78 @@ const INS = {
   asMare: [P('z_astro2_0', 'Corp foarte mic'), P('z_astro2_1', 'Foarte multe prelungiri'), P('z_astro2_2', 'Prelungiri scurte, groase'), P('z_astro3_0', 'Asperități pe lamă')],
 };
 SLIDES.forEach((s) => { if (INS[s.scene]) s.insets = INS[s.scene]; });
+
+// ================= SECȚIUNEA DE RECAPITULARE (adăugată 10.12.2026) =================
+// Din ea înveți singur în zilele de recap din calendar (linkul duce direct la primul ei slide).
+// Pozele și cercurile vin din slide-urile atlas de mai sus; textul e condensat din slide-urile ob. mic / ob. mare / DD / script.
+const AT = Object.fromEntries(SLIDES.filter((s) => s.scene === 'atlas').map((s) => [s.sceneOpts.img, s.sceneOpts]));
+const ph = (img, cap, noMarks) => ({ ...AT[img], img, cap, marks: noMarks ? [] : AT[img].marks });
+const nr = (f) => SLIDES.findIndex(f) + 1;
+const scr = (f) => nr((s) => s.scene === 'script' && s.sceneOpts.f === f);
+// rândurile scenei recLama: ob. mic (punctele 0–1), fiecare poză de ob. mare pe rândul ei, apoi DD
+const stat = (mic, mare, dd) => {
+  const rows = [{ ims: [mic], pts: [0, 1], lit: 1 }];
+  mare.forEach((m, k) => rows.push({ ims: [m], pts: [2 + k], lit: 2 + k }));
+  rows.push({ ims: dd, pts: [2 + mare.length] });
+  return { rows, phases: ['Recunoașterea · 1 p', 'Descrierea · ob. mic', ...mare.map(() => 'Descrierea · ob. mare'), 'DD · 2 p'] };
+};
+const REC = [
+  {
+    scene: 'ospe', kick: 'Recapitulare · LP 2 · Start', title: 'Recapitularea LP 2: trei stații, în ordinea fișei',
+    hud: ['secțiunea de recapitulare'], anim: false, spec: 'Ceasul stației de 7 min, fix; faza punctului se aprinde (recunoaștere → descriere → DD).',
+    points: [
+      { h: 'Lama + colorația · 1 p, eliminatoriu', d: ['prima frază: !!celula + organul + colorația!! (HE sau impregnație argentică)', 'pe slide-ul fiecărei lame vezi întâi poza de la ob. mic, fără cercuri'] },
+      { h: 'Descrierea · max 6 p', d: ['ob. mic (unde e celula), apoi ob. mare (pericarionul, nucleul, prelungirile)', 'cercurile se aprind pe poza reală, în ordinea în care le spui'] },
+      { h: 'DD · 2 p', d: ['!!o singură altă lamă!!: 1 asemănare + 3 diferențe', 'jos, cele două poze față în față'] },
+    ],
+    xtra: '',
+    beatDur: 6,
+  },
+  {
+    scene: 'recLama', kick: 'Recapitulare · Lama 1 · Neuron piramidal · HE', title: 'Stația pe scurt: neuronul piramidal HE',
+    hud: [], anim: false, spec: 'Pozele reale, fixe: scoarța cu meningele la ob. mic, neuronii piramidali HE la ob. mare, apoi HE față în față cu Golgi; camera trece pe rândul punctului, cercurile de pe atlas se aprind la descriere.',
+    sceneOpts: stat(ph('scoarta', 'ob. mic · HE · scoarța cerebrală'), [ph('hepir', 'ob. mare · neuroni piramidali HE')], [ph('hepir', 'lama ta: neuron piramidal HE', 1), ph('ag1', 'DD: neuron piramidal Golgi', 1)]),
+    points: [
+      { h: 'Lama + colorația', d: ['scoarța cerebrală, colorație !!HE!!: !!neuronul piramidal!!'] },
+      { h: 'Ob. mic', d: ['la suprafață, **meningele**: arahnoida și pia mater', 'dedesubt, **scoarța cerebrală**, cu celulele piramidale'] },
+      { h: 'Ob. mare', d: ['pericarion **triunghiular**, citoplasmă **eozinofilă**, nucleu **rotund**', 'dendrite din vârfuri, **un axon** din mijlocul bazei; !!vârful spre suprafața scoarței!!'] },
+      { h: 'DD: neuronul piramidal Golgi', d: ['asemănare: aceeași celulă, cu pericarion triunghiular', 'citoplasmă eozinofilă vs. **neagră** · nucleu rotund, vizibil vs. celula toată neagră · prelungiri necolorate vs. !!negre, ca și celula!!'] },
+    ],
+    beatDur: 8,
+  },
+  {
+    scene: 'recLama', kick: 'Recapitulare · Lama 2 · Neuron piramidal · Golgi', title: 'Stația pe scurt: neuronul piramidal Golgi',
+    hud: [], anim: false, spec: 'Pozele reale, fixe: neuroni negri, triunghiulari, la ob. mic, un neuron întreg la ob. mare, apoi Golgi față în față cu astrocitul; camera trece pe rândul punctului.',
+    sceneOpts: stat(ph('ag1', 'ob. mic · impregnație argentică'), [ph('golgi', 'ob. mare · un neuron piramidal întreg')], [ph('ag1', 'lama ta: neuron piramidal Golgi', 1), ph('astro', 'DD: astrocit protoplasmatic', 1)]),
+    points: [
+      { h: 'Lama + colorația', d: ['scoarța cerebrală, !!impregnație argentică (Golgi)!!: !!neuronul piramidal!!'] },
+      { h: 'Ob. mic', d: ['celula **și prelungirile ei** colorate în **negru**', 'celule triunghiulare, cu **vârful spre suprafața scoarței**'] },
+      { h: 'Ob. mare', d: ['pericarion **triunghiular**; **dendrite** bogat ramificate din vârfuri: arborele dendritic', 'din mijlocul bazei: !!un singur axon!!'] },
+      { h: 'DD: astrocitul protoplasmatic', d: ['asemănare: celule **negre**, cu prelungiri, tot în impregnație argentică', 'pericarion mare, triunghiular vs. !!corp foarte mic!! · dendrite + un axon vs. foarte multe prelungiri scurte, groase · vârful spre suprafață vs. în jurul neuronilor'] },
+    ],
+    beatDur: 8,
+  },
+  {
+    scene: 'recLama', kick: 'Recapitulare · Lama 3 · Astrocit · argint', title: 'Stația pe scurt: astrocitul',
+    hud: [], anim: false, spec: 'Pozele reale, fixe: steluțe negre la ob. mic, astrocitul și asperitățile la ob. mare, apoi astrocitul față în față cu neuronul piramidal Golgi; camera trece pe rândul punctului.',
+    sceneOpts: stat(ph('astro', 'ob. mic · impregnație argentică'), [ph('astro2', 'ob. mare · corp mic, prelungiri scurte'), ph('astro3', 'ob. mare · asperitățile')], [ph('astro', 'lama ta: astrocit protoplasmatic', 1), ph('ag1', 'DD: neuron piramidal Golgi', 1)]),
+    points: [
+      { h: 'Lama + colorația', d: ['!!astrocit protoplasmatic!!, scoarța cerebrală, **impregnație argentică (Golgi)**'] },
+      { h: 'Ob. mic', d: ['celule **negre** (impregnație cu săruri de argint)', 'le cauți **în jurul neuronilor piramidali**'] },
+      { h: 'Ob. mare · astrocitul', d: ['**corp foarte mic**, !!foarte multe prelungiri scurte, groase!!, bogat ramificate: o stea de mare', 'îl găsești în **substanța cenușie**'] },
+      { h: 'Ob. mare · prelungirile', d: ['uneori, pe suprafața prelungirilor: **asperități**'] },
+      { h: 'DD: neuronul piramidal Golgi', d: ['asemănare: celule negre, cu prelungiri, tot în argint', 'corp foarte mic vs. **pericarion mare, triunghiular** · multe prelungiri scurte, groase vs. dendrite + !!un singur axon!! · în jurul neuronilor vs. vârful spre suprafață'] },
+    ],
+    beatDur: 8,
+  },
+];
+const atRecap = SLIDES.findIndex((s) => s.scene === 'recap');
+SLIDES.splice(atRecap, 0, ...REC);
+SLIDES[atRecap + REC.length].kick = 'Recapitulare · Toate lamele + capcane';
+{
+  const r0 = SLIDES[atRecap], last = SLIDES.length;
+  r0.hud = [`secțiunea de recapitulare · sl. ${atRecap + 1}–${last}`];
+  r0.xtra = `Cum o folosești (~25 min): pe fiecare lamă citești stația pe scurt, apoi spui scriptul cu voce tare, cu cronometrul. Unde te încurci: scriptul complet e pe sl. ${scr('he')}, ${scr('ag')}, ${scr('as')}; pozele încercuite, pe slide-urile „Pe lama reală”. La final: tabelul cu capcanele (sl. ${atRecap + REC.length + 1}) și conspectul (sl. ${last}).`;
+  REC.slice(1).forEach((s, k) => { s.hud = [`scriptul complet: sl. ${scr(['he', 'ag', 'as'][k])}`]; });
+}
+GLOS.push(['sl.', 'slide-ul'], ['min', 'minute'], ['vs.', 'față de (versus)']);
