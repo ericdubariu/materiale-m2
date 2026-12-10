@@ -220,6 +220,19 @@
    "added": "2026-12-10",
    "updated": "2026-12-10",
    "ord": 30
+  },
+  {
+   "id": "fizio-lp04-anim",
+   "subj": "fizio",
+   "tip": "lp",
+   "modul": 2,
+   "title": "LP 4 · Electromiografia, conducerea nervoasă și preparatul neuromuscular",
+   "sub": "electromiografia și cele trei trasee + ritmul Piper, neuropatia vs miopatia, viteza de conducere nervoasă pe nervul ulnar, secusa, sumația, tetanosul și oboseala · temele OSPE 1, 2 și 9 · recapitulare la final (sl. 31–37)",
+   "slides": 37,
+   "path": "lp/fizio-lp04-anim/index.html",
+   "added": "2026-12-10",
+   "updated": "2026-12-10",
+   "ord": 40
   }
  ]
 }
