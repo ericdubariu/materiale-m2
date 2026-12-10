@@ -3,6 +3,7 @@ import {
   OUT, HE, clamp, lerp, ease, srand, rr, blob, spindle, paint, bb, glowRing, bundle, wavy, field, arrow,
 } from './kit2d.js';
 import { atlas, mosaic } from './atlas.js';
+import { recLama } from './rec.js';
 
 const fieldC = (g, x, y, r, f, ring) => field(g, x, y, r, () => { f(); g.beginPath(); g.arc(x, y, r, 0, 7); }, ring);
 const W = 1000, H = 934;
@@ -429,5 +430,5 @@ function script({ spec }) {
 
 function fallback() { return { home: HOME, anchors: [], draw(g) { bgFill(g, '#2e1838', '#140a1a'); } }; }
 
-export const SCENES = { atlas, mosaic, cover, basics, ospe, cartRec, perich, cartMare, cartWhy, compRec, compMare, compWhy, spongRec, spongMare, spongWhy, ddPair, script, recap, fallback };
+export const SCENES = { atlas, mosaic, cover, basics, ospe, cartRec, perich, cartMare, cartWhy, compRec, compMare, compWhy, spongRec, spongMare, spongWhy, ddPair, script, recap, recLama, fallback };
 export const DRAW = { cartField, tracheaField, compactField, spongField };

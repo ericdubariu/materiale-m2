@@ -432,3 +432,79 @@ const INS = {
   spongWhy: [P('z_ocl_2', 'Lacuna Howship pe lamă'), P('z_spgm_3', 'Osteoblaste în șirag'), P('z_spgm_2', 'Osteocit în osteoplast')],
 };
 SLIDES.forEach((s) => { if (INS[s.scene]) s.insets = INS[s.scene]; });
+
+// ================= SECȚIUNEA DE RECAPITULARE (adăugată 10.12.2026) =================
+// Din ea înveți singur în zilele de recap din calendar (linkul duce direct la primul ei slide).
+// Pozele și cercurile vin din slide-urile atlas de mai sus; textul e condensat din slide-urile ob. mic / ob. mare / DD / script.
+const AT = Object.fromEntries(SLIDES.filter((s) => s.scene === 'atlas').map((s) => [s.sceneOpts.img, s.sceneOpts]));
+const ph = (img, cap, noMarks) => ({ ...AT[img], img, cap, marks: noMarks ? [] : AT[img].marks });
+const nr = (f) => SLIDES.findIndex(f) + 1;
+const scr = (f) => nr((s) => s.scene === 'script' && s.sceneOpts.f === f);
+// rândurile scenei recLama: ob. mic (punctele 0–1), fiecare poză de ob. mare pe rândul ei, apoi DD
+const stat = (mic, mare, dd) => {
+  const rows = [{ ims: [mic], pts: [0, 1], lit: 1 }];
+  mare.forEach((m, k) => rows.push({ ims: [m], pts: [2 + k], lit: 2 + k }));
+  rows.push({ ims: dd, pts: [2 + mare.length] });
+  return { rows, phases: ['Recunoașterea · 1 p', 'Descrierea · ob. mic', ...mare.map(() => 'Descrierea · ob. mare'), 'DD · 2 p'] };
+};
+const REC = [
+  {
+    scene: 'ospe', kick: 'Recapitulare · LP 1 · Start', title: 'Recapitularea LP 1: trei stații, în ordinea fișei',
+    hud: ['secțiunea de recapitulare'], anim: false, spec: 'Ceasul stației de 7 min, fix; faza punctului se aprinde (recunoaștere → descriere → DD).',
+    points: [
+      { h: 'Lama + colorația · 1 p, eliminatoriu', d: ['prima frază: !!organul + colorația!!', 'pe slide-ul fiecărei lame vezi întâi poza de la ob. mic, fără cercuri'] },
+      { h: 'Descrierea · max 6 p', d: ['ob. mic (arhitectura), apoi ob. mare (celulele)', 'cercurile se aprind pe poza reală, în ordinea în care le spui'] },
+      { h: 'DD · 2 p', d: ['!!o singură altă lamă!!: 1 asemănare + 3 diferențe', 'jos, cele două poze față în față'] },
+    ],
+    xtra: '',
+    beatDur: 6,
+  },
+  {
+    scene: 'recLama', kick: 'Recapitulare · Lama 1 · Cartilaj hialin · HE · trahee', title: 'Stația pe scurt: cartilajul hialin',
+    hud: [], anim: false, spec: 'Pozele reale, fixe: ob. mic (trahee), ob. mare (pericondru + cartilaj), apoi traheea față în față cu osul spongios; camera trece pe rândul punctului, cercurile de pe atlas se aprind la descriere.',
+    sceneOpts: stat(ph('trah', 'ob. mic · HE · trahee'), [ph('per', 'ob. mare · pericondrul'), ph('carm', 'ob. mare · cartilajul')], [ph('trah', 'lama ta: cartilaj hialin', 1), ph('spg2', 'DD: os spongios HE', 1)]),
+    points: [
+      { h: 'Lama + colorația', d: ['!!cartilaj hialin!!, secțiune prin **trahee**, colorație **HE**'] },
+      { h: 'Ob. mic', d: ['**tunica mijlocie** a traheei; SF **omogenă, palid albăstruie**', 'condrocite izolate sau în grup; **pericondru** la periferie'] },
+      { h: 'Ob. mare · pericondrul', d: ['**fibro-vascular** afară, **celular** înăuntru (condroblaste lenticulare, paralele cu suprafața); trecere treptată spre cartilaj'] },
+      { h: 'Ob. mare · cartilajul', d: ['condrocite în **condroplaste**, nucleu hipercrom; !!grupuri izogene axiale / coronare!!', '**matricea teritorială**, mai închisă, în jurul grupului; interteritorială, mai palidă'] },
+      { h: 'DD: os spongios HE', d: ['asemănare: SF abundentă, celule în **lacune**', 'SF **semidură, bazofilă** vs. dură, eozinofilă · condrocite în grupuri izogene vs. osteocite, osteoblaste, osteoclaste · pericondru vs. !!travee + areole cu măduvă roșie!!'] },
+    ],
+    beatDur: 8,
+  },
+  {
+    scene: 'recLama', kick: 'Recapitulare · Lama 2 · Os compact · uscat și șlefuit', title: 'Stația pe scurt: osul compact',
+    hud: [], anim: false, spec: 'Pozele reale, fixe: osteoane la ob. mic, osteoplaste la ob. mare, apoi osul compact față în față cu osul spongios; camera trece pe rândul punctului.',
+    sceneOpts: stat(ph('osc', 'ob. mic · os uscat și șlefuit'), [ph('osp', 'ob. mare · osteoplastele')], [ph('osc', 'lama ta: os compact șlefuit', 1), ph('spg2', 'DD: os spongios HE', 1)]),
+    points: [
+      { h: 'Lama + colorația', d: ['!!os uscat și șlefuit!!: țesut osos haversian **compact**, componenta **minerală**'] },
+      { h: 'Ob. mic', d: ['**osteoane**: !!canal Havers!! negru + **8–15 lamele concentrice**', '**Volkmann**: oblice sau transversale, fără lamele; **interhaversiene**: lamele arcuate'] },
+      { h: 'Ob. mare', d: ['**osteoplaste** negre, lenticulare, pe marginea lamelelor', '**canalicule** ramificate, care le leagă: !!aspect de păianjen!!'] },
+      { h: 'DD: os spongios HE', d: ['asemănare: **os haversian**, SF dură, în lamele', 'șlefuit, mineral, fără celule vs. decalcifiat HE, cu celule · osteoane vs. travee neregulate · canale negre vs. areole cu măduvă roșie'] },
+    ],
+    beatDur: 8,
+  },
+  {
+    scene: 'recLama', kick: 'Recapitulare · Lama 3 · Os spongios · HE', title: 'Stația pe scurt: osul spongios',
+    hud: [], anim: false, spec: 'Pozele reale, fixe: travee și areole la ob. mic, celulele osoase la ob. mare, apoi osul spongios față în față cu osul compact; camera trece pe rândul punctului.',
+    sceneOpts: stat(ph('spg2', 'ob. mic · HE · os spongios'), [ph('spgm', 'ob. mare · osteocite, osteoblaste'), ph('ocl', 'ob. mare · osteoclastele')], [ph('spg2', 'lama ta: os spongios HE', 1), ph('osc', 'DD: os compact șlefuit', 1)]),
+    points: [
+      { h: 'Lama + colorația', d: ['!!os spongios, colorat HE!!, după **decalcifiere** (componenta organică)'] },
+      { h: 'Ob. mic', d: ['aspect **buretos**: **travee** scurte, cu orientare neregulată', 'delimitează **areole** cu !!măduvă roșie hematogenă!!'] },
+      { h: 'Ob. mare · traveea', d: ['SF **demineralizată, eozinofilă**, lamelară', '**osteocite** turtite în osteoplaste; **osteoblaste** în șiraguri pe margine'] },
+      { h: 'Ob. mare · osteoclastele', d: ['**gigante, multinucleate**, nuclei hipocromi, pe marginea areolelor', 'zona de contact, mai palidă: !!lacuna Howship!!'] },
+      { h: 'DD: os compact șlefuit', d: ['asemănare: os haversian, în lamele', 'decalcifiat HE, cu celule vs. șlefuit, mineral · travee vs. **osteoane** cu canal Havers · areole cu măduvă vs. canale negre'] },
+    ],
+    beatDur: 8,
+  },
+];
+const atRecap = SLIDES.findIndex((s) => s.scene === 'recap');
+SLIDES.splice(atRecap, 0, ...REC);
+SLIDES[atRecap + REC.length].kick = 'Recapitulare · Toate lamele + capcane';
+{
+  const r0 = SLIDES[atRecap], last = SLIDES.length;
+  r0.hud = [`secțiunea de recapitulare · sl. ${atRecap + 1}–${last}`];
+  r0.xtra = `Cum o folosești (~25 min): pe fiecare lamă citești stația pe scurt, apoi spui scriptul cu voce tare, cu cronometrul. Unde te încurci: scriptul complet e pe sl. ${scr('cart')}, ${scr('comp')}, ${scr('spong')}; pozele încercuite, pe slide-urile „Pe lama reală”. La final: tabelul cu capcanele (sl. ${atRecap + REC.length + 1}) și conspectul (sl. ${last}).`;
+  REC.slice(1).forEach((s, k) => { s.hud = [`scriptul complet: sl. ${scr(['cart', 'comp', 'spong'][k])}`]; });
+}
+GLOS.push(['sl.', 'slide-ul'], ['min', 'minute'], ['vs.', 'față de (versus)']);
