@@ -196,7 +196,6 @@
    "ord": 20
   },
   {
-<<<<<<< HEAD
    "id": "histo-lp04-anim",
    "subj": "histo",
    "tip": "lp",
@@ -208,7 +207,8 @@
    "added": "2026-12-10",
    "updated": "2026-12-10",
    "ord": 40
-=======
+  },
+  {
    "id": "fizio-lp03-anim",
    "subj": "fizio",
    "tip": "lp",
@@ -220,6 +220,6 @@
    "added": "2026-12-10",
    "updated": "2026-12-10",
    "ord": 30
->>>>>>> eb16686 (Fiziologie LP 3: analizatorul auditiv (tema OSPE 6) + secțiunea de recapitulare)
   }
  ]
+}
