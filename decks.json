@@ -105,6 +105,19 @@
    "ord": 20
   },
   {
+   "id": "histo-lp03-anim",
+   "subj": "histo",
+   "tip": "lp",
+   "modul": 2,
+   "title": "LP 3 · Sistemul nervos: măduva spinării, cerebelul, ganglionul vegetativ",
+   "sub": "Măduva spinării, cerebel, ganglion vegetativ (toate HE) · script OSPE + DD la fiecare lamă · recapitularea pe sl. 34–39 (conspectul pe ultimul)",
+   "slides": 39,
+   "path": "lp/histo-lp03-anim/index.html",
+   "added": "2026-12-10",
+   "updated": "2026-12-10",
+   "ord": 30
+  },
+  {
    "id": "genetica-lp04-anim",
    "subj": "genetica",
    "tip": "lp",
