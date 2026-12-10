@@ -194,6 +194,18 @@
    "added": "2026-12-10",
    "updated": "2026-12-10",
    "ord": 20
+  },
+  {
+   "id": "histo-lp04-anim",
+   "subj": "histo",
+   "tip": "lp",
+   "modul": 2,
+   "title": "LP 4 · Țesutul muscular: neted și striat scheletal",
+   "sub": "Mușchi neted HE (jejun) și mușchi striat scheletal HE (limbă) · atlas pe lamele reale · recapitulare pe sl. 29–33, conspect pe sl. 33",
+   "slides": 33,
+   "path": "lp/histo-lp04-anim/index.html",
+   "added": "2026-12-10",
+   "updated": "2026-12-10",
+   "ord": 40
   }
  ]
-}
