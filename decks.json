@@ -246,6 +246,19 @@
    "added": "2026-12-11",
    "updated": "2026-12-11",
    "ord": 10
+  },
+  {
+   "id": "farma-lp02-anim",
+   "subj": "farma",
+   "tip": "lp",
+   "modul": 2,
+   "title": "LP 2 · Anestezice locale și generale. Parkinson și Alzheimer",
+   "sub": "tipurile de anestezie locală, esteri și amide, canalul de Na⁺ și pH-ul, complexul GABA-A (tiopental, midazolam, propofol), sevofluranul și protoxidul de azot, ketamina, boala Parkinson (levodopa, agoniști, MAO-B, COMT, anticolinergice), boala Alzheimer (anticolinesterazice, memantină), cele 5 cazuri clinice · temele OSPE 1, 2 și 4 · recapitulare la final (sl. 41–48)",
+   "slides": 48,
+   "path": "lp/farma-lp02-anim/index.html",
+   "added": "2026-12-11",
+   "updated": "2026-12-11",
+   "ord": 20
   }
  ]
 }
