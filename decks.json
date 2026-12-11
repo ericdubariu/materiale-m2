@@ -1,264 +1,277 @@
 {
- "subjects": {
-  "genetica": {
-   "name": "Genetică",
-   "color": "#2E9E5B"
+  "subjects": {
+    "genetica": {
+      "name": "Genetică",
+      "color": "#2E9E5B"
+    },
+    "histo": {
+      "name": "Histologie",
+      "color": "#B0457A"
+    },
+    "farma": {
+      "name": "Farmacologie",
+      "color": "#A86A0C"
+    },
+    "fizio": {
+      "name": "Fiziologie",
+      "color": "#1F5FD1"
+    },
+    "anatopat": {
+      "name": "Anatomie patologică",
+      "color": "#A3213F"
+    },
+    "fiziopat": {
+      "name": "Fiziopatologie",
+      "color": "#6B3FC7"
+    }
   },
-  "histo": {
-   "name": "Histologie",
-   "color": "#B0457A"
-  },
-  "farma": {
-   "name": "Farmacologie",
-   "color": "#A86A0C"
-  },
-  "fizio": {
-   "name": "Fiziologie",
-   "color": "#1F5FD1"
-  },
-  "anatopat": {
-   "name": "Anatomie patologică",
-   "color": "#A3213F"
-  },
-  "fiziopat": {
-   "name": "Fiziopatologie",
-   "color": "#6B3FC7"
-  }
- },
- "decks": [
-  {
-   "id": "genetica-lp01-anim",
-   "subj": "genetica",
-   "tip": "lp",
-   "modul": 2,
-   "title": "LP 1 · Cromozomii umani și erorile de diviziune",
-   "sub": "Cromozomii, elementele obligatorii și facultative, ciclul celular, mitoza, meioza · cum arată testul pe slide-urile 3–4, baza pe 5–10 · recapitularea pe sl. 35–39",
-   "slides": 39,
-   "path": "lp/genetica-lp01-anim/index.html",
-   "added": "2026-11-23",
-   "updated": "2026-12-10",
-   "ord": 10
-  },
-  {
-   "id": "genetica-lp02-anim",
-   "subj": "genetica",
-   "tip": "lp",
-   "modul": 2,
-   "title": "LP 2 · Tehnici de citogenetică și cariotipul uman normal",
-   "sub": "Preparatul, bandarea G, FISH, CGH, grupele A–G, indicațiile · cum arată testul pe slide-urile 3–4, baza pe 5–10 · recapitularea pe sl. 23–27",
-   "slides": 27,
-   "path": "lp/genetica-lp02-anim/index.html",
-   "added": "2026-12-06",
-   "updated": "2026-12-10",
-   "ord": 20
-  },
-  {
-   "id": "genetica-test1-anim",
-   "subj": "genetica",
-   "tip": "lp",
-   "modul": 2,
-   "title": "Test 1 · LP 1–2 pe scurt",
-   "sub": "Tot LP 1 și LP 2 la nivelul grilelor: cromozomul, ciclul celular, mitoza, meioza, fecundarea, preparatul, bandarea G, FISH, CGH, grupele A–G, indicațiile + capcanele",
-   "slides": 32,
-   "path": "lp/genetica-test1-anim/index.html",
-   "added": "2026-12-07",
-   "updated": "2026-12-07",
-   "ord": 25
-  },
-  {
-   "id": "histo-lp01-anim",
-   "subj": "histo",
-   "tip": "lp",
-   "modul": 2,
-   "title": "LP 1 · Țesutul conjunctiv (III): cartilaj și os",
-   "sub": "Cartilaj hialin (HE, trahee), os compact uscat și șlefuit, os spongios (HE) · script OSPE + DD la fiecare lamă · recapitularea pe sl. 28–33 (conspectul pe ultimul)",
-   "slides": 33,
-   "path": "lp/histo-lp01-anim/index.html",
-   "added": "2026-12-08",
-   "updated": "2026-12-10",
-   "ord": 10
-  },
-  {
-   "id": "genetica-lp03-anim",
-   "subj": "genetica",
-   "tip": "lp",
-   "modul": 2,
-   "title": "LP 3 · Mutațiile de număr ale cromozomilor",
-   "sub": "Aneuploidii și poliploidii, omogen vs. mozaic, Down, Patau, Edwards, translocația robertsoniană, Turner, triplo X, Klinefelter, XYY, exercițiile din caiet · cum arată testul pe slide-urile 3–4, baza pe 5–10 · recapitularea pe sl. 29–33",
-   "slides": 33,
-   "path": "lp/genetica-lp03-anim/index.html",
-   "added": "2026-12-08",
-   "updated": "2026-12-10",
-   "ord": 30
-  },
-  {
-   "id": "histo-lp02-anim",
-   "subj": "histo",
-   "tip": "lp",
-   "modul": 2,
-   "title": "LP 2 · Țesutul nervos: neuronul piramidal și astrocitul",
-   "sub": "Neuron piramidal (HE și impregnație Golgi), astrocit protoplasmatic (impregnație argentică) · script OSPE + DD la fiecare lamă · recapitularea pe sl. 27–32 (conspectul pe ultimul)",
-   "slides": 32,
-   "path": "lp/histo-lp02-anim/index.html",
-   "added": "2026-12-08",
-   "updated": "2026-12-10",
-   "ord": 20
-  },
-  {
-   "id": "histo-lp03-anim",
-   "subj": "histo",
-   "tip": "lp",
-   "modul": 2,
-   "title": "LP 3 · Sistemul nervos: măduva spinării, cerebelul, ganglionul vegetativ",
-   "sub": "Măduva spinării, cerebel, ganglion vegetativ (toate HE) · script OSPE + DD la fiecare lamă · recapitularea pe sl. 34–39 (conspectul pe ultimul)",
-   "slides": 39,
-   "path": "lp/histo-lp03-anim/index.html",
-   "added": "2026-12-10",
-   "updated": "2026-12-10",
-   "ord": 30
-  },
-  {
-   "id": "genetica-lp04-anim",
-   "subj": "genetica",
-   "tip": "lp",
-   "modul": 2,
-   "title": "LP 4 · Anomaliile cromozomiale structurale",
-   "sub": "Echilibrate vs. neechilibrate, deleții, inel, duplicații, inversii, izocromozom, translocații reciproce și robertsoniene (purtătorul 14/21), Cri du chat, Wolf-Hirschhorn, Prader-Willi, Angelman, Williams, DiGeorge, cancerul · cum arată testul pe slide-urile 3–4, baza pe 5–10 · recapitularea pe sl. 29–33",
-   "slides": 33,
-   "path": "lp/genetica-lp04-anim/index.html",
-   "added": "2026-12-09",
-   "updated": "2026-12-10",
-   "ord": 31
-  },
-  {
-   "id": "genetica-lp05-anim",
-   "subj": "genetica",
-   "tip": "lp",
-   "modul": 2,
-   "title": "LP 5 · Tehnici de diagnostic molecular",
-   "sub": "Extracția ADN și puritatea (A260/A280), PCR pas cu pas, multiplex, PCR-RFLP, ARMS-PCR, real-time, citirea gelului, secvențierea Sanger, Southern, ASO, microarray, RFLP, linkage · cum arată testul pe slide-urile 3–4, baza pe 5–10 · recapitularea pe sl. 23–27",
-   "slides": 27,
-   "path": "lp/genetica-lp05-anim/index.html",
-   "added": "2026-12-09",
-   "updated": "2026-12-10",
-   "ord": 32
-  },
-  {
-   "id": "genetica-lp06-anim",
-   "subj": "genetica",
-   "tip": "lp",
-   "modul": 2,
-   "title": "LP 6 · Arborele genealogic, ereditatea monogenică, ABO și Rh",
-   "sub": "Ancheta și simbolurile, AD, AR, XD, XR, legată de Y, Punnett și tabelele de segregare, Hardy-Weinberg, ABO (H, Bombay, secretor), paternitatea, Rh și boala hemolitică · exercițiile din caiet rezolvate · recapitularea pe sl. 27–31",
-   "slides": 31,
-   "path": "lp/genetica-lp06-anim/index.html",
-   "added": "2026-12-09",
-   "updated": "2026-12-10",
-   "ord": 33
-  },
-  {
-   "id": "genetica-recap-anim",
-   "subj": "genetica",
-   "tip": "lp",
-   "modul": 2,
-   "title": "Recapitulare LP 1–6 pentru oral",
-   "sub": "Pe fiecare LP: subiectele de oral și ce spui, cu trimitere la slide-urile din deck-ul LP-ului; capcanele din toate LP-urile; schema unui răspuns bun",
-   "slides": 16,
-   "path": "lp/genetica-recap-anim/index.html",
-   "added": "2026-12-09",
-   "updated": "2026-12-09",
-   "ord": 34
-  },
-  {
-   "id": "fizio-lp01-anim",
-   "subj": "fizio",
-   "tip": "lp",
-   "modul": 2,
-   "title": "LP 1 · Reflexele și timpul de reacție",
-   "sub": "arcul reflex, reflexele osteotendinoase și cutanate, semnul Babinski, reflexograma achileană și tiroida, timpul de reacție · teme OSPE 3 și 4 · recapitulare la final (sl. 23–28)",
-   "slides": 28,
-   "path": "lp/fizio-lp01-anim/index.html",
-   "added": "2026-12-10",
-   "updated": "2026-12-10",
-   "ord": 10
-  },
-  {
-   "id": "fizio-lp02-anim",
-   "subj": "fizio",
-   "tip": "lp",
-   "modul": 2,
-   "title": "LP 2 · Analizatorul vizual și electrooculografia",
-   "sub": "globul ocular, sistemul optic, acomodarea, viciile de refracție și cataracta, bancul optic, optotipul, Purkinje-Sanson, reflexul pupilar, pata oarbă, câmpul vizual, iluziile, sacadele și EOG cu BIOPAC · tema OSPE 5 · recapitulare la final (sl. 28–33)",
-   "slides": 33,
-   "path": "lp/fizio-lp02-anim/index.html",
-   "added": "2026-12-10",
-   "updated": "2026-12-10",
-   "ord": 20
-  },
-  {
-   "id": "histo-lp04-anim",
-   "subj": "histo",
-   "tip": "lp",
-   "modul": 2,
-   "title": "LP 4 · Țesutul muscular: neted și striat scheletal",
-   "sub": "Mușchi neted HE (jejun) și mușchi striat scheletal HE (limbă) · atlas pe lamele reale · recapitulare pe sl. 29–33, conspect pe sl. 33",
-   "slides": 33,
-   "path": "lp/histo-lp04-anim/index.html",
-   "added": "2026-12-10",
-   "updated": "2026-12-10",
-   "ord": 40
-  },
-  {
-   "id": "fizio-lp03-anim",
-   "subj": "fizio",
-   "tip": "lp",
-   "modul": 2,
-   "title": "LP 3 · Analizatorul auditiv",
-   "sub": "hipoacuzia de transmisie, de percepție și mixtă, acumetria fonetică, probele Schwabach, Rinne și Weber, audiometria tonală și audiogramele tipice · tema OSPE 6 · recapitulare la final (sl. 15–20)",
-   "slides": 20,
-   "path": "lp/fizio-lp03-anim/index.html",
-   "added": "2026-12-10",
-   "updated": "2026-12-10",
-   "ord": 30
-  },
-  {
-   "id": "fizio-lp04-anim",
-   "subj": "fizio",
-   "tip": "lp",
-   "modul": 2,
-   "title": "LP 4 · Electromiografia, conducerea nervoasă și preparatul neuromuscular",
-   "sub": "electromiografia și cele trei trasee + ritmul Piper, neuropatia vs miopatia, viteza de conducere nervoasă pe nervul ulnar, secusa, sumația, tetanosul și oboseala · temele OSPE 1, 2 și 9 · recapitulare la final (sl. 31–37)",
-   "slides": 37,
-   "path": "lp/fizio-lp04-anim/index.html",
-   "added": "2026-12-10",
-   "updated": "2026-12-10",
-   "ord": 40
-  },
-  {
-   "id": "farma-lp01-anim",
-   "subj": "farma",
-   "tip": "lp",
-   "modul": 2,
-   "title": "LP 1 · Neurotransmițători. Stimulante centrale",
-   "sub": "ciclul de viață al mediatorului, cele 3 tipuri de efect, cei 10 neurotransmițători, clasificarea ATC, amfetamina, cocaina și cafeina, cele 2 cazuri clinice (intoxicația acută, rețeta de metilfenidat) · tema OSPE 3 · recapitulare la final (sl. 28–34)",
-   "slides": 34,
-   "path": "lp/farma-lp01-anim/index.html",
-   "added": "2026-12-11",
-   "updated": "2026-12-11",
-   "ord": 10
-  },
-  {
-   "id": "farma-lp02-anim",
-   "subj": "farma",
-   "tip": "lp",
-   "modul": 2,
-   "title": "LP 2 · Anestezice locale și generale. Parkinson și Alzheimer",
-   "sub": "tipurile de anestezie locală, esteri și amide, canalul de Na⁺ și pH-ul, complexul GABA-A (tiopental, midazolam, propofol), sevofluranul și protoxidul de azot, ketamina, boala Parkinson (levodopa, agoniști, MAO-B, COMT, anticolinergice), boala Alzheimer (anticolinesterazice, memantină), cele 5 cazuri clinice · temele OSPE 1, 2 și 4 · recapitulare la final (sl. 41–48)",
-   "slides": 48,
-   "path": "lp/farma-lp02-anim/index.html",
-   "added": "2026-12-11",
-   "updated": "2026-12-11",
-   "ord": 20
-  }
- ]
+  "decks": [
+    {
+      "id": "genetica-lp01-anim",
+      "subj": "genetica",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 1 · Cromozomii umani și erorile de diviziune",
+      "sub": "Cromozomii, elementele obligatorii și facultative, ciclul celular, mitoza, meioza · cum arată testul pe slide-urile 3–4, baza pe 5–10 · recapitularea pe sl. 35–39",
+      "slides": 39,
+      "path": "lp/genetica-lp01-anim/index.html",
+      "added": "2026-11-23",
+      "updated": "2026-12-10",
+      "ord": 10
+    },
+    {
+      "id": "genetica-lp02-anim",
+      "subj": "genetica",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 2 · Tehnici de citogenetică și cariotipul uman normal",
+      "sub": "Preparatul, bandarea G, FISH, CGH, grupele A–G, indicațiile · cum arată testul pe slide-urile 3–4, baza pe 5–10 · recapitularea pe sl. 23–27",
+      "slides": 27,
+      "path": "lp/genetica-lp02-anim/index.html",
+      "added": "2026-12-06",
+      "updated": "2026-12-10",
+      "ord": 20
+    },
+    {
+      "id": "genetica-test1-anim",
+      "subj": "genetica",
+      "tip": "lp",
+      "modul": 2,
+      "title": "Test 1 · LP 1–2 pe scurt",
+      "sub": "Tot LP 1 și LP 2 la nivelul grilelor: cromozomul, ciclul celular, mitoza, meioza, fecundarea, preparatul, bandarea G, FISH, CGH, grupele A–G, indicațiile + capcanele",
+      "slides": 32,
+      "path": "lp/genetica-test1-anim/index.html",
+      "added": "2026-12-07",
+      "updated": "2026-12-07",
+      "ord": 25
+    },
+    {
+      "id": "histo-lp01-anim",
+      "subj": "histo",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 1 · Țesutul conjunctiv (III): cartilaj și os",
+      "sub": "Cartilaj hialin (HE, trahee), os compact uscat și șlefuit, os spongios (HE) · script OSPE + DD la fiecare lamă · recapitularea pe sl. 28–33 (conspectul pe ultimul)",
+      "slides": 33,
+      "path": "lp/histo-lp01-anim/index.html",
+      "added": "2026-12-08",
+      "updated": "2026-12-10",
+      "ord": 10
+    },
+    {
+      "id": "genetica-lp03-anim",
+      "subj": "genetica",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 3 · Mutațiile de număr ale cromozomilor",
+      "sub": "Aneuploidii și poliploidii, omogen vs. mozaic, Down, Patau, Edwards, translocația robertsoniană, Turner, triplo X, Klinefelter, XYY, exercițiile din caiet · cum arată testul pe slide-urile 3–4, baza pe 5–10 · recapitularea pe sl. 29–33",
+      "slides": 33,
+      "path": "lp/genetica-lp03-anim/index.html",
+      "added": "2026-12-08",
+      "updated": "2026-12-10",
+      "ord": 30
+    },
+    {
+      "id": "histo-lp02-anim",
+      "subj": "histo",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 2 · Țesutul nervos: neuronul piramidal și astrocitul",
+      "sub": "Neuron piramidal (HE și impregnație Golgi), astrocit protoplasmatic (impregnație argentică) · script OSPE + DD la fiecare lamă · recapitularea pe sl. 27–32 (conspectul pe ultimul)",
+      "slides": 32,
+      "path": "lp/histo-lp02-anim/index.html",
+      "added": "2026-12-08",
+      "updated": "2026-12-10",
+      "ord": 20
+    },
+    {
+      "id": "histo-lp03-anim",
+      "subj": "histo",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 3 · Sistemul nervos: măduva spinării, cerebelul, ganglionul vegetativ",
+      "sub": "Măduva spinării, cerebel, ganglion vegetativ (toate HE) · script OSPE + DD la fiecare lamă · recapitularea pe sl. 34–39 (conspectul pe ultimul)",
+      "slides": 39,
+      "path": "lp/histo-lp03-anim/index.html",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "ord": 30
+    },
+    {
+      "id": "genetica-lp04-anim",
+      "subj": "genetica",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 4 · Anomaliile cromozomiale structurale",
+      "sub": "Echilibrate vs. neechilibrate, deleții, inel, duplicații, inversii, izocromozom, translocații reciproce și robertsoniene (purtătorul 14/21), Cri du chat, Wolf-Hirschhorn, Prader-Willi, Angelman, Williams, DiGeorge, cancerul · cum arată testul pe slide-urile 3–4, baza pe 5–10 · recapitularea pe sl. 29–33",
+      "slides": 33,
+      "path": "lp/genetica-lp04-anim/index.html",
+      "added": "2026-12-09",
+      "updated": "2026-12-10",
+      "ord": 31
+    },
+    {
+      "id": "genetica-lp05-anim",
+      "subj": "genetica",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 5 · Tehnici de diagnostic molecular",
+      "sub": "Extracția ADN și puritatea (A260/A280), PCR pas cu pas, multiplex, PCR-RFLP, ARMS-PCR, real-time, citirea gelului, secvențierea Sanger, Southern, ASO, microarray, RFLP, linkage · cum arată testul pe slide-urile 3–4, baza pe 5–10 · recapitularea pe sl. 23–27",
+      "slides": 27,
+      "path": "lp/genetica-lp05-anim/index.html",
+      "added": "2026-12-09",
+      "updated": "2026-12-10",
+      "ord": 32
+    },
+    {
+      "id": "genetica-lp06-anim",
+      "subj": "genetica",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 6 · Arborele genealogic, ereditatea monogenică, ABO și Rh",
+      "sub": "Ancheta și simbolurile, AD, AR, XD, XR, legată de Y, Punnett și tabelele de segregare, Hardy-Weinberg, ABO (H, Bombay, secretor), paternitatea, Rh și boala hemolitică · exercițiile din caiet rezolvate · recapitularea pe sl. 27–31",
+      "slides": 31,
+      "path": "lp/genetica-lp06-anim/index.html",
+      "added": "2026-12-09",
+      "updated": "2026-12-10",
+      "ord": 33
+    },
+    {
+      "id": "genetica-recap-anim",
+      "subj": "genetica",
+      "tip": "lp",
+      "modul": 2,
+      "title": "Recapitulare LP 1–6 pentru oral",
+      "sub": "Pe fiecare LP: subiectele de oral și ce spui, cu trimitere la slide-urile din deck-ul LP-ului; capcanele din toate LP-urile; schema unui răspuns bun",
+      "slides": 16,
+      "path": "lp/genetica-recap-anim/index.html",
+      "added": "2026-12-09",
+      "updated": "2026-12-09",
+      "ord": 34
+    },
+    {
+      "id": "fizio-lp01-anim",
+      "subj": "fizio",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 1 · Reflexele și timpul de reacție",
+      "sub": "arcul reflex, reflexele osteotendinoase și cutanate, semnul Babinski, reflexograma achileană și tiroida, timpul de reacție · teme OSPE 3 și 4 · recapitulare la final (sl. 23–28)",
+      "slides": 28,
+      "path": "lp/fizio-lp01-anim/index.html",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "ord": 10
+    },
+    {
+      "id": "fizio-lp02-anim",
+      "subj": "fizio",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 2 · Analizatorul vizual și electrooculografia",
+      "sub": "globul ocular, sistemul optic, acomodarea, viciile de refracție și cataracta, bancul optic, optotipul, Purkinje-Sanson, reflexul pupilar, pata oarbă, câmpul vizual, iluziile, sacadele și EOG cu BIOPAC · tema OSPE 5 · recapitulare la final (sl. 28–33)",
+      "slides": 33,
+      "path": "lp/fizio-lp02-anim/index.html",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "ord": 20
+    },
+    {
+      "id": "histo-lp04-anim",
+      "subj": "histo",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 4 · Țesutul muscular: neted și striat scheletal",
+      "sub": "Mușchi neted HE (jejun) și mușchi striat scheletal HE (limbă) · atlas pe lamele reale · recapitulare pe sl. 29–33, conspect pe sl. 33",
+      "slides": 33,
+      "path": "lp/histo-lp04-anim/index.html",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "ord": 40
+    },
+    {
+      "id": "fizio-lp03-anim",
+      "subj": "fizio",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 3 · Analizatorul auditiv",
+      "sub": "hipoacuzia de transmisie, de percepție și mixtă, acumetria fonetică, probele Schwabach, Rinne și Weber, audiometria tonală și audiogramele tipice · tema OSPE 6 · recapitulare la final (sl. 15–20)",
+      "slides": 20,
+      "path": "lp/fizio-lp03-anim/index.html",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "ord": 30
+    },
+    {
+      "id": "fizio-lp04-anim",
+      "subj": "fizio",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 4 · Electromiografia, conducerea nervoasă și preparatul neuromuscular",
+      "sub": "electromiografia și cele trei trasee + ritmul Piper, neuropatia vs miopatia, viteza de conducere nervoasă pe nervul ulnar, secusa, sumația, tetanosul și oboseala · temele OSPE 1, 2 și 9 · recapitulare la final (sl. 31–37)",
+      "slides": 37,
+      "path": "lp/fizio-lp04-anim/index.html",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "ord": 40
+    },
+    {
+      "id": "farma-lp01-anim",
+      "subj": "farma",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 1 · Neurotransmițători. Stimulante centrale",
+      "sub": "ciclul de viață al mediatorului, cele 3 tipuri de efect, cei 10 neurotransmițători, clasificarea ATC, amfetamina, cocaina și cafeina, cele 2 cazuri clinice (intoxicația acută, rețeta de metilfenidat) · tema OSPE 3 · recapitulare la final (sl. 28–34)",
+      "slides": 34,
+      "path": "lp/farma-lp01-anim/index.html",
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "ord": 10
+    },
+    {
+      "id": "farma-lp02-anim",
+      "subj": "farma",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 2 · Anestezice locale și generale. Parkinson și Alzheimer",
+      "sub": "tipurile de anestezie locală, esteri și amide, canalul de Na⁺ și pH-ul, complexul GABA-A (tiopental, midazolam, propofol), sevofluranul și protoxidul de azot, ketamina, boala Parkinson (levodopa, agoniști, MAO-B, COMT, anticolinergice), boala Alzheimer (anticolinesterazice, memantină), cele 5 cazuri clinice · temele OSPE 1, 2 și 4 · recapitulare la final (sl. 41–48)",
+      "slides": 48,
+      "path": "lp/farma-lp02-anim/index.html",
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "ord": 20
+    },
+    {
+      "id": "farma-lp03-anim",
+      "subj": "farma",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 3 · Antipsihotice. Antiepileptice",
+      "sub": "ipoteza dopaminergică și cele 4 căi, clasificarea ATC N05A, tipice vs atipice, 5-HT2A și aripiprazolul, simptomele extrapiramidale, sindromul neuroleptic malign vs sindromul serotoninergic, hiperprolactinemia, sindromul metabolic, clozapina; criza epileptică și clasificarea ei, N03A pe mecanisme (canal de Na⁺, GABA-A, Ca²⁺ de tip T, α2δ, SV2A), indicațiile diferențiate, status epilepticus, carbamazepina și CYP450, valproatul și sarcina, cele 4 cazuri clinice · temele OSPE 5 și 6 · recapitulare la final (sl. 41–48)",
+      "slides": 48,
+      "path": "lp/farma-lp03-anim/index.html",
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "ord": 30
+    }
+  ]
 }
