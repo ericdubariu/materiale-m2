@@ -233,6 +233,19 @@
    "added": "2026-12-10",
    "updated": "2026-12-10",
    "ord": 40
+  },
+  {
+   "id": "farma-lp01-anim",
+   "subj": "farma",
+   "tip": "lp",
+   "modul": 2,
+   "title": "LP 1 · Neurotransmițători. Stimulante centrale",
+   "sub": "ciclul de viață al mediatorului, cele 3 tipuri de efect, cei 10 neurotransmițători, clasificarea ATC, amfetamina, cocaina și cafeina, cele 2 cazuri clinice (intoxicația acută, rețeta de metilfenidat) · tema OSPE 3 · recapitulare la final (sl. 28–34)",
+   "slides": 34,
+   "path": "lp/farma-lp01-anim/index.html",
+   "added": "2026-12-11",
+   "updated": "2026-12-11",
+   "ord": 10
   }
  ]
 }
