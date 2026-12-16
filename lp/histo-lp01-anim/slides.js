@@ -63,7 +63,7 @@ export const SLIDES = [
       { h: 'DD · 2 p', d: ['**o singură lamă**: lama + colorația + organul (0,5 p) și !!3 trăsături × 0,5 p!!'] },
     ],
     why: 'Se punctează doar ce spui cu voce tare. Examinatorul tace, tu nu pui întrebări; ce ai scris pe ciornă = 0 puncte. Bonus: până la 0,5 p pentru noțiuni corecte în plus.',
-    xtra: 'Fișa e cea din Modulul 1 (Histologie, „O.S.P.E. – Fișa de evaluare”). Pentru Modulul 2 nu a apărut altă fișă pe Teams sau pe grupuri; înștiințarea M2 păstrează stația de 7 minute.',
+    xtra: 'Fișa e cea oficială a disciplinei (Histologie, „O.S.P.E. – Fișa de evaluare”). Pentru Modulul 2 nu a apărut altă fișă pe Teams sau pe grupuri; înștiințarea M2 păstrează stația de 7 minute.',
     beatDur: 6,
   },
   // ---------------- LAMA 1 · CARTILAJ HIALIN ----------------

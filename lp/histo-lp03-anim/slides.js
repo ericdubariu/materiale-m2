@@ -64,7 +64,7 @@ export const SLIDES = [
       { h: 'DD · 2 p', d: ['**o singură lamă**: lama + colorația + organul (0,5 p) și **3 trăsături × 0,5 p**'] },
     ],
     why: 'La LP 3 toate lamele sunt HE, deci punctul eliminatoriu îl iei pe **organ**: îl recunoști după unde stă substanța cenușie (în interior, la exterior) sau după capsula ganglionului.',
-    xtra: 'Fișa e cea din Modulul 1 (Histologie, „O.S.P.E. – Fișa de evaluare”); pentru Modulul 2 nu a apărut altă fișă pe Teams sau pe grupuri.',
+    xtra: 'Fișa e cea oficială a disciplinei (Histologie, „O.S.P.E. – Fișa de evaluare”); pentru Modulul 2 nu a apărut altă fișă pe Teams sau pe grupuri.',
     beatDur: 6,
   },
   // ---------------- LAMA 1 · MĂDUVA SPINĂRII ----------------

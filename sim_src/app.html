@@ -1004,7 +1004,7 @@ function scale9(subs){const all=[];subs.forEach(s=>s.items.forEach(it=>it.barem.
   const ord=all.slice().sort((x,y)=>y.p-x.p);let i=0;
   while(d!==0&&i<400){const b=ord[i%ord.length];if(d>0){b.p+=.25;d--}else if(b.p>.25){b.p-=.25;d++}i++}}
 const FHEAD=(mat,title,rec)=>`<div class="fu"><span>UMFST „George Emil Palade” Târgu Mureș</span><span>Prorectoratul pentru asigurarea calității<small>și inovație educațională</small></span></div>
-  <div class="fm">Facultatea de Medicină, Anul II, Modulul 1 – ${mat}</div><div class="ft">${title}</div>${rec?`<div class="rec">${rec}</div>`:""}`;
+  <div class="fm">Facultatea de Medicină, Anul II, Modulul 2 – ${mat}</div><div class="ft">${title}</div>${rec?`<div class="rec">${rec}</div>`:""}`;
 const dataTable=t=>t?`<table class="dt">${t.head?`<tr>${t.head.map(x=>`<th>${esc(x)}</th>`).join("")}</tr>`:""}${(t.rows||[]).map(r=>`<tr>${r.map(x=>`<td>${esc(x)}</td>`).join("")}</tr>`).join("")}</table>`:"";
 /* fișa de subiecte la Farmacologie, ca pe modelul oficial (fără răspunsuri) */
 function farmaBlank(q){return `<div class="fisa">${FHEAD("FARMACOLOGIE","O.S.P.E. – FIȘA DE EXAMEN",q.official?"modelul oficial din LP 4":"subiecte construite din LP 1–4 · punctajul pe subpuncte e estimat după modelul oficial")}

@@ -71,7 +71,7 @@ export const SLIDES = [
       { h: 'DD · 2 p', d: ['**o singură lamă**: lama + colorația + organul (0,5 p) și !!3 trăsături × 0,5 p!!'] },
     ],
     why: 'La LP 2 colorația face diferența: același neuron piramidal apare și în HE, și în impregnație Golgi. Dacă greșești colorația, pierzi punctul eliminatoriu.',
-    xtra: 'Fișa e cea din Modulul 1 (Histologie, „O.S.P.E. – Fișa de evaluare”); pentru Modulul 2 nu a apărut altă fișă pe Teams sau pe grupuri.',
+    xtra: 'Fișa e cea oficială a disciplinei (Histologie, „O.S.P.E. – Fișa de evaluare”); pentru Modulul 2 nu a apărut altă fișă pe Teams sau pe grupuri.',
     beatDur: 6,
   },
   // ---------------- LAMA 1 · NEURON PIRAMIDAL HE ----------------

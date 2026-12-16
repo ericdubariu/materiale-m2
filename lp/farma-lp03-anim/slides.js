@@ -1,7 +1,7 @@
 // Conținutul slide-urilor Farmacologie · Modulul 2 · LP 3 (Antipsihotice. Antiepileptice).
 // Surse: prezentarea oficială de LP 3 (25 de slide-uri, 4 cazuri clinice) + „Material suport pentru lucrările
 // practice de Farmacologie”, LP 3 (8 pagini). Teme OSPE acoperite: 5 (medicația antiepileptică) și 6 (antipsihotice).
-// Formatul OSPE: modelul oficial din M1 (fișă cu subpuncte, barem pe noțiuni, 9 p + 1 p din oficiu) — presupus același în M2.
+// Formatul OSPE: modelul oficial al disciplinei (fișă cu subpuncte, barem pe noțiuni, 9 p + 1 p din oficiu).
 // Ce nu e în materialele de LP stă în `xtra` (chenarul albastru).
 
 export const GLOS = [
@@ -157,7 +157,7 @@ export const SLIDES = [
       D('Timpul', '!!7 minute · maximum 9 p + 1 p din oficiu!!', 'nu pui întrebări examinatorului; contează doar ce spui cu voce tare'),
     ],
     warn: 'La un caz de antipsihotice, prima noțiune e aproape mereu !!calea dopaminergică și receptorul: blocarea D2!!. Spui pe care dintre cele patru căi se întâmplă ce descrie cazul.',
-    xtra: 'Formatul descris aici este cel oficial din Modulul 1 (ultima pagină a LP 4 și baremele de corectare oficiale). Pentru Modulul 2 nu a fost publicat încă un model nou; dacă apare, se schimbă doar punctajul, nu logica.',
+    xtra: 'Formatul descris aici este modelul oficial de OSPE al disciplinei (fișă cu subpuncte, barem de corectare pe noțiuni). Pentru Modulul 2 nu a fost publicat încă un model nou; dacă apare, se schimbă doar punctajul, nu logica.',
     beatDur: 6,
   },
 
@@ -760,7 +760,7 @@ export const SLIDES = [
       { tm: 'c · Sfatul pentru sarcină', at: '2 noțiuni', tx: 'Sfatul este să planifice sarcina din timp, împreună cu neurologul și cu obstetricianul, și să nu oprească singură tratamentul: o criză tonico-clonică în sarcină e periculoasă atât pentru ea, cât și pentru făt. Motivul concret este că !!utilizarea carbamazepinei în sarcină nu este sigură!!: crește riscul de malformații congenitale, cum ar fi buza de iepure sau palatoschizisul, și de defecte de tub neural, de exemplu spina bifida. Conduita e trecerea, înainte de concepție, pe un antiepileptic cu risc teratogen mai mic, în monoterapie și la doza minimă eficace, cu suplimentare de acid folic — cu atât mai necesară aici, fiindcă inducția enzimatică îi scăzuse deja nivelul. Până la acea schimbare, contracepția trebuie să fie una eficientă, nu cea care e compromisă de inducție.' },
     ]),
     kick: 'La OSPE · Cazul 2', title: 'Răspunsul-model: inducția enzimatică, posologia, sarcina',
-    xtra: 'Numele metabolitului activ (carbamazepin-10,11-epoxid) și alternativele concrete (lamotrigină, levetiracetam) nu sunt scrise în materialul de LP 3, dar răspund exact la întrebarea despre „principalul metabolit”. Autoinducția apare ca noțiune punctată în baremele oficiale de OSPE din Modulul 1 (autoinducție · concentrația scade în primele săptămâni · e nevoie de doză mai mare).',
+    xtra: 'Numele metabolitului activ (carbamazepin-10,11-epoxid) și alternativele concrete (lamotrigină, levetiracetam) nu sunt scrise în materialul de LP 3, dar răspund exact la întrebarea despre „principalul metabolit”. Autoinducția apare ca noțiune punctată în baremele oficiale de OSPE ale disciplinei (autoinducție · concentrația scade în primele săptămâni · e nevoie de doză mai mare).',
   },
   {
     scene: 'rx', anim: false,

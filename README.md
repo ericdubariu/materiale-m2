@@ -2,7 +2,7 @@
 
 Site: https://ericdubariu.github.io/materiale-m2/ (GitHub Pages, din rădăcina branch-ului `main`).
 
-Materialele animate pentru Modulul 2 („Neuroștiințe și mișcare”), anul 2 Medicină Generală, UMFST Târgu Mureș. Modulul 1 rămâne pe https://ericdubariu.github.io/materiale-animate/.
+Materialele animate pentru Modulul 2 („Neuroștiințe și mișcare”), anul 2 Medicină Generală, UMFST Târgu Mureș.
 
 - `index.html`: pagina de start (Învățat · Exersat · Calendarul examenelor).
 - `decks.json`: lista deck-urilor (`subj`, `tip` = lp / curs, `modul`, `ord`).

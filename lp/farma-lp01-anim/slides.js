@@ -1,6 +1,6 @@
 // Conținutul slide-urilor Farmacologie · Modulul 2 · LP 1 (Neurotransmițători. Stimulante centrale).
 // Surse: prezentarea oficială de LP 1 (18 slide-uri) + „Material suport pentru lucrările practice de Farmacologie”, LP 1 (10 pagini).
-// Formatul OSPE: modelul oficial din M1 (fișă cu subpuncte, barem pe noțiuni, 9 p + 1 p din oficiu) — presupus același în M2.
+// Formatul OSPE: modelul oficial al disciplinei (fișă cu subpuncte, barem pe noțiuni, 9 p + 1 p din oficiu).
 // Ce nu e în materialele de LP stă în `xtra` (chenarul albastru).
 
 export const GLOS = [
@@ -133,7 +133,7 @@ export const SLIDES = [
       D('Timpul', '!!7 minute · maximum 9 p + 1 p din oficiu!!', 'nu pui întrebări examinatorului; contează doar ce spui cu voce tare'),
     ],
     warn: 'Nu începe cu introduceri. Spui !!direct noțiunile de barem!!, apoi, dacă mai ai timp, explici mecanismul.',
-    xtra: 'Formatul descris aici este cel oficial din Modulul 1 (ultima pagină a LP 4 și baremele de corectare oficiale). Pentru Modulul 2 nu a fost publicat încă un model nou; dacă apare, se schimbă doar punctajul, nu logica.',
+    xtra: 'Formatul descris aici este modelul oficial de OSPE al disciplinei (fișă cu subpuncte, barem de corectare pe noțiuni). Pentru Modulul 2 nu a fost publicat încă un model nou; dacă apare, se schimbă doar punctajul, nu logica.',
     beatDur: 6,
   },
 
@@ -507,7 +507,7 @@ export const SLIDES = [
       D('Toleranța', 'cronică: răspunsul scade treptat, e nevoie de doze mai mari; mecanism farmacodinamic = !!down regulation receptorial!!, sau farmacocinetic (metabolizare crescută)', 'acută (tahifilaxie): la administrări repetate la intervale scurte, prin epuizarea stocurilor presinaptice de mediator'),
     ],
     why: 'La amfetamină, tahifilaxia se explică direct prin mecanism: substanța golește veziculele, deci o a doua doză luată la scurt timp nu mai are ce elibera. Exact ca la efedrina folosită ca decongestionant nazal.',
-    xtra: 'Definițiile sunt din materialul sintetic pentru OSPE de la Modulul 1 (dependența și toleranța medicamentoasă), nu din materialul de LP 1 al Modulului 2; conceptele sunt însă cerute explicit de cerința 3 a cazului.',
+    xtra: 'Definițiile sunt din materialul sintetic pentru OSPE al disciplinei (dependența și toleranța medicamentoasă), nu din materialul de LP 1; conceptele sunt însă cerute explicit de cerința 3 a cazului.',
     beatDur: 6,
   },
   {

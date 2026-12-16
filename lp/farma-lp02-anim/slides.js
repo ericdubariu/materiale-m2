@@ -1,7 +1,7 @@
 // Conținutul slide-urilor Farmacologie · Modulul 2 · LP 2 (Anestezice locale și generale. Parkinson și Alzheimer).
 // Surse: prezentarea oficială de LP 2 (20 de slide-uri, 5 cazuri clinice) + „Material suport pentru lucrările practice
 // de Farmacologie”, LP 2 (8 pagini). Teme OSPE acoperite: 1 (anestezice locale), 2 (anestezice generale), 4 (antiparkinsoniene, Alzheimer).
-// Formatul OSPE: modelul oficial din M1 (fișă cu subpuncte, barem pe noțiuni, 9 p + 1 p din oficiu) — presupus același în M2.
+// Formatul OSPE: modelul oficial al disciplinei (fișă cu subpuncte, barem pe noțiuni, 9 p + 1 p din oficiu).
 // Ce nu e în materialele de LP stă în `xtra` (chenarul albastru).
 
 export const GLOS = [
@@ -141,7 +141,7 @@ export const SLIDES = [
       D('Timpul', '!!7 minute · maximum 9 p + 1 p din oficiu!!', 'nu pui întrebări examinatorului; contează doar ce spui cu voce tare'),
     ],
     warn: 'La un caz de anestezie locală, prima noțiune e aproape mereu !!mecanismul: blocarea canalelor de Na⁺ voltaj-dependente!!. O spui în prima frază.',
-    xtra: 'Formatul descris aici este cel oficial din Modulul 1 (ultima pagină a LP 4 și baremele de corectare oficiale). Pentru Modulul 2 nu a fost publicat încă un model nou; dacă apare, se schimbă doar punctajul, nu logica.',
+    xtra: 'Formatul descris aici este modelul oficial de OSPE al disciplinei (fișă cu subpuncte, barem de corectare pe noțiuni). Pentru Modulul 2 nu a fost publicat încă un model nou; dacă apare, se schimbă doar punctajul, nu logica.',
     beatDur: 6,
   },
 
