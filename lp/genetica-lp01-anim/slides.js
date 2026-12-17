@@ -144,7 +144,6 @@ export const SLIDES = [
       { h: 'Brațele', d: ['!!p = brațul scurt, q = brațul lung!!'] },
       { h: 'Telomerele', d: ['capetele cromatidelor: dau stabilitate și **împiedică unirea capetelor**'] },
     ],
-    xtra: 'Ca să nu le încurci: p vine de la „petit” (mic, în franceză), iar q e litera următoare din alfabet.',
   },
   {
     scene: 'karyo', sceneOpts: { anch: ['all', 'auto', 'sex', 'gam'] }, anim: false, spec: 'Static: 22 de perechi de autozomi (roz = matern, albastru = patern) + caseta heterozomilor XX sau XY; jos, ovulul 23,X și cele două tipuri de spermatozoizi.',
@@ -223,7 +222,6 @@ export const SLIDES = [
       { h: 'Sexul masculin: XY', d: ['sexul !!heterogametic!!: două tipuri de gameți', '**androspermatozoizi 23,Y** și **ginospermatozoizi 23,X**'] },
     ],
     say: 'Cromozomii se împart în autozomi, perechile 1–22, și heterozomi, X și Y. Sexul feminin, XX, e homogametic; sexul masculin, XY, e heterogametic și formează androspermatozoizi 23,Y și ginospermatozoizi 23,X.',
-    xtra: 'Andro = bărbat, gino = femeie: androspermatozoidul duce Y și dă un băiat, ginospermatozoidul duce X și dă o fată.',
   },
   {
     scene: 'species', anim: false, spec: 'Static: tabelul nr. 1 ca bare orizontale (11 specii, omul cu galben, cele două cu 48 cu roz); jos: celulă somatică 2n = 46 → meioză → gameți n = 23 → fecundare → zigot 2n = 46.',
@@ -298,7 +296,7 @@ export const SLIDES = [
       { h: 'Situsurile fragile (fra)', d: ['regiuni unde se produc !!mult mai frecvent rupturi!!', 'se evidențiază prin **culturi speciale**, în medii restrictive, sau cu agenți cromozomoclazici (de ex. antifolice)'] },
       { h: 'Când contează', d: ['de cele mai multe ori **fără manifestări fenotipice**', 'excepția: !!Xq27.3 (FRAXE)!!, cu debilitate mentală; studii recente: implicate în progresia tumorală (inactivează gene supresoare)'] },
     ],
-    xtra: 'Grupele: D = 13, 14, 15; G = 21, 22, Y (le înveți la LP 2). În manualele recente, situsul de pe Xq27.3 se numește FRAXA (sindromul X fragil); la test dai varianta din carte.',
+    xtra: 'Grupele: D = 13, 14, 15; G = 21, 22, Y (le înveți la LP 2).',
     say: 'Elementele facultative sunt sateliții, constricțiile secundare și situsurile fragile. Situsurile fragile sunt regiuni cu rupturi frecvente, evidențiate prin culturi speciale sau agenți cromozomoclazici; de obicei nu au efect fenotipic, cu excepția situsului fragil Xq27.3, asociat cu debilitate mentală.',
   },
   {

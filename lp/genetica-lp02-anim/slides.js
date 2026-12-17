@@ -195,7 +195,6 @@ export const SLIDES = [
       { h: 'Moleculară', d: ['rezoluție < 5 Mb: detectează absența / prezența unei secvențe de ADN', 'anomalii **submicroscopice**: microdeleții, microduplicații'] },
     ],
     say: 'Citogenetica analizează numărul, mărimea și forma cromozomilor. Cea clasică, cu rezoluție peste 5 Mb, lucrează pe cromozomi metafazici obținuți direct, din măduvă sau tumori, sau indirect, din culturi, cel mai des de limfocite din sânge periferic recoltat pe heparină. Cea moleculară, sub 5 Mb, vede microdeleții și microduplicații.',
-    xtra: 'Din cartea 1, pag. 21 (nu e în tematica de anul ăsta, dar apare la teste): metodele directe dau rezultat rapid (3–12 ore), dar cu metafaze mai puține și cromozomi de calitate mai slabă; cultura de limfocite durează 3 zile.',
   },
   {
     scene: 'prep', anim: true, beatDur: 7,
@@ -210,7 +209,6 @@ export const SLIDES = [
       { h: 'Colorarea Giemsa', d: ['**uniformă** (tehnici de generația I)', 'sau **bandare** (generația a II-a): colorare diferențiată, identificare precisă a fiecărui cromozom și a anomaliilor'] },
     ],
     say: 'Preparatul cromozomial se obține prin colchicinizare, care blochează mitozele în metafază, hipotonizare cu clorură de potasiu, care dispersează cromozomii, fixare cu trei părți alcool absolut și o parte acid acetic glacial, etalare pe lame și colorare Giemsa, uniformă sau prin bandare.',
-    xtra: 'Detalii din cartea 1, pag. 21–22 (nu sunt în tematica de anul ăsta, dar au apărut la testele vechi): colchicina e un alcaloid din brândușa de toamnă și acționează 2 ore; colcemidul e de 40 de ori mai toxic; hipotonizarea durează 10–30 minute; fixarea durează 30 de minute și se repetă de obicei de 3 ori.',
   },
   {
     scene: 'gband', anim: false, spec: 'Static: pastilele „tripsină + Giemsa”, perechea de omologi cu benzi G+ și G−, caseta cu numărul de metafaze, caseta generația I vs. a II-a.',
