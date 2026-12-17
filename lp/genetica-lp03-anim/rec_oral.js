@@ -72,7 +72,7 @@ export const ORAL = [
     ],
     [
      "Originea paternă",
-     "monosomia X peste 50%, XYY 100%, XXY 60%; celelalte trisomii mai ales materne (sl. 29)"
+     "monosomia X mai des paternă, XYY paternă; celelalte trisomii mai ales materne (sl. 29)"
     ]
    ]
   }
