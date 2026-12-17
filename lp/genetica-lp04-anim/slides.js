@@ -96,11 +96,11 @@ export const SLIDES = [
     kick: 'Înainte să începi', title: 'Întâi testul și baza lui, apoi tot LP-ul pentru oral',
     hud: ['caietul pag. 43–50 · cartea 1 pag. 58–78'],
     points: [
-      { h: 'Testul-surpriză de la LP 5', d: ['!!9 grile!! din LP 4 (acest deck)', 'slide-urile 3–4: cum arată și unde se greșește; 5–10: baza, pe scurt'] },
+      { h: 'Testul-surpriză de marți 22.12', d: ['!!9 grile!! din LP 3 + LP 4 (aici: LP 4)', 'slide-urile 3–4: cum arată și unde se greșește; 5–10: baza, pe scurt'] },
       { h: 'Examenul final de LP (oral)', d: ['înveți părțile A–D și exersezi cu voce tare caseta **„La oral spui așa”**'] },
       { h: 'Aplicațiile practice (cartea 1)', d: ['proiecția tipurilor de anomalii și a fenotipurilor', 'mecanismul și efectele reproductive ale rob(14q21q) și rob(21q21q)'] },
     ],
-    xtra: 'Tematica oficială de anul ăsta are deocamdată doar LP 1–2. Pentru LP 4 am mers pe ordinea din caiet (capitolul următor după mutațiile de număr, pag. 43–50) plus capitolul VI din cartea 1. Dacă la LP 4 se face altceva, deck-ul se corectează.',
+    xtra: 'Tematica LP 4 nu e confirmată oficial: deck-ul urmează caietul pag. 43–50 și cartea 1 cap. VI (presupus). Dacă tematica e alta, se corectează.',
   },
 
   // ---------------- AȘA ARATĂ TESTUL ----------------
@@ -191,8 +191,8 @@ export const SLIDES = [
     kick: 'Test-surpriză · baza 5 din 6', title: 'Aceeași deleție pe 15: contează de la ce părinte lipsește',
     hud: ['caietul pag. 48–49 · cartea 1 pag. 73'],
     points: [
-      { h: 'Prader-Willi', d: ['lipsește 15q11-13 !!de origine paternă!! (deleție 75%) sau ambii 15 vin de la mamă (disomie uniparentală maternă, 25%)', 'nou-născut hipoton, cu tulburări de deglutiție; apoi obezitate'] },
-      { h: 'Angelman', d: ['lipsește 15q11-13 !!de origine maternă!! (deleție 95%) sau disomie uniparentală paternă (5%)', 'ataxie, crize de râs, crize convulsive'] },
+      { h: 'Prader-Willi', d: ['lipsește 15q11-13 !!de origine paternă!! sau ambii 15 vin de la mamă (disomie uniparentală maternă)', 'nou-născut hipoton, cu tulburări de deglutiție; apoi obezitate'] },
+      { h: 'Angelman', d: ['lipsește 15q11-13 !!de origine maternă!! sau ambii 15 vin de la tată (disomie uniparentală paternă)', 'ataxie, crize de râs, crize convulsive'] },
     ],
     say: 'Prader-Willi și Angelman au aceeași deleție, 15q11-13; în Prader-Willi lipsește copia paternă, în Angelman copia maternă.',
   },
@@ -241,11 +241,10 @@ export const SLIDES = [
     hud: ['cartea 1 pag. 60–61 · caietul pag. 44, 48'],
     points: [
       { h: 'Deleția terminală', d: ['o ruptură; fragmentul terminal acentric se pierde, la capătul rupt se formează un telomer nou'] },
-      { h: 'Deleția interstițială', d: ['două rupturi pe același braț; fragmentul din mijloc se pierde, restul se reunește', '!!majoritatea delețiilor sunt interstițiale!! (nu cer telomeri noi)'] },
-      { h: 'Consecința și diagnosticul', d: ['monosomie parțială; delețiile de peste !!2%!! din setul haploid sunt letale', 'microscopice (≥ 5 Mb) → bandare; submicroscopice (microdeleții) → FISH'] },
+      { h: 'Deleția interstițială', d: ['două rupturi pe același braț; fragmentul din mijloc se pierde, restul se reunește', '!!majoritatea delețiilor sunt interstițiale!!'] },
+      { h: 'Consecința și diagnosticul', d: ['!!monosomie parțială!!', 'microscopice (≥ 5 Mb) → bandare; submicroscopice (microdeleții) → FISH'] },
     ],
-    xtra: 'Mecanismul cel mai frecvent: recombinarea omologă nealelică (crossing-over în bucla de inversie sau împerechere greșită pe secvențe repetitive). Delețiile apar și prin segregarea în meioza I a translocațiilor echilibrate sau a inserțiilor (cartea 1, pag. 60–61).',
-    say: 'Deleția e o anomalie neechilibrată prin pierderea unui fragment cromozomial; poate fi terminală sau interstițială și dă o monosomie parțială.',
+        say: 'Deleția e o anomalie neechilibrată prin pierderea unui fragment cromozomial; poate fi terminală sau interstițială și dă o monosomie parțială.',
   },
   {
     scene: 'ringAnim', anim: true, beatDur: 6,
@@ -255,7 +254,7 @@ export const SLIDES = [
     points: [
       { h: 'Cum apare', d: ['câte o ruptură !!pe brațe diferite!!; fragmentele terminale acentrice se pierd'] },
       { h: 'Inelul', d: ['capetele fragmentului cu centromer se unesc: deleție (monosomie parțială) la ambele capete'] },
-      { h: 'Ce face', d: ['foarte instabil la mitoză, deci rar; efecte de regulă severe', 'cele mai frecvente: !!r(X), r(21), r(18), r(22), r(15)!!'] },
+      { h: 'Ce face', d: ['foarte instabil la mitoză, deci rar; efecte de regulă severe', 'cele mai frecvente: !!r(X), r(21), r(18)!!'] },
     ],
   },
   {
@@ -266,7 +265,7 @@ export const SLIDES = [
     points: [
       { h: 'Ce e', d: ['un fragment în dublu exemplar pe un cromozom; apare !!între doi omologi!!: fragmentul rupt de pe unul se fixează pe celălalt'] },
       { h: 'Două variante', d: ['în tandem (ordinea normală) sau în tandem inversat (ordine inversă)', 'mecanism: de obicei !!crossing-over inegal!! între omologi'] },
-      { h: 'Consecința', d: ['trisomie parțială pentru segmentul dublat', 'cele mai frecvente: dup12q (sindromul Pallister), dup17q (boala Charcot-Marie-Tooth)'] },
+      { h: 'Consecința', d: ['trisomie parțială pentru segmentul dublat', 'ex.: dup17q (boala Charcot-Marie-Tooth)'] },
     ],
   },
   {
@@ -277,7 +276,7 @@ export const SLIDES = [
     points: [
       { h: 'Paracentrică', d: ['ambele rupturi !!pe același braț!!, fragmentul rotit nu conține centromerul', 'morfologia cromozomului rămâne nemodificată'] },
       { h: 'Pericentrică', d: ['câte o ruptură pe fiecare braț, fragmentul rotit !!conține centromerul!!', 'poate modifica morfologia (dacă e mare)'] },
-      { h: 'Consecințe', d: ['de regulă fără efect fenotipic (doar ordinea genelor se schimbă), cu excepția rupturii în interiorul unei gene', 'tulburări de reproducere: sterilitate, avorturi spontane, copii malformați; ~1% din populație, risc 5–10%', '!!inv(9) pericentrică = variantă a normalului!!'] },
+      { h: 'Consecințe', d: ['de regulă fără efect fenotipic (doar ordinea genelor se schimbă)', 'tulburări de reproducere: sterilitate, avorturi spontane, copii malformați; ~1% din populație, risc 5–10%', '!!inv(9) pericentrică = variantă a normalului!!'] },
     ],
     say: 'Inversia rezultă prin ruperea cromozomului în două puncte și rotirea fragmentului cu 180 de grade; poate fi paracentrică sau pericentrică.',
   },
@@ -289,10 +288,9 @@ export const SLIDES = [
     points: [
       { h: 'Mecanismul clasic', d: ['eroare de mitoză: centromerul se clivează !!transversal!! (normal: longitudinal) → doi telocentrici'] },
       { h: 'Rezultatul', d: ['la metafaza următoare devin metacentrici cu brațe identice: i(Xp) și i(Xq)', 'un braț dublat (trisomie parțială), celălalt lipsă (monosomie parțială)'] },
-      { h: 'Cel mai frecvent', d: ['!!i(Xq)!!, la unele paciente cu sindrom Turner; în cartea 1 și i(17q)'] },
+      { h: 'Cel mai frecvent', d: ['!!i(Xq)!!, la unele paciente cu sindrom Turner'] },
     ],
-    xtra: 'Mecanism mai probabil (cartea 1): schimb inegal între cromatidele surori lângă centromer → un dicentric cu centromerele foarte apropiate, imposibil de văzut separat. Cromozomii marker (mar) apar ocazional, de origine greu de stabilit, de obicei în mozaic, ca un cromozom în plus: inele mici sau secvențe pericentromerice ale lui 15 sau X.',
-  },
+      },
 
   // ---------------- B · DOI CROMOZOMI ----------------
   {
@@ -303,7 +301,7 @@ export const SLIDES = [
     points: [
       { h: 'Mecanismul', d: ['în interfază, câte o ruptură pe !!doi cromozomi neomologi!!; fragmentele acentrice se schimbă reciproc'] },
       { h: 'Rezultatul', d: ['doi cromozomi derivați (der); complement !!echilibrat!!, fenotip normal', 'fragmentele egale nu se văd la colorarea uniformă: trebuie bandare de înaltă rezoluție, cariotipare spectrală sau FISH'] },
-      { h: 'Cât de des și ce riscă', d: ['1:400 de indivizi; mai des la bărbați cu sterilitate primară și la cupluri cu avorturi recurente; frecventă: între 11 și 22', 'gameți anormali în meioza I: risc teoretic 50%, !!practic 1–10%!!'] },
+      { h: 'Cât de des și ce riscă', d: ['1:400 de indivizi; mai des la bărbați cu sterilitate primară și la cupluri cu avorturi recurente', 'gameți anormali în meioza I: risc teoretic 50%, !!practic 1–10%!!'] },
     ],
     say: 'Translocația reciprocă e schimbul de fragmente între doi cromozomi neomologi rupți fiecare într-un punct; rezultă doi cromozomi derivați, cu un complement echilibrat.',
   },
@@ -315,7 +313,7 @@ export const SLIDES = [
     points: [
       { h: 'Translocația', d: ['reciprocă între 9 și 22: !!t(9;22)(q34;q11)!!', '9 se rupe în q34, lângă oncogena abl; 22 se rupe în q11, lângă gena bcr'] },
       { h: 'Rezultatul', d: ['der(22) = cromozomul Philadelphia (Ph); se formează !!gena hibridă bcr/abl!!, care codifică o proteinkinază cu rol în leucemogeneză'] },
-      { h: 'Unde', d: ['în măduva hematogenă la ~90% dintre bolnavii cu LMC (cartea 1, pag. 76: 95–97%)', 'clasic Ph lipsește la ~10%, dar PCR și Southern-blotting găsesc bcr/abl la 30–50% dintre aceștia'] },
+      { h: 'Unde', d: ['în măduva hematogenă la ~90% dintre bolnavii cu LMC (cartea 1: ~90% la pag. 67, 95–97% la pag. 76)'] },
     ],
   },
   {
@@ -326,7 +324,7 @@ export const SLIDES = [
     points: [
       { h: 'Cine participă', d: ['doar acrocentricii (13, 14, 15, 21, 22), !!nu și Y!!; se numește și fuziune centrică'] },
       { h: 'Ce se pierde', d: ['brațele scurte, fără efect: au copii multiple ale genelor de !!ARNr!!, care rămân pe ceilalți acrocentrici'] },
-      { h: 'Rezultatul', d: ['brațele lungi formează un derivat mono- sau pseudodicentric: !!45 de cromozomi!!', 'incidență 1:1000; cele mai frecvente: rob(13q14q) și rob(21q14q), 1:1300'] },
+      { h: 'Rezultatul', d: ['brațele lungi formează un derivat mono- sau pseudodicentric: !!45 de cromozomi!!', 'incidență 1:1000; cele mai frecvente: rob(13q14q) și rob(21q14q)'] },
     ],
     say: 'Translocația robertsoniană e fuziunea a doi cromozomi acrocentrici la centromer; brațele scurte se pierd fără efect, iar purtătorul are 45 de cromozomi și fenotip normal.',
   },
@@ -351,7 +349,7 @@ export const SLIDES = [
     points: [
       { h: 'Inserția (ins)', d: ['translocație nereciprocă: !!3 rupturi!! (2 pe un cromozom, 1 pe celălalt); fragmentul intră în poziție normală sau inversat', 'echilibrată, dar purtătorul poate avea copii cu monosomie sau trisomie parțială'] },
       { h: 'Dicentricul (dic)', d: ['translocație neechilibrată: fragmentele cu centromer se unesc, cele acentrice se pierd → !!45 de cromozomi!!', 'instabil la mitoză; de obicei un centromer se inactivează'] },
-      { h: 'Anomaliile cromatidice (în S / G2)', d: ['lacuna (gap): arie necolorată, mai mică decât diametrul cromatidei; ruptura: mai mare, cu fragmentul deplasat', 'interschimburi: triradial, tetraradial, multiradial; fragmentele acentrice rămân pe dinafară → !!micronuclei!!'] },
+      { h: 'Anomaliile cromatidice (în S / G2)', d: ['lacuna (gap): arie necolorată, mai mică decât diametrul cromatidei; ruptura: mai mare', 'interschimburi între cromatide: fragmentele acentrice rămân pe dinafară → !!micronuclei!!'] },
     ],
   },
 
@@ -364,22 +362,22 @@ export const SLIDES = [
     hud: ['cartea 1 pag. 71–72 · caietul pag. 48'],
     points: [
       { h: 'Plânsul', d: ['ca mieunatul de pisică, prin hipoplazia laringelui: !!semn patognomonic!!', 'se atenuează după 2 ani, ceea ce îngreunează diagnosticul'] },
-      { h: 'Fața și craniul', d: ['microcefalie, facies rotund „de lună plină”, hipertelorism, epicantus, fante antimongoloide, urechi jos inserate, micrognatism'] },
-      { h: 'Restul', d: ['deficit staturo-ponderal; metacarpiene și metatarsiene scurte, picior plat, scolioză; malformații cardiace și genito-urinare', 'DI sever (QI ≈ 20); incidență 1:50.000'] },
+      { h: 'Fața și craniul', d: ['microcefalie, facies rotund „de lună plină”, hipertelorism, epicantus, urechi jos inserate'] },
+      { h: 'Restul', d: ['!!DI sever!! (QI ≈ 20); malformații cardiace și genito-urinare; metacarpiene și metatarsiene scurte, picior plat, scolioză'] },
     ],
     why: 'Deleția brațului scurt al cromozomului 5 are mărime variabilă de la un pacient la altul. Sfat genetic: risc minim la deleția de novo, variabil dacă un părinte are o translocație.',
     say: 'Sindromul Cri du chat e produs de deleția brațului scurt al cromozomului 5, 5p−; semnul patognomonic e plânsul asemănător mieunatului de pisică.',
   },
   {
     scene: 'lists', anim: false,
-    sceneOpts: { cols: [['Wolf-Hirschhorn · 4p−', ['hipotrofie staturo-ponderală marcată', 'microcefalie, hipertelorism', 'arcade sprâncenare proeminente', 'rădăcina nazală lărgită: „cască de luptător grec”', 'urechi jos inserate, helix plat', 'DI sever, defect septal atrial / ventricular', '1/3 mor în primul an']], ['Anti-Down · 21q− sau r(21)', ['hipotrofie ponderală', 'microcefalie cu dolicocefalie', 'nas cu rădăcina ca o creastă, fante antimongoloide', 'microretrognatism: „profil de pasăre”', 'comisuri coborâte: „gură de crap”', 'hipertonie, gambe „în foarfecă”', 'supraviețuire de câteva luni']]], map: [[0, [0, 1, 2, 3, 4]], [0, [5, 6]], [1, [0, 1, 2, 3, 4, 5, 6]]] },
+    sceneOpts: { cols: [['Wolf-Hirschhorn · 4p−', ['microcefalie, hipertelorism', 'rădăcina nazală lărgită: „cască de luptător grec”', 'urechi jos inserate', 'DI sever, defect septal atrial / ventricular', '1/3 mor în primul an']], ['Anti-Down · 21q− sau r(21)', ['dolicocefalie, hipertonie', '„profil de pasăre”, „gură de crap”', 'supraviețuire de câteva luni']]], map: [[0, [0, 1, 2]], [0, [3, 4]], [1, [0, 1, 2]]] },
     spec: 'Static: două coloane cu semnele din cartea 1 (Wolf-Hirschhorn, anti-Down); se aprind semnele punctului.',
     kick: 'C · Wolf-Hirschhorn și anti-Down', title: 'Două deleții rare: 4p− cu „cască de luptător grec” și 21q− cu „profil de pasăre”',
     hud: ['cartea 1 pag. 72–73 · caietul pag. 48'],
     points: [
-      { h: 'Wolf-Hirschhorn · !!4p−!!', d: ['monosomie parțială 4, incidență 1:50.000; uneori se vede pe metafază, altfel înaltă rezoluție și FISH', 'microcefalie, hipertelorism, rădăcină nazală lărgită: facies de !!„cască de luptător grec”!!; urechi jos inserate'] },
-      { h: 'Evoluția', d: ['DI sever (QI sub 20), defect septal atrial sau ventricular; 1/3 mor în primul an', 'se face mereu cariotipul părinților (poate fi o translocație parentală)'] },
-      { h: 'Anti-Down (antimongolism)', d: ['pierderea unui segment din 21: 21q− sau r(21); foarte rar', 'dolicocefalie, !!„profil de pasăre”!!, „gură de crap”, hipertonie; malformații cardiace, renale, genitale; supraviețuire de câteva luni'] },
+      { h: 'Wolf-Hirschhorn · !!4p−!!', d: ['monosomie parțială 4; microcefalie, hipertelorism, rădăcină nazală lărgită: facies de !!„cască de luptător grec”!!; urechi jos inserate'] },
+      { h: 'Evoluția', d: ['!!DI sever!!, defect septal atrial sau ventricular; 1/3 mor în primul an', 'se face mereu cariotipul părinților (poate fi o translocație parentală)'] },
+      { h: 'Anti-Down (antimongolism)', d: ['pierderea unui segment din 21: 21q− sau r(21); foarte rar', 'dolicocefalie, !!„profil de pasăre”!!, „gură de crap”, hipertonie; supraviețuire de câteva luni'] },
     ],
   },
   {
@@ -388,39 +386,38 @@ export const SLIDES = [
     kick: 'C · Prader-Willi și Angelman', title: 'Hipotonie și apoi obezitate vs. ataxie și crize de râs',
     hud: ['cartea 1 pag. 73 · caietul pag. 48'],
     points: [
-      { h: 'Prader-Willi', d: ['nou-născut: hipotonie cu tulburări de deglutiție; apoi obezitate și bulimie', 'fante antimongoloide, mâini și picioare mici, hipogonadism, DI moderat, hipopigmentare, tulburări de comportament'] },
-      { h: 'Angelman', d: ['microcefalie, brahicefalie, prognatism; DI sever, !!absența vorbirii!!', 'tulburări de mers și echilibru, mișcări ataxice, crize comițiale, crize incontrolabile de râs'] },
-      { h: 'Microdeleții = genele contigue', d: ['sub 4 Mb, invizibile la tehnica clasică: le arată doar !!FISH!! cu sonde pentru regiunea presupus absentă'] },
+      { h: 'Prader-Willi', d: ['nou-născut: hipotonie cu tulburări de deglutiție; apoi obezitate și bulimie', 'hipogonadism, DI moderat, mâini și picioare mici'] },
+      { h: 'Angelman', d: ['DI sever, !!absența vorbirii!!', 'mers ataxic, crize comițiale, crize incontrolabile de râs'] },
+      { h: 'Microdeleții = genele contigue', d: ['invizibile la tehnica clasică: le arată doar !!FISH!! cu sonde pentru regiunea presupus absentă'] },
     ],
     say: 'Microdelețiile produc sindroame ale genelor contigue; Prader-Willi și Angelman au aceeași microdeleție, 15q11-13, paternă respectiv maternă.',
   },
   {
     scene: 'lists', anim: false,
-    sceneOpts: { cols: [['Williams · del(7)(q11.23)', ['dismorfie facială caracteristică', 'stenoză aortică supravalvulară', 'laxitate articulară', 'hipercalcemie', 'hipostatură, DI']], ['DiGeorge (SVCF) · 22q11.2', ['malformații cardiace 75–80%: Fallot, DSV', 'fața lungă, nas proeminent, retrognatism', 'anomalii ale palatului 60–85%', 'hipocalcemie neonatală (hipoparatiroidism)', 'hipoplazie timică, imunodeficiență', 'întârzierea limbajului; DI moderat 40%']]], map: [[0, [0, 1, 2, 3, 4]], [1, [0, 1, 2]], [1, [3, 4, 5]]] },
+    sceneOpts: { cols: [['Williams · del(7)(q11.23)', ['dismorfie facială', 'stenoză aortică supravalvulară', 'hipercalcemie', 'DI']], ['DiGeorge (SVCF) · 22q11.2', ['malformații cardiace: Fallot, DSV', 'fața lungă, nas proeminent, retrognatism', 'anomalii ale palatului', 'hipocalcemie neonatală (hipoparatiroidism)', 'hipoplazie timică, imunodeficiență', 'întârzierea limbajului, DI']]], map: [[0, [0, 1, 2, 3]], [1, [0, 1, 2]], [1, [3, 4, 5]]] },
     spec: 'Static: două coloane, Williams și DiGeorge; se aprind semnele punctului.',
     kick: 'C · Williams și DiGeorge', title: 'Williams: aorta și calciul crescut; DiGeorge: inima, palatul, calciul scăzut',
     hud: ['cartea 1 pag. 73–74 · caietul pag. 48'],
     points: [
-      { h: 'Williams · 7q11.23', d: ['dismorfie facială, !!stenoză aortică supravalvulară!!, laxitate articulară, hipercalcemie, hipostatură, DI'] },
-      { h: 'DiGeorge / velo-cardio-facial · !!22q11.2!!', d: ['85% del(22)(q11.2), 15% del(10)(p13); 1:2000–1:4000: una dintre cele mai frecvente, încă subdiagnosticată', 'malformații cardiace 75–80% (Fallot, stenoză / atrezie pulmonară, DSV), adesea primul semn; anomalii de palat 60–85%'] },
-      { h: 'DiGeorge: restul', d: ['!!hipocalcemie neonatală!! prin hipoparatiroidism congenital (poate fi singurul semn), hipoplazie timică, imunodeficiență', 'întârzierea limbajului, DI moderat în 40%; 8% mor în primele 6 luni; recurență 50% dacă un părinte are deleția'] },
+      { h: 'Williams · 7q11.23', d: ['dismorfie facială, !!stenoză aortică supravalvulară!!, !!hipercalcemie!!, DI'] },
+      { h: 'DiGeorge / velo-cardio-facial · !!22q11.2!!', d: ['malformații cardiace (Fallot, DSV), adesea primul semn; anomalii de palat, fața lungă, nas proeminent'] },
+      { h: 'DiGeorge: restul', d: ['!!hipocalcemie neonatală!! prin hipoparatiroidism congenital (poate fi singurul semn), hipoplazie timică, imunodeficiență', 'întârzierea limbajului, DI; recurență 50% dacă un părinte are deleția'] },
     ],
   },
 
   // ---------------- D · CANCER + EXERCIȚIILE ----------------
   {
     scene: 'lists', anim: false,
-    sceneOpts: { cols: [['Leucemii', ['LMC: t(9;22), Ph la 95–97%', 'LAM M3: t(15;17), aproape 100%', 'LAM M2: t(8;21)', 'LAM: +8 și −7 (numerice)', 'LLC: +12 la debut', 'SMD: del(5q), −7, +8']], ['Limfoame și tumori solide', ['Burkitt: t(8;14) la 75%', 'limfom folicular: t(14;18) la 85%', 'Hodgkin: mai ales numerice', 'retinoblastom: del(13)(q14)', 'tumora Wilms: del(11)(p13)', 'sarcom Ewing: t(11;22)', 'meningiom: −22 / del 22q']]], map: [[0, [0, 1, 2, 3, 4, 5]], [1, [0, 1, 2]], [1, [3, 4, 5, 6]]] },
+    sceneOpts: { cols: [['Leucemii', ['LMC: t(9;22) = cromozomul Ph', 'LAM M3: t(15;17)']], ['Limfoame și tumori solide', ['Burkitt: t(8;14)', 'limfom folicular: t(14;18)', 'retinoblastom: del(13)(q14)', 'tumora Wilms: del(11)(p13)']]], map: [[0, [0, 1]], [1, [0, 1]], [1, [2, 3]]] },
     spec: 'Static: două coloane cu anomaliile din cancer (cartea 1, pag. 74–78); se aprind rândurile punctului.',
     kick: 'D · Cancerul', title: 'În cancer cariotipul e instabil, iar translocațiile sunt cele mai frecvente',
     hud: ['cartea 1 pag. 74–78'],
     points: [
-      { h: 'Leucemiile', d: ['LMC: Ph, t(9;22); LAM M3: !!t(15;17), cea mai specifică!! dintre anomaliile din hemopatiile maligne', 'LAM: +8 și −7; LLC: +12 la debut; SMD: del(5q), −7, +8'] },
-      { h: 'Limfoamele', d: ['Burkitt: t(8;14) la 75%; limfomul folicular cu celule B: t(14;18) la 85%; Hodgkin: mai ales anomalii numerice'] },
-      { h: 'Tumorile solide', d: ['retinoblastom del(13)(q14), tumora Wilms del(11)(p13), sarcom Ewing t(11;22); meningiom: pierderea lui 22 / del 22q'] },
+      { h: 'Leucemiile', d: ['LMC: Ph, t(9;22); LAM M3: !!t(15;17), cea mai specifică!! dintre anomaliile din hemopatiile maligne'] },
+      { h: 'Limfoamele', d: ['Burkitt: t(8;14); limfomul folicular cu celule B: t(14;18)'] },
+      { h: 'Tumorile solide', d: ['retinoblastom del(13)(q14), tumora Wilms del(11)(p13)'] },
     ],
-    why: 'Instabilitatea genomică, caracteristică tuturor cancerelor, crește numărul mutațiilor; apar aneuploidii, anomalii structurale și amplificări genice, diferite chiar între celulele aceluiași bolnav. Dintre ele, cele mai frecvente sunt translocațiile.',
-    xtra: 'Cartea 1 dă multe alte translocații (LAL, LAM M4 / M5, lipoame, leiomioame). Aici sunt doar cele cerute cel mai probabil; la oral, ce contează e ideea: translocațiile sunt cele mai frecvente, iar Ph și t(15;17) sunt exemplele clasice.',
+    why: 'Instabilitatea genomică, caracteristică tuturor cancerelor, crește numărul mutațiilor; apar aneuploidii, anomalii structurale și amplificări genice. Dintre ele, cele mai frecvente sunt translocațiile.',
   },
   {
     scene: 'lists', anim: false,
@@ -434,7 +431,7 @@ export const SLIDES = [
       { h: 'Ex. 4 și 5 (din LP 3)', d: ['ex. 4 (Turner prepubertar): A limfedem congenital, B facies triunghiular, C epicantus, urechi jos inserate', 'ex. 5: A, B, C; D e falsă (anomaliile heterozomilor nu sunt foarte rare)'] },
       { h: 'Ex. 6 · purtătorul rob 13/21', d: ['6 tipuri de gameți (ca pe tabla de la LP 3); viabili anormali: trisomie 13 și trisomie 21 prin translocație', 'monosomiile 13 și 21 → avorturi spontane'] },
     ],
-    xtra: 'Ex. 2 D: sursa dă pentru DiGeorge despicătură palatină și malformații cardiace cianogene, nu despicătură labio-palatină. Dacă profesorul a vrut capcana „labio”, D e tot falsă; dacă nu, e adevărată. Ex. 4 D (hipertelorism, rădăcină nazală turtită, narine anteversate) nu apare la Turner în surse. La ex. 6 nu există un risc numeric în surse pentru 13/21; dacă se cere, spui gameții și care zigoți sunt viabili.',
+    xtra: 'Ex. 2 D: sursa dă pentru DiGeorge „despicătură palatină”, nu „labio-palatină”: dacă ai scris „labio”, D e falsă. La ex. 4 D și ex. 6 (riscul numeric) sursele nu dau cifre sau semne: presupun doar ce scrie mai sus.',
   },
 
   // ---------------- RECAPITULARE ----------------
@@ -486,7 +483,7 @@ import { ORAL, GLOS_ADD, TERMS_ADD } from './rec_oral.js';
   SLIDES.slice(iEnd + REC.length).forEach((s) => { s.kick = 'Recapitulare · ' + (s.kick === 'Capcane' ? 'Capcane' : 'Tot LP-ul pe o pagină'); });
   const last = SLIDES.length;
   START.hud = [`secțiunea de recapitulare · sl. ${iEnd + 1}–${last}`];
-  START.xtra = `Cum o folosești (~${(last - iEnd) * 4} min): citești subiectul, acoperi răspunsul, îl spui cu voce tare, apoi verifici. Înainte de un test-surpriză din LP ${N}: și baza testului, sl. 5–10. Formatul oralului nu e încă anunțat; e presupus un oral pe subiecte din LP-uri.`;
+  START.xtra = `Cum o folosești (~${(last - iEnd) * 4} min): citești subiectul, acoperi răspunsul, îl spui cu voce tare, apoi verifici. Înainte de testul-surpriză de marți 22.12 (LP 3 + LP 4): și baza testului LP ${N}, sl. 5–10. Formatul oralului nu e încă anunțat; e presupus un oral pe subiecte din LP-uri.`;
 }
 for (const g of GLOS_ADD) if (!GLOS.some((x) => x[0] === g[0])) GLOS.push(g);
 for (const t of TERMS_ADD) if (!TERMS.some((x) => x[0] === t[0])) TERMS.push(t);
