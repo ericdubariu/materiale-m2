@@ -298,7 +298,7 @@ export const SLIDES = [
     points: [
       { h: 'Cât de frecvent', d: ['cea mai frecventă boală cromozomială', 'cariotipul se face chiar dacă tabloul clinic e tipic'] },
       { h: 'Liberă, 92%', d: ['non-segregare meiotică la mamă, legată de !!vârsta maternă!!'] },
-      { h: 'Mozaic, 3%', d: ['non-disjuncție mitotică după fecundare'] },
+      { h: 'Mozaic, 3%', d: ['non-disjuncție mitotică după fecundare (eroare !!postzigotică!!): linii de 46 și 47'] },
       { h: 'Translocație robertsoniană, 5%', d: ['de obicei moștenită de la un părinte sănătos, purtător'] },
     ],
     say: 'Sindromul Down apare în 92% din cazuri prin trisomie 21 liberă, în 3% prin mozaicism și în 5% prin translocație robertsoniană, cel mai des t(14q;21q).',

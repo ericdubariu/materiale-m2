@@ -167,7 +167,7 @@ export const SLIDES = [
     hud: ['caietul pag. 46–47'],
     points: [
       { h: 'Translocația reciprocă (rcp)', d: ['câte o ruptură pe 2 cromozomi, fragmentele se schimbă: !!doi cromozomi derivați!!'] },
-      { h: 'Translocația robertsoniană (rob)', d: ['doi acrocentrici se unesc la centromer, brațele scurte se pierd: !!45 de cromozomi!!', 'ex. t(14q;21q)'] },
+      { h: 'Translocația robertsoniană (rob)', d: ['doi acrocentrici se unesc la centromer, brațele scurte se pierd: !!45 de cromozomi!!', 'ex. t(14q;21q); în formulă: 46,XX,der(14;21)(q10;q10),+21 (q10 = centromerul)'] },
       { h: 'Inserția (ins)', d: ['un fragment trece pe alt cromozom: 3 rupturi'] },
       { h: 'Dicentricul (dic)', d: ['două centromere pe același cromozom'] },
     ],
