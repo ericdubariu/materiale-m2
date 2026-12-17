@@ -27,6 +27,7 @@ export const GLOS = [
   ['+12', 'trisomia 12'], ['+8', 'trisomia 8'], ['−7', 'monosomia 7'],
   ['45,X', 'monosomie X (Turner)'], ['X', 'heterozomul X'], ['Y', 'heterozomul Y'], ['TEST', 'numele foii de test'], ['V1', 'varianta 1 a testului'], ['V2', 'varianta 2 a testului'], ['A–D', 'variantele de răspuns ale grilei'],
   ['EN', 'termenul în engleză'], ['ex.', 'de exemplu'], ['pag.', 'pagina'], ['cr.', 'cromozomul'], ['cap.', 'capitolul'], ['vs.', 'față de (versus)'], ['min', 'minute'],
+  ['XXY', 'cariotip cu un X în plus la băiat (Klinefelter)'], ['cen', 'centromerul'], ['pter', 'capătul (telomerul) brațului scurt'], ['qter', 'capătul (telomerul) brațului lung'], ['ISCN', 'sistemul internațional de nomenclatură citogenetică umană (EN: International System for Human Cytogenetic Nomenclature)'], ['h', 'constricția secundară (heteromorfism)'], ['upd', 'disomie uniparentală'], ['mat', 'matern'], ['pat', 'patern'], ['+mar', 'cromozom marker în plus'], ['10q+', 'brațul lung al cromozomului 10 alungit'], ['21q−', 'deleția brațului lung al cromozomului 21'], ['9qh+', 'constricția secundară de pe 9q alungită'], ['7q31', 'cromozomul 7, brațul lung, regiunea 3, banda 1'], ['18q22', 'cromozomul 18, brațul lung, regiunea 2, banda 2'], ['Xp21.2', 'cromozomul X, brațul scurt, regiunea 2, banda 1, subbanda 2'], ['p11', 'regiunea 1, banda 1 a brațului scurt'], ['p12', 'regiunea 1, banda 2 a brațului scurt'], ['q21', 'regiunea 2, banda 1 a brațului lung'], ['46,XX', 'cariotip normal feminin'], ['46,XY', 'cariotip normal masculin'],
 ];
 export const TERMS = [
   ['clastogen', 'clastogeni', 'agenți din mediu care rup cromozomii (radiații ionizante, unele chimicale, virusuri)'],
@@ -74,7 +75,7 @@ export const TERMS = [
   ['meningiom', 'meningiom', 'tumoră a meningelor'],
 ];
 
-const SURSA = ['caietul (Csép, 2021) pag. 43–50', 'cartea 1 (Pașcanu) cap. VI, pag. 58–78'];
+const SURSA = ['caietul (Csép, 2021) pag. 43–50, 79', 'cartea 1 (Pașcanu) pag. 58–74, 79–85'];
 
 export const SLIDES = [
   // ---------------- COPERTA + HARTA ----------------
@@ -87,20 +88,19 @@ export const SLIDES = [
       { h: 'Un singur cromozom', d: ['deleții, inel, duplicații, inversii, izocromozomi'] },
       { h: 'Doi cromozomi', d: ['translocații reciproce, robertsoniene, inserții, dicentrici'] },
       { h: 'Riscul pentru copii', d: ['purtătorul echilibrat e sănătos, dar face gameți dezechilibrați'] },
-      { h: 'Sindroamele', d: ['Cri du chat, Wolf-Hirschhorn, microdelețiile; cancerul'] },
+      { h: 'Sindroamele și formula', d: ['Cri du chat, Wolf-Hirschhorn, microdelețiile; cancerul; nomenclatura ISCN'] },
     ],
   },
   {
     scene: 'guide2', anim: false, spec: 'Static: 7 benzi cu părțile deck-ului și intervalele de slide-uri; jos, caseta cu aplicațiile practice.',
-    sceneOpts: { rows: [['Așa arată testul', 'slide-urile 3–4'], ['Test-surpriză · baza', '5–10'], ['A · Un singur cromozom', '11–17'], ['B · Doi cromozomi', '18–22'], ['C · Sindroamele', '23–26'], ['D · Cancer + exercițiile', '27–28'], ['Recapitulare', '29']], hot: [0, 1], groups: [[0, 1], [2, 3, 4, 5], []], apps: ['desenezi tipurile\nde anomalii', 'recunoști fenotipurile\npe poze', 'gameții purtătorului\nrob(14q21q), rob(21q21q)'] },
+    sceneOpts: { rows: [['Așa arată testul', 'slide-urile 3–4'], ['Test-surpriză · baza', '5–10'], ['A · Un singur cromozom', '11–17'], ['B · Doi cromozomi', '18–22'], ['C · Sindroamele', '23–26'], ['D–E · Cancer + nomenclatura', '27–29'], ['F · Exercițiile', '30'], ['Recapitulare', '31']], hot: [0, 1], groups: [[0, 1], [2, 3, 4, 5, 6], []], apps: ['desenezi tipurile\nde anomalii', 'recunoști fenotipurile\npe poze', 'gameții purtătorului\nrob(14q21q), rob(21q21q)'] },
     kick: 'Înainte să începi', title: 'Întâi testul și baza lui, apoi tot LP-ul pentru oral',
-    hud: ['caietul pag. 43–50 · cartea 1 pag. 58–78'],
+    hud: ['tematica oficială: cartea 1 pag. 58–74, 79–85 · caietul pag. 43–50, 79'],
     points: [
       { h: 'Testul-surpriză de marți 22.12', d: ['!!9 grile!! din LP 3 + LP 4 (aici: LP 4)', 'slide-urile 3–4: cum arată și unde se greșește; 5–10: baza, pe scurt'] },
-      { h: 'Examenul final de LP (oral)', d: ['înveți părțile A–D și exersezi cu voce tare caseta **„La oral spui așa”**'] },
+      { h: 'Examenul final de LP (oral)', d: ['înveți părțile A–F și exersezi cu voce tare caseta **„La oral spui așa”**'] },
       { h: 'Aplicațiile practice (cartea 1)', d: ['proiecția tipurilor de anomalii și a fenotipurilor', 'mecanismul și efectele reproductive ale rob(14q21q) și rob(21q21q)'] },
     ],
-    xtra: 'Tematica LP 4 nu e confirmată oficial: deck-ul urmează caietul pag. 43–50 și cartea 1 cap. VI (presupus). Dacă tematica e alta, se corectează.',
   },
 
   // ---------------- AȘA ARATĂ TESTUL ----------------
@@ -309,11 +309,11 @@ export const SLIDES = [
     scene: 'tiles', anim: false, sceneOpts: { tiles: ['ph'], cols: 1, max: 62, map: [[0], [0], [0]] },
     spec: 'Static: o plăcuță mare: cromozomul 9 (AB|CD + segmentul abl, galben) și 22 (K| + segmentul bcr, albastru, + MN) → der(9) = AB|CDMN și der(22) = Ph = K| bcr abl.',
     kick: 'B · Cromozomul Philadelphia', title: 't(9;22): gena hibridă bcr/abl din leucemia mieloidă cronică',
-    hud: ['cartea 1 pag. 67, 76 · caietul pag. 46'],
+    hud: ['cartea 1 pag. 67 · caietul pag. 46'],
     points: [
       { h: 'Translocația', d: ['reciprocă între 9 și 22: !!t(9;22)(q34;q11)!!', '9 se rupe în q34, lângă oncogena abl; 22 se rupe în q11, lângă gena bcr'] },
       { h: 'Rezultatul', d: ['der(22) = cromozomul Philadelphia (Ph); se formează !!gena hibridă bcr/abl!!, care codifică o proteinkinază cu rol în leucemogeneză'] },
-      { h: 'Unde', d: ['în măduva hematogenă la ~90% dintre bolnavii cu LMC (cartea 1: ~90% la pag. 67, 95–97% la pag. 76)'] },
+      { h: 'Unde', d: ['în măduva hematogenă la !!~90%!! dintre bolnavii cu LMC (cartea 1, pag. 67)'] },
     ],
   },
   {
@@ -408,22 +408,50 @@ export const SLIDES = [
   // ---------------- D · CANCER + EXERCIȚIILE ----------------
   {
     scene: 'lists', anim: false,
-    sceneOpts: { cols: [['Leucemii', ['LMC: t(9;22) = cromozomul Ph', 'LAM M3: t(15;17)']], ['Limfoame și tumori solide', ['Burkitt: t(8;14)', 'limfom folicular: t(14;18)', 'retinoblastom: del(13)(q14)', 'tumora Wilms: del(11)(p13)']]], map: [[0, [0, 1]], [1, [0, 1]], [1, [2, 3]]] },
-    spec: 'Static: două coloane cu anomaliile din cancer (cartea 1, pag. 74–78); se aprind rândurile punctului.',
+    sceneOpts: { cols: [['De unde vin', ['instabilitatea genomică', 'e caracteristică tuturor cancerelor', 'crește numărul mutațiilor']], ['Ce apare în celule', ['aneuploidii', 'anomalii structurale', 'amplificări genice', 'cele mai frecvente: translocațiile']]], map: [[0, [0, 1, 2]], [1, [0, 1, 2]], [1, [3]]] },
+    spec: 'Static: două coloane cu modificările citogenetice din cancer (cartea 1, pag. 74); se aprind rândurile punctului.',
     kick: 'D · Cancerul', title: 'În cancer cariotipul e instabil, iar translocațiile sunt cele mai frecvente',
-    hud: ['cartea 1 pag. 74–78'],
+    hud: ['cartea 1 pag. 74'],
     points: [
-      { h: 'Leucemiile', d: ['LMC: Ph, t(9;22); LAM M3: !!t(15;17), cea mai specifică!! dintre anomaliile din hemopatiile maligne'] },
-      { h: 'Limfoamele', d: ['Burkitt: t(8;14); limfomul folicular cu celule B: t(14;18)'] },
-      { h: 'Tumorile solide', d: ['retinoblastom del(13)(q14), tumora Wilms del(11)(p13)'] },
+      { h: 'Cauza', d: ['!!instabilitatea genomică!!, caracteristică tuturor cancerelor', 'crește numărul mutațiilor care duc la neoplazie'] },
+      { h: 'Ce anomalii apar', d: ['numerice (aneuploidii), structurale și amplificări genice', 'au un înalt polimorfism: pot fi diferite în celulele aceluiași individ'] },
+      { h: 'Cea mai frecventă', d: ['!!translocațiile!! sunt cele mai frecvente anomalii din cancerele umane', 'exemplul din LP: cromozomul Philadelphia, t(9;22), în LMC (sl. 19)'] },
     ],
-    why: 'Instabilitatea genomică, caracteristică tuturor cancerelor, crește numărul mutațiilor; apar aneuploidii, anomalii structurale și amplificări genice. Dintre ele, cele mai frecvente sunt translocațiile.',
+  },
+
+  // ---------------- E · NOMENCLATURA (cartea 1 pag. 79–85, caietul pag. 79) ----------------
+  {
+    scene: 'lists', anim: false,
+    sceneOpts: { cols: [['Formula', ['46,XX · 46,XY = normal', '45,X · 47,XXY', '47,XX,+21 = trisomie 21', '46,XY,10q+ · 46,XX,21q−', '45,X/46,XX = mozaic']], ['Simboluri', ['p scurt · q lung · cen', 'pter / qter = telomerele', 'del · dup · inv · i · r', 't · rcp · rob · ins · dic', 'der · mar · h · upd · mat / pat']]], map: [[0, [0, 1]], [0, [2, 3]], [0, [4]], [1, [0, 1, 2, 3, 4]]] },
+    spec: 'Static: două coloane, formulele de cariotip și simbolurile ISCN (cartea 1, pag. 79–82; caietul pag. 79); se aprind rândurile punctului.',
+    kick: 'E · Nomenclatura (ISCN)', title: 'Cariotipul se scrie: numărul, virgulă, sexul, apoi anomalia',
+    hud: ['cartea 1 pag. 79–82 · caietul pag. 79'],
+    points: [
+      { h: 'Ordinea în formulă', d: ['!!numărul total de cromozomi, virgulă, cromozomii sexuali!!: 46,XX; 46,XY; 45,X; 47,XXY', 'autozomii se scriu doar dacă sunt implicați, după cromozomii sexuali'] },
+      { h: 'Semnul + sau −', d: ['!!înaintea numărului!! = cromozom întreg în plus / minus: 47,XX,+21 (trisomie 21)', 'după p sau q = material în plus / minus pe braț: 46,XY,10q+; 46,XX,21q−'] },
+      { h: 'Mozaicul', d: ['liniile celulare se separă cu !!„/”!!', 'întâi linia cu cei mai puțini cromozomi: 45,X/46,XX; 45,X/46,XX/47,XXX'] },
+      { h: 'Simbolurile anomaliilor', d: ['del, dup, inv, i, r, t, rcp, rob, ins, dic, der, mar; h = constricția secundară (46,XY,9qh+)', 'exemple: 46,X,i(Xq); 46,XY,r(21); 47,XX,+mar (cromozom marker, neidentificat)'] },
+    ],
+    why: 'Toată lumea descrie cariotipul la fel, după regulile ISCN (ultima revizie: ISCN 2020). Așa, o singură formulă îți spune câți cromozomi are pacientul, ce sex genetic și ce anomalie.',
+  },
+  {
+    scene: 'lists', anim: false,
+    sceneOpts: { cols: [['Locusul', ['7q31 = cromozomul 7, brațul q,', 'regiunea 3, banda 1', 'p11 = „unu-unu”', '18q22.1 = subbandă', 'Xp21.2']], ['Prescurtat vs detaliat', ['46,XY,del(4)(p12)', '46,XX,del(1)(pter→q21:)', '45,XX,rob(13;14)(p11;q11)', '46,X,i(Xq)', 'în practică: prescurtat']]], map: [[0, [0, 1, 2]], [0, [3, 4]], [1, [0, 2, 3]], [1, [1, 4]]] },
+    spec: 'Static: două coloane, citirea unui locus și cele două sisteme de notare (cartea 1, pag. 82–85; caietul pag. 79); se aprind rândurile punctului.',
+    kick: 'E · Nomenclatura (ISCN)', title: 'Locusul se citește invers, iar anomalia are două paranteze',
+    hud: ['cartea 1 pag. 82–85 · caietul pag. 79'],
+    points: [
+      { h: 'Locusul: cromozom, braț, regiune, bandă', d: ['!!7q31!! = banda 1 a regiunii 3 de pe brațul lung al cromozomului 7 (se citește invers)', 'regiunile și benzile se numără !!de la centromer spre telomer!!; p11 se citește „unu-unu”, nu „unsprezece”'] },
+      { h: 'Subbenzile', d: ['tehnicile fine (prometafaza) împart banda: 18q22 → 18q22.1, 18q22.2, 18q22.3', 'ex.: Xp21.2 = banda 1, subbanda 2 a regiunii 2 de pe brațul scurt al lui X'] },
+      { h: 'Sistemul prescurtat', d: ['număr, sex, simbolul anomaliei, apoi !!două paranteze!!: (cromozomul) (punctul de ruptură): 46,XY,del(4)(p12)', 'mai mulți cromozomi: în ordinea mărimii, separați cu „;”; cromozomii sexuali sau cel receptor se scriu primii'] },
+      { h: 'Sistemul detaliat', d: ['a doua paranteză descrie cromozomul de la un telomer la altul: !!de la pter la qter!!; dacă lipsește pter, de la qter', 'ex.: 46,XX,del(1)(pter→q21:); în practica medicală se folosește mai ales sistemul prescurtat'] },
+    ],
   },
   {
     scene: 'lists', anim: false,
     sceneOpts: { cols: [['Ex. 1–3', ['1. doi cromozomi + 2 rupturi: C, D', '2. false: A (paracentrica nu schimbă forma)', '2. D: atenție, sursa zice despicătură palatină', '3. deleții: A, B, D', '3. C greșit: peri / para = inversii']], ['Ex. 4–6', ['4. Turner prepubertar: A, B, C', '4. D greșit: nu e din Turner', '5. heterozomi: A, B, C', '5. D greșit: nu sunt foarte rare', '6. rob 13/21: 6 tipuri de gameți', '6. viabil anormal: trisomie 13 sau 21']]], map: [[0, [0]], [0, [1, 2, 3, 4]], [1, [0, 1, 2, 3]], [1, [4, 5]]] },
     spec: 'Static: două coloane cu răspunsurile la exercițiile din caiet (pag. 49–50); se aprind răspunsurile punctului.',
-    kick: 'D · Exercițiile din caiet', title: 'Exercițiile de la pag. 49–50, rezolvate',
+    kick: 'F · Exercițiile din caiet', title: 'Exercițiile de la pag. 49–50, rezolvate',
     hud: ['caietul pag. 48–50'],
     points: [
       { h: 'Ex. 1 · doi cromozomi, două rupturi', d: ['!!C (translocație reciprocă) și D (robertsoniană)!!; inversia și deleția interstițială sunt pe un singur cromozom', 'figura „cr. 2 / der 2” de la pag. 48–49 o identifici la LP, după desen'] },
@@ -448,7 +476,8 @@ export const SLIDES = [
         ['Translocații', 'reciprocă 1:400, risc practic 1–10%; robertsoniană 1:1000, !!45 de cromozomi!!; 14/21: 10% mamă, 1–3% tată; 21/21: 100%'],
         ['Deleții vizibile', 'Cri du chat 5p− (plâns de pisică), Wolf-Hirschhorn 4p− (cască de luptător grec)'],
         ['Microdeleții (FISH)', 'Prader-Willi 15q11-13 paternă, Angelman 15q11-13 maternă, Williams 7q11.23, DiGeorge 22q11.2'],
-        ['Cancer', 'translocațiile sunt cele mai frecvente; Ph = t(9;22), bcr/abl, în LMC; t(15;17) în LAM M3'],
+        ['Cancer', 'instabilitate genomică; aneuploidii, anomalii structurale, amplificări; cele mai frecvente: translocațiile (ex. Ph = t(9;22), bcr/abl, în LMC)'],
+        ['Nomenclatura', 'număr, virgulă, sex, anomalie: 47,XX,+21; mozaic cu „/” (45,X/46,XX); 7q31 = cr. 7, braț q, regiunea 3, banda 1; prescurtat del(4)(p12), detaliat pter→qter'],
       ],
     },
   },

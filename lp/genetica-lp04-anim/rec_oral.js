@@ -72,7 +72,7 @@ export const ORAL = [
     ],
     [
      "Cancerul",
-     "translocațiile, cele mai frecvente; Ph = t(9;22), bcr/abl în LMC; t(15;17) în LAM M3 (sl. 19, 27)"
+     "translocațiile, cele mai frecvente (instabilitate genomică); Ph = t(9;22), bcr/abl în LMC (sl. 19, 27)"
     ]
    ]
   }

@@ -24,6 +24,7 @@ export const GLOS = [
   ['EN', 'termenul în engleză'], ['ex.', 'de exemplu'], ['pag.', 'pagina'], ['cr.', 'cromozomul'], ['cap.', 'capitolul'], ['vs.', 'față de (versus)'], ['min', 'minute'],
 ];
 export const TERMS = [
+  ['corpuscul Barr', 'corpusculi Barr', 'cromatina X: un cromozom X condensat, vizibil în nucleu'],
   ['aneuploid', 'aneuploidie', 'un cromozom (sau 2–3) în plus sau în minus față de 46'],
   ['poliploid', 'poliploidie', 'unul sau mai multe seturi întregi (n = 23) în plus'],
   ['heterozom', 'heterozomi', 'cromozomii sexuali (X, Y); sinonim: gonozomi'],
@@ -84,7 +85,7 @@ export const TERMS = [
   ['nodulochistic', 'acnee nodulochistică', 'acnee cu noduli și chisturi'],
 ];
 
-const SURSA = ['caietul (Csép, 2021) pag. 33–41', 'cartea 1 (Pașcanu) cap. IV–V, pag. 41–57'];
+const SURSA = ['caietul (Csép, 2021) pag. 33–42', 'cartea 1 (Pașcanu) pag. 41–56'];
 const TRI = (head) => ({ head, panels: [
   { k: 'set', t: 'trisomie 21 liberă', pct: '92%', set: [['21', 'm'], ['21', 'p'], ['21', 'x']], f: '47,XY,+21' },
   { k: 'mos', t: 'mozaicism', pct: '3%', a: [['21', 'm'], ['21', 'p']], b: [['21', 'm'], ['21', 'p'], ['21', 'x']], f: '46,XY/47,XY,+21' },
@@ -109,13 +110,12 @@ export const SLIDES = [
     scene: 'guide2', anim: false, spec: 'Static: 6 benzi cu părțile deck-ului și intervalele de slide-uri; jos, caseta cu aplicațiile practice.',
     sceneOpts: { rows: [['Așa arată testul', 'slide-urile 3–4'], ['Test-surpriză · baza', '5–10'], ['A · Mutațiile de număr', '11–14'], ['B · Sindroamele autozomale', '15–23'], ['C · Sindroamele heterozomale', '24–28'], ['Capcane + recapitulare', '29–30']], hot: [0, 1], groups: [[0, 1], [2, 3, 4], []], apps: ['recunoști semnele\npe poze (albume)', 'cariotip bandat\npe metafaze', 'diagnosticul\ncitogenetic'] },
     kick: 'Înainte să începi', title: 'Întâi testul și baza lui, apoi tot LP-ul pentru oral',
-    hud: ['caietul pag. 33–41 · cartea 1 pag. 41–57'],
+    hud: ['tematica oficială: cartea 1 pag. 41–56 · caietul pag. 33–42'],
     points: [
       { h: 'Testul-surpriză de marți 22.12', d: ['!!9 grile!! din LP 3 și LP 4 (acest deck: LP 3)', 'slide-urile 3–4: cum arată și unde se greșește; 5–10: baza, pe scurt'] },
       { h: 'Examenul final de LP (oral)', d: ['înveți părțile A–C și exersezi cu voce tare caseta **„La oral spui așa”**'] },
       { h: 'Aplicațiile practice de la LP (cartea 1)', d: ['recunoști modificările fenotipice pe diapozitive și albume foto', 'faci cariotipul bandat pe metafaze și pui diagnosticul citogenetic'] },
     ],
-    xtra: 'Tematica oficială a LP 3 nu e confirmată. Am presupus caietul pag. 33–42 și cartea 1 cap. IV–V.',
   },
 
   // ---------------- AȘA ARATĂ TESTUL ----------------
@@ -444,7 +444,7 @@ export const SLIDES = [
     hud: ['caietul pag. 38 · cartea 1 pag. 51'],
     points: [
       { h: 'Severitate mai redusă', d: ['decât aneuploidiile autozomale, cu !!prognostic mai bun!!', 'în schimb, frecvent disgenezii gonadale și sterilitate'] },
-      { h: 'Numărul de X', d: ['cu cât sunt mai mulți X, cu atât dizabilitatea intelectuală și trăsăturile dismorfice sunt !!mai exprimate!!'] },
+      { h: 'Numărul de X și cromatina sexuală', d: ['cu cât sunt mai mulți X, cu atât dizabilitatea intelectuală și trăsăturile dismorfice sunt !!mai exprimate!!', 'testul Barr (cromatina X): **negativ** în 45,X omogen; **pozitiv**, cu unul sau doi corpusculi Barr, în 47,XXX și 47,XXY; diagnosticul îl pune cariotipul'] },
       { h: 'Tetra- și pentasomii', d: ['există doar la heterozomi: 48,XXXY, 48,XXYY, 49,XXXXY'] },
     ],
   },
@@ -455,7 +455,7 @@ export const SLIDES = [
     kick: 'C · Sindromul Turner (45,X)', title: 'Turner: singura monosomie viabilă, cu statură mică și fără pubertate',
     hud: ['caietul pag. 38 · cartea 1 pag. 51–53'],
     points: [
-      { h: 'Cariotipul', d: ['!!singura monosomie viabilă!! la om', '45,X omogen 50–60%; mozaic 25% (45,X/46,XX sau 45,X/46,XX/47,XXX); restul: anomalii structurale ale lui X'] },
+      { h: 'Cariotipul', d: ['!!singura monosomie viabilă!! la om', '45,X omogen 50–60%; mozaic 25% (45,X/46,XX sau 45,X/46,XX/47,XXX); restul: anomalii structurale ale lui X', 'testul Barr (cromatina X) e **negativ** în monosomia omogenă; în mozaic are valoare redusă, deci cariotipul e esențial'] },
       { h: 'Prepubertar', d: ['retard major de creștere, până la −3 DS', 'facies triunghiular cu aspect matur'] },
       { h: 'Gâtul, toracele, membrele', d: ['pterygium coli, inserție pilară în trident inversat', 'torace lățit, cubitus valgus, malformații renale și cardiace'] },
       { h: 'La pubertate', d: ['fără caractere sexuale secundare (amastie / hipomastie, organe genitale infantile, fără pilozitate), !!amenoree primară!! cu sterilitate primară, hipogonadism hipergonadotrop', 'intelectul e !!normal!!'] },
@@ -471,9 +471,9 @@ export const SLIDES = [
     ], map: [0, 1, 2] },
     spec: 'Static: trei panouri: trei X (al treilea galben) = 47,XXX; două celule (XX și XXX) = mozaic; X, Y și un Y galben = 47,XYY.',
     kick: 'C · Triplo X și XYY', title: 'Triplo X și XYY: cariotip anormal, semne puține',
-    hud: ['caietul pag. 38–39 · cartea 1 pag. 54–57'],
+    hud: ['caietul pag. 38–39 · cartea 1 pag. 54–56'],
     points: [
-      { h: 'Triplo X: cariotipul', d: ['trisomie X omogenă (47,XXX) sau mozaic (46,XX/47,XXX); simptomatologie necaracteristică'] },
+      { h: 'Triplo X: cariotipul', d: ['trisomie X omogenă (47,XXX) sau mozaic (46,XX/47,XXX); simptomatologie necaracteristică', 'cromatina X **pozitivă**: unul sau doi corpusculi Barr'] },
       { h: 'Triplo X: semnele', d: ['tulburări menstruale, avorturi spontane repetate sau sterilitate', '!!intelect liminar!!, deseori probleme educaționale'] },
       { h: 'XYY (Jacob)', d: ['un Y în plus: 47,XYY; dismorfism necaracteristic (uneori acnee nodulochistică)', '!!intelect normal!!; dificultăți de vorbire'] },
     ],
@@ -485,7 +485,7 @@ export const SLIDES = [
     kick: 'C · Sindromul Klinefelter (47,XXY)', title: 'Klinefelter: băiat înalt, fără pubertate completă și steril',
     hud: ['caietul pag. 39 · cartea 1 pag. 54–56'],
     points: [
-      { h: 'Cariotipul', d: ['principala cauză de !!infertilitate!! sau hipogonadism masculin', '47,XXY omogen !!85%!!; mozaic 46,XY/47,XXY; rar 48,XXXY sau 49,XXXXY'] },
+      { h: 'Cariotipul', d: ['principala cauză de !!infertilitate!! sau hipogonadism masculin', '47,XXY omogen !!85%!!; mozaic 46,XY/47,XXY; rar 48,XXXY sau 49,XXXXY', 'cromatina X și cromatina Y **pozitive** (unul sau doi corpusculi Barr)'] },
       { h: 'Prepubertar', d: ['puțin caracteristic: statură înaltă, aspect gracil, dificultăți școlare'] },
       { h: 'La pubertate', d: ['fără caractere sexuale secundare: fără pilozitate, adipozitate de tip ginoid, corp de tip feminin, organe genitale externe infantile, ginecomastie'] },
       { h: 'Gonadele', d: ['azoospermie cu sterilitate primară; !!hipogonadism hipergonadotrop!!'] },
@@ -535,9 +535,9 @@ export const SLIDES = [
         ['Down (+21)', '92% liberă, 3% mozaic, 5% translocație; hipotonie, brahicefalie, plica simiană; peste 60 de ani'],
         ['Patau (+13)', 'liberă, mozaic 5%, translocație; linia mediană, holoprozencefalie; prognostic rezervat'],
         ['Edwards (+18)', 'liberă, mozaic, parțială; hipertonie, dolicocefalie, degetele 2 și 5 peste 3 și 4'],
-        ['Turner (45,X)', '!!singura monosomie viabilă!!; 50–60% omogen, 25% mozaic; statură mică, pterygium, amenoree primară; intelect normal'],
-        ['Triplo X (47,XXX)', 'necaracteristic; tulburări menstruale, avorturi; intelect liminar'],
-        ['Klinefelter (47,XXY)', '85% omogen; înalt, ginecomastie, azoospermie; principala cauză de infertilitate masculină'],
+        ['Turner (45,X)', '!!singura monosomie viabilă!!; 50–60% omogen, 25% mozaic; testul Barr negativ; statură mică, pterygium, amenoree primară; intelect normal'],
+        ['Triplo X (47,XXX)', 'necaracteristic; cromatina X pozitivă (1–2 corpusculi Barr); tulburări menstruale, avorturi; intelect liminar'],
+        ['Klinefelter (47,XXY)', '85% omogen; cromatina X și Y pozitive; înalt, ginecomastie, azoospermie; principala cauză de infertilitate masculină'],
         ['XYY', 'intelect normal; acnee nodulochistică, dinți lungi; dificultăți de vorbire'],
       ],
     },
