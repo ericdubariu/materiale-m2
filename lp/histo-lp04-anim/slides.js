@@ -5,7 +5,7 @@
 export const GLOS = [
   ['LP', 'lucrarea practică'], ['HE', 'colorația hematoxilină-eozină'], ['HF', 'hematoxilina ferică'], ['OSPE', 'examen practic structurat pe stații'],
   ['DD', 'diagnostic diferențial'], ['EN', 'termenul în engleză'], ['LA', 'termenul în latină'], ['ob.', 'obiectivul'], ['p', 'puncte'],
-  ['PDF', 'fișier de document, pentru printat'], ['M2', 'Modulul 2'],
+  ['PDF', 'fișier de document, pentru printat'], ['M1', 'Modulul 1'], ['M2', 'Modulul 2'],
 ];
 export const TERMS = [
   ['fusiform', 'fusiformă', 'în formă de fus: subțire la capete, bombată la mijloc'],
@@ -36,7 +36,7 @@ export const SLIDES = [
       { h: 'Țesutul muscular neted · HE · jejun', d: ['fibre !!fusiforme!!, cu **un singur nucleu, central**'] },
       { h: 'Țesutul muscular striat scheletal · HE · limbă', d: ['fibre în panglică, cu !!striații!! și **nuclei multipli, periferici**'] },
     ],
-    xtra: 'Lista vine din tematica OSPE a Modulului 2 (preparatele 9 și 10). Tematica scrie „ileon” la mușchiul neted, LP-ul arată jejunul: la stație spui organul pe care îl vezi; descrierea musculară e aceeași.',
+    xtra: 'Tematica scrie „ileon” la mușchiul neted, LP-ul arată jejunul: la stație spui organul pe care îl vezi; descrierea musculară e aceeași.',
     beatDur: 6,
   },
   {
@@ -47,7 +47,7 @@ export const SLIDES = [
       { h: 'Organizarea', d: ['fibrele se dispun în **fascicule**', 'între fascicule: o cantitate variabilă de **țesut conjunctiv**'] },
       { h: 'Cele trei tipuri', d: ['**neted**, **striat scheletal**, **striat cardiac**', 'la LP 4: neted (jejun) și striat scheletal (limbă)'] },
     ],
-    xtra: 'Mușchiul cardiac nu are lamă la LP 4 și nu e în tematica OSPE a Modulului 2. EN: smooth / skeletal / cardiac muscle · LA: textus muscularis nonstriatus, textus muscularis striatus skeletalis.',
+    xtra: 'Mușchiul cardiac nu are lamă la LP 4 și nu e în tematica OSPE a Modulului 2.',
     beatDur: 6,
   },
   {
@@ -59,7 +59,7 @@ export const SLIDES = [
       { h: 'DD · 2 p', d: ['**o singură lamă**: cealaltă lamă din LP, cu colorația și organul (0,5 p) și !!3 trăsături × 0,5 p!!'] },
     ],
     why: 'Ambele lame sunt **HE**, deci punctul eliminatoriu îl iei pe **tipul de mușchi**: fusiform cu nucleu central (neted) sau panglică striată cu nuclei periferici (striat).',
-    xtra: 'Fișa e cea oficială a disciplinei (Histologie, „O.S.P.E. – Fișa de evaluare”); pentru Modulul 2 nu a apărut altă fișă pe Teams sau pe grupuri.',
+    xtra: 'Presupus: fișa e cea din M1 (Histologie, „O.S.P.E. – Fișa de evaluare”); pentru M2 nu a apărut alta pe Teams sau pe grupuri.',
     beatDur: 6,
   },
   // ---------------- LAMA 1 · MUȘCHI NETED ----------------
@@ -72,7 +72,6 @@ export const SLIDES = [
       { h: 'Musculara', d: ['tunica de !!țesut muscular neted!!, formată din **două straturi suprapuse**'] },
       { h: 'Seroasa', d: ['tunica externă, subțire'] },
     ],
-    xtra: 'Musculara e tunica pe care o descrii la stație; mucoasa și submucoasa le numești ca să arăți că ai recunoscut organul. EN: mucosa, submucosa, muscularis externa, serosa.',
     beatDur: 6.5,
   },
   {
@@ -82,7 +81,6 @@ export const SLIDES = [
       { h: 'Stratul intern', d: ['fibre orientate !!circular!!', 'pe secțiune apar !!secționate longitudinal!!: alungite, fusiforme, citoplasmă eozinofilă, **nucleu central, alungit, hipocrom**'] },
       { h: 'Stratul extern', d: ['fibre dispuse **longitudinal**', 'pe secțiune apar **secționate transversal**: rotunde sau ovalare, citoplasmă eozinofilă, **nucleu central, rotund**'] },
     ],
-    xtra: 'Nucleul pare rotund în stratul extern doar pentru că e tăiat de-a curmezișul: e același nucleu alungit, văzut din capăt.',
     beatDur: 7,
   },
   {
@@ -94,7 +92,6 @@ export const SLIDES = [
       { h: 'Stratul extern: longitudinal', d: ['fibrele merg de-a lungul tubului; aceeași secțiune le taie !!de-a curmezișul!!: **rotunde-ovalare**'] },
       { h: 'Pe lamă', d: ['de aceea vezi **două straturi suprapuse**, cu aspect diferit, deși e același țesut'] },
     ],
-    xtra: 'Același principiu îl folosești la orice organ tubular: forma fibrei pe lamă îți spune cum era orientată față de planul de secțiune.',
     beatDur: 8,
   },
   {
@@ -106,7 +103,6 @@ export const SLIDES = [
       { h: 'Nucleul', d: ['!!un singur nucleu, central!!, **hipocrom, alungit**', 'cu axul lung **paralel** cu axul lung al celulei'] },
       { h: 'Fasciculele', d: ['majoritatea fibrelor sunt în fascicule, așa încât !!extremitatea unei fibre se găsește la mijlocul fibrei vecine!!'] },
     ],
-    xtra: 'Așezarea „în cărămidă” umple spațiul: capătul subțire al unei fibre stă lângă partea bombată a vecinei. EN: smooth muscle cell · LA: myocytus nonstriatus.',
     beatDur: 7,
   },
   {
@@ -118,7 +114,7 @@ export const SLIDES = [
       { h: 'Fibrele izolate', d: ['celule **fusiforme**, citoplasmă eozinofilă, omogenă, **un nucleu unic, central, hipocrom, alungit**'] },
       { h: 'Fasciculele', d: ['de grosime și cu **orientare variabilă**: !!aspect de rețea!!'] },
     ],
-    xtra: 'Preparatul de broască e în LP ca să vezi fibra netedă întreagă, izolată. La OSPE, lama din tematică e jejunul (ileonul).',
+    xtra: 'Broasca e doar în LP. La OSPE, lama din tematică e jejunul (ileonul).',
     beatDur: 7,
   },
   {
@@ -214,7 +210,6 @@ export const SLIDES = [
       { h: 'Sarcoplasma', d: ['citoplasmă !!eozinofilă, heterogenă!!: **sarcoplasma**'] },
       { h: 'Țesutul conjunctiv', d: ['în **cantitate mică**, cu **vase, nervi și glande salivare mici**'] },
     ],
-    xtra: 'În limbă fasciculele merg în trei direcții, de aceea pe aceeași lamă vezi fibre și pe lung, și de-a curmezișul (manual). EN: skeletal muscle fibre, sarcolemma, sarcoplasm.',
     beatDur: 6.5,
   },
   {
@@ -226,7 +221,6 @@ export const SLIDES = [
       { h: 'Striațiile transversale', d: ['alternanța regulată de **discuri clare** (palid eozinofile) și **discuri întunecate** (puternic eozinofile)', 'perpendiculare pe axul fibrei, paralele între ele, la distanțe egale'] },
       { h: 'Nucleii', d: ['!!multipli, alungiți, la periferie, sub sarcolemă!!, hipocromi', 'cu axul lung paralel cu axul lung al celulei'] },
     ],
-    xtra: 'Discurile întunecate sunt benzile A, cele clare benzile I (manual). EN: myofibrils, A band, I band.',
     beatDur: 7.5,
   },
   {
@@ -238,7 +232,6 @@ export const SLIDES = [
       { h: 'Discurile', d: ['alternanța regulată de **discuri clare și întunecate** din structura miofibrilelor: !!striațiile transversale!!', 'perpendiculare pe axul fibrei, paralele între ele'] },
       { h: 'Nucleii', d: ['**multipli**, așezați !!la periferie, sub sarcolemă!!'] },
     ],
-    xtra: 'Discurile clare și întunecate ale miofibrilelor vecine stau la același nivel, aliniate pe toată lățimea fibrei: de aceea dungile transversale se văd și la HE. Miofibrilele ocupă aproape toată fibra și împing nucleii la periferie (manual).',
     beatDur: 8,
   },
   {
@@ -249,7 +242,6 @@ export const SLIDES = [
       { h: 'Nucleii', d: ['fără nucleu sau cu unul, **maxim doi**, în funcție de nivelul secțiunii', 'situați !!la periferie, sub sarcolemă!!'] },
       { h: 'Miofibrilele', d: ['apar ca **puncte fine eozinofile**, dispuse în grupuri', 'delimitate de septe fine de sarcoplasmă: !!câmpurile Cohnheim!!'] },
     ],
-    xtra: 'Fibra are mulți nuclei pe toată lungimea, dar o felie subțire prinde doar 0–2 dintre ei (manual).',
     beatDur: 7,
   },
   {
@@ -368,7 +360,7 @@ export const SLIDES = [
       { h: 'Striații transversale', d: ['!!aspect striat transversal!!'] },
       { h: 'Striații transversale', d: ['dungi închise, perpendiculare pe fibră'] },
     ],
-    xtra: 'Poza e colorată cu hematoxilină ferică (HF), nu HE: în LP apare ca să vezi striațiile mai clar. La OSPE lama e HE.',
+    xtra: 'Poza e în hematoxilină ferică (HF), nu în HE. La OSPE lama e HE.',
   },
   {
     scene: 'atlas', sceneOpts: { img: 'lmg1', W: 1458, H: 916, marks: [
@@ -385,7 +377,7 @@ export const SLIDES = [
       { h: 'Fibre striate', d: ['în **secțiune transversală**'] },
       { h: 'Fibre striate', d: ['în **secțiune longitudinală**: mușchiul !!striat al limbii!!'] },
     ],
-    xtra: 'Masson-Goldner e o colorație tricromică: mușchiul apare roșu, conjunctivul verde (manual). La OSPE lama e HE.',
+    xtra: 'Poza e în Masson-Goldner, nu în HE. La OSPE lama e HE.',
   },
   {
     scene: 'atlas', sceneOpts: { img: 'lmg2', W: 1600, H: 916, marks: [

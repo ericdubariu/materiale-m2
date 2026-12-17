@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Adaugă chenarul albastru „Explicație în plus · nu e în LP” (câmpul `xtra` din slides.js) în motorul și CSS-ul deck-urilor.
+"""Adaugă chenarul albastru „De știut” (câmpul `xtra` din slides.js) în motorul și CSS-ul deck-urilor.
 Idempotent: rulează-l pe toate deck-urile (`python3 tools/patch_xtra.py lp/*/`) după ce copiezi un motor."""
 import sys, pathlib
 
 LOOP_OLD = "[['why', 'why', 'De ce?'], "
-LOOP_NEW = "[['why', 'why', 'De ce?'], ['xtra', 'xtra', 'Explicație în plus · nu e în LP'], "
+LOOP_NEW = "[['why', 'why', 'De ce?'], ['xtra', 'xtra', 'De știut'], "
 PARTS_OLD = "spec.why, spec.say"
 PARTS_NEW = "spec.why, spec.xtra, spec.say"
 CSS_ANCHOR = ".box .h{display:block;font:800 10.5px/1 var(--f-ui);letter-spacing:.12em;text-transform:uppercase;margin-bottom:5px}"

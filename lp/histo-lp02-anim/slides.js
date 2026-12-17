@@ -5,7 +5,7 @@
 export const GLOS = [
   ['LP', 'lucrarea practică'], ['HE', 'colorația hematoxilină-eozină'], ['OSPE', 'examen practic structurat pe stații'],
   ['DD', 'diagnostic diferențial'], ['SNC', 'sistemul nervos central'], ['SNP', 'sistemul nervos periferic'],
-  ['Ag', 'argint'], ['Au', 'aur'], ['EN', 'termenul în engleză'], ['LA', 'termenul în latină'], ['ob.', 'obiectivul'], ['p', 'puncte'], ['PDF', 'fișier de document, pentru printat'], ['M2', 'Modulul 2'],
+  ['Ag', 'argint'], ['Au', 'aur'], ['EN', 'termenul în engleză'], ['LA', 'termenul în latină'], ['ob.', 'obiectivul'], ['p', 'puncte'], ['PDF', 'fișier de document, pentru printat'], ['M1', 'Modulul 1'], ['M2', 'Modulul 2'],
 ];
 export const TERMS = [
   ['pericarion', 'pericarion', 'corpul celular al neuronului'],
@@ -36,7 +36,7 @@ export const SLIDES = [
       { h: 'Neuronul piramidal · impregnație Golgi', d: ['aceeași celulă, dar !!neagră, cu toate prelungirile!!'] },
       { h: 'Astrocitul protoplasmatic · impregnație argentică', d: ['corp **foarte mic** + !!foarte multe prelungiri scurte, groase, ramificate!!'] },
     ],
-    xtra: 'Lista vine din tematica oficială a Modulului 2 (3 lame la LP 2). În PDF-ul de LP, neuronul în impregnație argentică apare doar în poze, lângă neuronul HE.',
+    xtra: 'În PDF-ul de LP, neuronul în impregnație argentică apare doar în poze, lângă neuronul HE.',
     beatDur: 6,
   },
   {
@@ -49,7 +49,6 @@ export const SLIDES = [
       { h: 'Neuronul', d: ['!!unitatea morfologică și funcțională!! a țesutului și sistemului nervos', '= **pericarion** + un număr variabil de prelungiri (**dendrite și axon**)'] },
     ],
     why: 'Forma neuronului depinde de **mărimea pericarionului** și de **numărul prelungirilor**: există neuroni stelați, ovalari, !!piramidali!!, piriformi și rotunzi.',
-    xtra: 'EN: pyramidal neuron, perikaryon · LA: neuron pyramidale, perikaryon.',
     beatDur: 7,
   },
   {
@@ -71,7 +70,7 @@ export const SLIDES = [
       { h: 'DD · 2 p', d: ['**o singură lamă**: lama + colorația + organul (0,5 p) și !!3 trăsături × 0,5 p!!'] },
     ],
     why: 'La LP 2 colorația face diferența: același neuron piramidal apare și în HE, și în impregnație Golgi. Dacă greșești colorația, pierzi punctul eliminatoriu.',
-    xtra: 'Fișa e cea oficială a disciplinei (Histologie, „O.S.P.E. – Fișa de evaluare”); pentru Modulul 2 nu a apărut altă fișă pe Teams sau pe grupuri.',
+    xtra: 'Presupus: fișa e cea din M1 (Histologie, „O.S.P.E. – Fișa de evaluare”); pentru M2 nu a apărut alta pe Teams sau pe grupuri.',
     beatDur: 6,
   },
   // ---------------- LAMA 1 · NEURON PIRAMIDAL HE ----------------
@@ -84,7 +83,6 @@ export const SLIDES = [
       { h: 'Scoarța cerebrală', d: ['sub meninge: roz pal, cu mulți nuclei mici'] },
       { h: 'Celula piramidală', d: ['la ob. mic !!identifici celula piramidală din scoarța cerebrală!!'] },
     ],
-    xtra: 'Nucleii mici, închiși, din scoarță sunt în mare parte celule gliale (manual). Pe lamă cauți triunghiurile roz-violet (eozinofile), cu vârful în sus.',
     beatDur: 6.5,
   },
   {
@@ -97,7 +95,6 @@ export const SLIDES = [
       { h: 'Axonul', d: ['!!din mijlocul bazei!!, un axon'] },
       { h: 'Orientarea', d: ['!!vârful spre suprafața scoarței!!, baza spre profunzimea ei'] },
     ],
-    xtra: 'În HE vezi mai ales pericarionul și începutul prelungirilor; prelungirile întregi le vezi pe impregnația argentică (lama 2).',
     beatDur: 7,
   },
   {
@@ -158,7 +155,6 @@ export const SLIDES = [
       { h: 'Pericarionul', d: ['**triunghiular**'] },
       { h: 'Orientarea', d: ['**vârful spre suprafața scoarței**, baza spre profunzime'] },
     ],
-    xtra: 'Fondul diferă de la o lamă la alta: în pozele din LP e galben-brun sau violet-brun. Ce contează e că neuronii și prelungirile lor sunt negre. EN: Golgi stain.',
     beatDur: 6.5,
   },
   {
@@ -181,7 +177,6 @@ export const SLIDES = [
       { h: 'În impregnația argentică', d: ['celula devine !!neagră!!'] },
       { h: 'Prelungirile apar întregi', d: ['impregnația colorează !!și prelungirile!!: arborele dendritic + axonul'] },
     ],
-    xtra: 'De ce se folosește (manual): metoda Golgi impregnează doar o parte din neuroni, dar pe aceia complet, cu toate prelungirile; de aceea forma celulei se vede clar pe fond deschis.',
     beatDur: 7.5,
   },
   {
@@ -258,7 +253,6 @@ export const SLIDES = [
       { h: 'Neuronii piramidali', d: ['reperul: astrocitul îl cauți lângă ei'] },
       { h: 'Astrocitul protoplasmatic', d: ['!!în jurul neuronilor piramidali din scoarța cerebrală!!'] },
     ],
-    xtra: 'Fondul portocaliu e cel din pozele din LP. EN: protoplasmic astrocyte · LA: astrocytus protoplasmaticus.',
     beatDur: 6.5,
   },
   {
@@ -281,7 +275,6 @@ export const SLIDES = [
       { h: 'Substanța albă', d: ['**astrocitul fibros**, oligodendroglia, microglia'] },
       { h: 'Celulele gliale', d: ['= celule **de suport** sau auxiliare ale sistemului nervos'] },
     ],
-    xtra: 'Din manual: pedicelele astrocitelor ajung pe capilare (bariera hematoencefalică).',
     beatDur: 6.5,
   },
   {

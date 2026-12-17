@@ -93,7 +93,7 @@ function renderText(i) {
     t.innerHTML = `<thead><tr>${s.table.head.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${s.table.rows.map((r) => `<tr>${r.map((c) => `<td>${md(c)}</td>`).join('')}</tr>`).join('')}</tbody>`;
     b.appendChild(t); rowEls = [...t.querySelectorAll('tbody tr')];
   }
-  for (const [cls, key, h] of [['why', 'why', 'De ce?'], ['xtra', 'xtra', 'Explicație în plus · nu e în LP'], ['say', 'say', 'La oral spui așa'], ['warn', 'warn', 'Capcană']]) {
+  for (const [cls, key, h] of [['why', 'why', 'De ce?'], ['xtra', 'xtra', 'De știut'], ['say', 'say', 'La oral spui așa'], ['warn', 'warn', 'Capcană']]) {
     if (!s[key]) continue;
     const d = document.createElement('div'); d.className = 'box ' + cls;
     d.innerHTML = `<span class="h">${h}</span>${md(s[key])}`;

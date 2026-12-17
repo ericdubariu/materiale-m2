@@ -5,7 +5,7 @@
 export const GLOS = [
   ['LP', 'lucrarea practică'], ['HE', 'colorația hematoxilină-eozină'], ['OSPE', 'examen practic structurat pe stații'],
   ['DD', 'diagnostic diferențial'], ['SNC', 'sistemul nervos central'], ['SNP', 'sistemul nervos periferic'],
-  ['EN', 'termenul în engleză'], ['LA', 'termenul în latină'], ['ob.', 'obiectivul'], ['p', 'puncte'], ['PDF', 'fișier de document, pentru printat'], ['M2', 'Modulul 2'],
+  ['EN', 'termenul în engleză'], ['LA', 'termenul în latină'], ['ob.', 'obiectivul'], ['p', 'puncte'], ['PDF', 'fișier de document, pentru printat'], ['M1', 'Modulul 1'], ['M2', 'Modulul 2'],
 ];
 export const TERMS = [
   ['ependim', 'celule ependimare', 'celule gliale care căptușesc canalul ependimar'],
@@ -39,7 +39,6 @@ export const SLIDES = [
       { h: 'Cerebelul · HE', d: ['invers: !!cenușia la exterior, în 3 straturi!!, albă în interior'] },
       { h: 'Ganglionul vegetativ · HE', d: ['SNP: neuroni mici, dezordonați, fiecare cu !!celule satelite!! în jur'] },
     ],
-    xtra: 'Lista vine din tematica oficială a Modulului 2 (3 lame la LP 3). Toate trei sunt colorate HE, deci colorația nu te ajută să le deosebești: te ajută arhitectura de la ob. mic.',
     beatDur: 6,
   },
   {
@@ -52,7 +51,6 @@ export const SLIDES = [
       { h: 'Sistemul nervos periferic', d: ['= **ganglioni nervoși** (spinali și vegetativi) + **nervi periferici** (expansiuni ale neuronilor motori sau senzitivi)'] },
     ],
     why: 'Substanța **cenușie** = neuroni + celule gliale + o masă eozinofilă fibrilară din prelungirile celulelor nervoase. Substanța **albă** = fibre nervoase (la măduvă: !!fibre mielinice!!).',
-    xtra: 'EN: spinal cord, cerebellum, autonomic ganglion · LA: medulla spinalis, cerebellum, ganglion autonomicum. Fibrele mielinice dau culoarea „albă” pe creierul proaspăt (manual).',
     beatDur: 8,
   },
   {
@@ -64,7 +62,7 @@ export const SLIDES = [
       { h: 'DD · 2 p', d: ['**o singură lamă**: lama + colorația + organul (0,5 p) și **3 trăsături × 0,5 p**'] },
     ],
     why: 'La LP 3 toate lamele sunt HE, deci punctul eliminatoriu îl iei pe **organ**: îl recunoști după unde stă substanța cenușie (în interior, la exterior) sau după capsula ganglionului.',
-    xtra: 'Fișa e cea oficială a disciplinei (Histologie, „O.S.P.E. – Fișa de evaluare”); pentru Modulul 2 nu a apărut altă fișă pe Teams sau pe grupuri.',
+    xtra: 'Presupus: fișa e cea din M1 (Histologie, „O.S.P.E. – Fișa de evaluare”); pentru M2 nu a apărut alta pe Teams sau pe grupuri.',
     beatDur: 6,
   },
   // ---------------- LAMA 1 · MĂDUVA SPINĂRII ----------------
@@ -77,7 +75,6 @@ export const SLIDES = [
       { h: 'Coarnele cenușii', d: ['**anterioare**: neuroni multipolari de **talie mare**', '**posterioare**: neuroni mai mici'] },
       { h: 'Substanța albă', d: ['!!la exterior!!, acoperită de **meninge**'] },
     ],
-    xtra: 'Coarnele anterioare sunt mai late decât cele posterioare (manual); după ele îți orientezi secțiunea. EN: central canal, grey matter, white matter, anterior / posterior horn.',
     beatDur: 6.5,
   },
   {
@@ -88,7 +85,6 @@ export const SLIDES = [
       { h: 'Nucleii mici, hipercromi', d: ['numeroși: !!celule gliale + neuroni de talie mică (neuroni de asociație)!!'] },
       { h: 'Masa eozinofilă fibrilară', d: ['printre celule: o masă eozinofilă cu aspect fibrilar, din !!prelungirile celulelor nervoase!!'] },
     ],
-    xtra: 'Masa fibrilară dintre celule se numește neuropil (manual). EN: neuropil, interneurons.',
     beatDur: 6.5,
   },
   {
@@ -100,7 +96,6 @@ export const SLIDES = [
       { h: 'Nucleul', d: ['!!rotund, central, veziculos și bine nucleolat!!'] },
       { h: 'De ce e stelată', d: ['forma stelată e dată de **numărul mare de prelungiri** care pornesc din celulă'] },
     ],
-    xtra: 'În citoplasma neuronilor mari se văd uneori granule bazofile (corpii Nissl, manual). EN: motor neuron · LA: neuron multipolare.',
     beatDur: 7,
   },
   {
@@ -112,7 +107,6 @@ export const SLIDES = [
       { h: 'Nucleul', d: ['**ovalar**, cu cromatina grunjoasă, situat !!înspre substanța cenușie!!'] },
       { h: 'Polul apical', d: ['spre lumen: **microvilozități**'] },
     ],
-    xtra: 'Canalul ependimar continuă ventriculii cerebrali și conține lichid cefalorahidian (manual). EN: ependymal cells · LA: canalis centralis, ependyma.',
     beatDur: 7,
   },
   {
@@ -123,7 +117,6 @@ export const SLIDES = [
       { h: 'Teaca de mielină', d: ['!!spațiu inelar, incolor!!, în jurul axonului'] },
       { h: 'Celulele gliale', d: ['**lamă subțire circulară de citoplasmă** + un **nucleu hipercrom** (oligodendrocit)'] },
     ],
-    xtra: 'EN: myelinated nerve fibres, oligodendrocyte · LA: neurofibra myelinata.',
     beatDur: 6.5,
   },
   {
@@ -135,7 +128,6 @@ export const SLIDES = [
       { h: 'Teaca de mielină', d: ['pe lamă: !!spațiul inelar, incolor!!'] },
       { h: 'Celula glială', d: ['la exterior: lama subțire de citoplasmă + **nucleul hipercrom**'] },
     ],
-    xtra: 'De ce e goală (manual): mielina e făcută din membranele celulei gliale înfășurate de multe ori în jurul axonului, adică mai ales din lipide. Alcoolul și xilenul din prelucrarea preparatului dizolvă lipidele, iar în HE rămâne un inel incolor.',
     beatDur: 8,
   },
   {
@@ -174,7 +166,6 @@ export const SLIDES = [
       { h: 'Substanța cenușie', d: ['mai închisă, în jurul canalului, **în H**'] },
       { h: 'Substanța albă', d: ['palidă, !!la exterior!!, spre meninge'] },
     ],
-    xtra: 'Pe poza asta se văd și oasele vertebrei din jur (sus și pe laterale). Contururile H-ului nu sunt la fel de clare ca în desen: îl recunoști după culoarea mai închisă.',
   },
   {
     scene: 'atlas', sceneOpts: { img: 'md3', W: 1600, H: 916, marks: [
@@ -248,7 +239,6 @@ export const SLIDES = [
       { h: 'Cele 3 straturi ale scoarței', d: ['**stratul molecular**, la suprafață', '**stratul celulelor Purkinje**', '!!stratul granular!!, adiacent substanței albe'] },
       { h: 'Meningele', d: ['acoperă suprafața scoarței'] },
     ],
-    xtra: 'Pe lamă, stratul granular e banda albastru-închis (mulți nuclei); stratul molecular, banda roz palidă de deasupra. EN: cerebellar cortex, molecular / Purkinje / granular layer · LA: cortex cerebelli, arbor vitae.',
     beatDur: 6.5,
   },
   {
@@ -260,7 +250,6 @@ export const SLIDES = [
       { h: 'Stratul granular', d: ['adiacent substanței albe, !!cel mai gros și cel mai bogat în neuroni de talie mică!!', 'vezi doar **nucleii** neuronilor și ai celulelor gliale'] },
       { h: 'Substanța albă', d: ['sub scoarță, ca un **ax central, fibrilar**', 'fibre nervoase **mielinice și amielinice**'] },
     ],
-    xtra: 'Neuronii mici din stratul granular se numesc celule granulare (manual). Substanța albă e arătată în LP și în impregnație argentică, unde fibrele apar negre.',
     beatDur: 7,
   },
   {
@@ -272,7 +261,6 @@ export const SLIDES = [
       { h: 'Axonul', d: ['pornește din **baza** celulei, cu traiect **descendent spre substanța albă**'] },
       { h: 'Citoplasma și nucleul', d: ['citoplasmă **eozinofilă**; nucleu **mare, hipocrom, central**, în porțiunea mai bombată'] },
     ],
-    xtra: 'EN: Purkinje cell · LA: neuron piriforme (celula piriformă). Pe secțiunea HE vezi de obicei doar începutul dendritelor; arborele dendritic întreg se vede pe impregnații.',
     beatDur: 7,
   },
   {
@@ -284,7 +272,6 @@ export const SLIDES = [
       { h: 'Dendritele urcă', d: ['se ramifică bogat în stratul molecular; împreună cu celelalte prelungiri ale neuronilor din straturile subiacente, îi dau !!aspect fibrilar!!'] },
       { h: 'Axonii coboară', d: ['**descendent, spre substanța albă**'] },
     ],
-    xtra: 'Și axonii celulelor granulare urcă în stratul molecular (fibrele paralele, manual); de aceea stratul e format aproape numai din prelungiri.',
     beatDur: 8,
   },
   {
@@ -371,7 +358,7 @@ export const SLIDES = [
     points: [
       { h: 'Substanța albă', d: ['sub scoarța cerebeloasă: **ax central**, aspect fibrilar, din !!fibre mielinice și amielinice!!'] },
     ],
-    xtra: 'Poza e în impregnație argentică, nu în HE: în LP apare ca să vezi fibrele albei. La OSPE lama de cerebel e HE.',
+    xtra: 'Poza e în impregnație argentică, nu în HE. La OSPE lama de cerebel e HE.',
   },
   // ---------------- LAMA 3 · GANGLIONUL VEGETATIV ----------------
   {
@@ -382,7 +369,6 @@ export const SLIDES = [
       { h: 'Neuronii', d: ['!!dispuși dezordonat în întreg ganglionul!!', 'fiecare înconjurat de o **capsulă subțire proprie**'] },
       { h: 'Fibrele', d: ['printre neuroni: !!fibre nervoase amielinice!!'] },
     ],
-    xtra: 'EN: autonomic (sympathetic / parasympathetic) ganglion · LA: ganglion autonomicum. Ganglionii vegetativi țin de sistemul nervos vegetativ (manual).',
     beatDur: 6.5,
   },
   {
@@ -395,7 +381,6 @@ export const SLIDES = [
       { h: 'Fibrele amielinice', d: ['**fine filamente eozinofile**, dispuse dezordonat, printre neuroni'] },
       { h: 'Lipofuscina', d: ['granule brune în citoplasma neuronilor (pe poza din LP)'] },
     ],
-    xtra: 'Lipofuscina e un pigment de uzură, care se adună cu vârsta în neuroni (manual). Schema din LP numerotează: 1 = neuron, 2 = celulă satelită, 3 = fibre amielinice.',
     beatDur: 7,
   },
   {

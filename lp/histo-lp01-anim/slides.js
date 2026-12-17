@@ -4,7 +4,7 @@
 
 export const GLOS = [
   ['LP', 'lucrarea practică'], ['HE', 'colorația hematoxilină-eozină'], ['OSPE', 'examen practic structurat pe stații'],
-  ['DD', 'diagnostic diferențial'], ['SF', 'substanța fundamentală'], ['EN', 'termenul în engleză'], ['LA', 'termenul în latină'], ['ob.', 'obiectivul'], ['p', 'puncte'], ['M2', 'Modulul 2'], ['PDF', 'fișier de document, pentru printat'],
+  ['DD', 'diagnostic diferențial'], ['SF', 'substanța fundamentală'], ['EN', 'termenul în engleză'], ['LA', 'termenul în latină'], ['ob.', 'obiectivul'], ['p', 'puncte'], ['M1', 'Modulul 1'], ['M2', 'Modulul 2'], ['PDF', 'fișier de document, pentru printat'],
 ];
 export const TERMS = [
   ['bazofil', 'bazofil', 'ia hematoxilina (albastru-violet)'],
@@ -63,7 +63,7 @@ export const SLIDES = [
       { h: 'DD · 2 p', d: ['**o singură lamă**: lama + colorația + organul (0,5 p) și !!3 trăsături × 0,5 p!!'] },
     ],
     why: 'Se punctează doar ce spui cu voce tare. Examinatorul tace, tu nu pui întrebări; ce ai scris pe ciornă = 0 puncte. Bonus: până la 0,5 p pentru noțiuni corecte în plus.',
-    xtra: 'Fișa e cea oficială a disciplinei (Histologie, „O.S.P.E. – Fișa de evaluare”). Pentru Modulul 2 nu a apărut altă fișă pe Teams sau pe grupuri; înștiințarea M2 păstrează stația de 7 minute.',
+    xtra: 'Presupus: fișa e cea din M1 (Histologie, „O.S.P.E. – Fișa de evaluare”); pentru M2 nu a apărut alta pe Teams sau pe grupuri.',
     beatDur: 6,
   },
   // ---------------- LAMA 1 · CARTILAJ HIALIN ----------------
@@ -78,7 +78,6 @@ export const SLIDES = [
       { h: 'Adventiția', d: ['tunica externă, **conjunctivă**'] },
     ],
     why: 'Pe lamă cauți banda **albastru-pal** din mijlocul peretelui: SF omogenă, palid albăstruie, cu condrocite izolate sau în grup.',
-    xtra: 'Pe lamă (din poze): mucoasa are un epiteliu spre lumen, submucoasa are glande violet-albăstrui, adventiția e roz. EN: hyaline cartilage · LA: cartilago hyalina; EN: perichondrium · LA: perichondrium.',
     beatDur: 6.5,
   },
   {
@@ -114,7 +113,6 @@ export const SLIDES = [
       { h: 'Grupul axial', d: ['celulele grupului stau **una peste alta**'] },
       { h: 'Grupul coronar + matricea teritorială', d: ['celulele stau **în inel**; în jur, SF condensată, !!mai intens bazofilă!!'] },
     ],
-    xtra: 'De ce „izogen” (manual): celulele unui grup provin din diviziunile aceluiași condrocit, care se divide în condroplastul lui; de aceea stau strâns. Matricea e bazofilă pentru că e bogată în proteoglicani.',
     beatDur: 7.5,
   },
   {
@@ -202,7 +200,6 @@ export const SLIDES = [
       { h: 'Osteonul', d: ['= sistemul haversian: canal Havers + lamelele lui'] },
     ],
     why: 'Preparatul se obține prin **uscarea și șlefuirea** osului până la câțiva milimetri, ca să încapă sub lamelă. Pe el se studiază !!componenta minerală!! a osului: nu vezi celule, doar lamele și goluri negre.',
-    xtra: 'EN: compact bone, osteon (Haversian system) · LA: substantia compacta, osteonum.',
     beatDur: 7,
   },
   {
@@ -225,7 +222,6 @@ export const SLIDES = [
       { h: 'Canalele Volkmann', d: ['oblice sau transversale: **leagă canalele haversiene** între ele'] },
       { h: 'Golurile apar negre', d: ['canalele, osteoplastele și canaliculele sunt **negre** pe preparatul uscat și șlefuit'] },
     ],
-    xtra: 'De ce sunt negre (manual): pe osul uscat, golurile rămân pline cu aer și resturi, care opresc lumina; de aceea apar negre în lumina transmisă. În os viu, în canalul Havers sunt vase și nervi.',
     beatDur: 7.5,
   },
   {
@@ -293,7 +289,6 @@ export const SLIDES = [
       { h: 'Aspectul de ansamblu', d: ['!!buretos (spongios)!!: spațiile medulare domină, osul e mai redus'] },
     ],
     why: 'Preparatul s-a obținut după !!decalcifierea!! fragmentului de os: vezi **componenta organică** a osului spongios, colorată HE (de aceea apar celulele).',
-    xtra: 'EN: spongy (trabecular, cancellous) bone · LA: substantia spongiosa.',
     beatDur: 6.5,
   },
   {
@@ -317,7 +312,6 @@ export const SLIDES = [
       { h: 'Osteoblastele', d: ['stau **în șiraguri pe marginea traveelor**'] },
       { h: 'Osteocitele', d: ['celule **în osteoplaste**, prinse în SF'] },
     ],
-    xtra: 'Ce se întâmplă (manual): osteoblastele depun matrice nouă pe suprafața traveei; un osteoblast rămas închis în matricea lui devine osteocit. Osteoclastele resorb osul în zonele de remodelare. Așa se reface continuu osul.',
     beatDur: 7.5,
   },
   {
