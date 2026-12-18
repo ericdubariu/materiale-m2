@@ -334,3 +334,5 @@ export function rob1421({ spec }) {
     },
   };
 }
+// helperii de desen, pentru scenele din sG.js (obiect, nu funcție, ca să nu apară în lista de scene)
+export const KIT = { sg, cz, xmark, drawStack, wrap, SAGE };

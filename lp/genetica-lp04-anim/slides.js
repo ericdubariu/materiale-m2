@@ -28,6 +28,10 @@ export const GLOS = [
   ['45,X', 'monosomie X (Turner)'], ['X', 'heterozomul X'], ['Y', 'heterozomul Y'], ['TEST', 'numele foii de test'], ['V1', 'varianta 1 a testului'], ['V2', 'varianta 2 a testului'], ['A–D', 'variantele de răspuns ale grilei'],
   ['EN', 'termenul în engleză'], ['ex.', 'de exemplu'], ['pag.', 'pagina'], ['cr.', 'cromozomul'], ['cap.', 'capitolul'], ['vs.', 'față de (versus)'], ['min', 'minute'],
   ['XXY', 'cariotip cu un X în plus la băiat (Klinefelter)'], ['cen', 'centromerul'], ['pter', 'capătul (telomerul) brațului scurt'], ['qter', 'capătul (telomerul) brațului lung'], ['ISCN', 'sistemul internațional de nomenclatură citogenetică umană (EN: International System for Human Cytogenetic Nomenclature)'], ['h', 'constricția secundară (heteromorfism)'], ['upd', 'disomie uniparentală'], ['mat', 'matern'], ['pat', 'patern'], ['+mar', 'cromozom marker în plus'], ['10q+', 'brațul lung al cromozomului 10 alungit'], ['21q−', 'deleția brațului lung al cromozomului 21'], ['9qh+', 'constricția secundară de pe 9q alungită'], ['7q31', 'cromozomul 7, brațul lung, regiunea 3, banda 1'], ['18q22', 'cromozomul 18, brațul lung, regiunea 2, banda 2'], ['Xp21.2', 'cromozomul X, brațul scurt, regiunea 2, banda 1, subbanda 2'], ['p11', 'regiunea 1, banda 1 a brațului scurt'], ['p12', 'regiunea 1, banda 2 a brațului scurt'], ['q21', 'regiunea 2, banda 1 a brațului lung'], ['46,XX', 'cariotip normal feminin'], ['46,XY', 'cariotip normal masculin'],
+  ['rob(13q21q)', 'translocație robertsoniană 13–21'], ['rob(13;14)', 'translocație robertsoniană 13–14'], ['der(13;21)', 'cromozomul derivat din 13q + 21q'], ['rcp(2;5)', 'translocație reciprocă între cromozomii 2 și 5'],
+  ['t(18;21)', 'translocația reciprocă 18–21'], ['der(18)', 'cromozomul 18 derivat'], ['der(21)', 'cromozomul 21 derivat'], ['del(1)', 'deleție pe cromozomul 1'], ['t', 'translocație'],
+  ['q10', 'punctul de rupere chiar la centromer, pe brațul lung'], ['q21', 'banda 21 a brațului lung'], ['q31', 'banda 31 a brațului lung'], ['p11', 'banda 11 a brațului scurt'], ['2p', 'brațul scurt al cromozomului 2'],
+  ['n + 1', 'gamet cu un cromozom în plus'], ['n − 1', 'gamet cu un cromozom lipsă'], ['XX', 'sex feminin'], ['XY', 'sex masculin'], ['sl.', 'slide-ul'],
 ];
 export const TERMS = [
   ['clastogen', 'clastogeni', 'agenți din mediu care rup cromozomii (radiații ionizante, unele chimicale, virusuri)'],
@@ -93,12 +97,12 @@ export const SLIDES = [
   },
   {
     scene: 'guide2', anim: false, spec: 'Static: 7 benzi cu părțile deck-ului și intervalele de slide-uri; jos, caseta cu aplicațiile practice.',
-    sceneOpts: { rows: [['Așa arată testul', 'slide-urile 3–4'], ['Test-surpriză · baza', '5–10'], ['A · Un singur cromozom', '11–17'], ['B · Doi cromozomi', '18–22'], ['C · Sindroamele', '23–26'], ['D–E · Cancer + nomenclatura', '27–29'], ['F · Exercițiile', '30'], ['Recapitulare', '31']], hot: [0, 1], groups: [[0, 1], [2, 3, 4, 5, 6], []], apps: ['desenezi tipurile\nde anomalii', 'recunoști fenotipurile\npe poze', 'gameții purtătorului\nrob(14q21q), rob(21q21q)'] },
+    sceneOpts: { rows: [['Așa arată testul', 'slide-urile 3–4'], ['Test-surpriză · baza', '5–10'], ['A · Un singur cromozom', '11–17'], ['B · Doi cromozomi', '18–22'], ['C · Sindroamele', '23–26'], ['D–E · Cancer + nomenclatura', '27–29'], ['F · Exercițiile', '30'], ['G · Cum rezolvi exercițiile', '31–35'], ['Recapitulare', '36–40']], hot: [0, 1], groups: [[0, 1], [2, 3, 4, 5, 6, 7], []], apps: ['desenezi tipurile\nde anomalii', 'recunoști fenotipurile\npe poze', 'gameții purtătorului\nrob(14q21q), rob(21q21q)'] },
     kick: 'Înainte să începi', title: 'Întâi testul și baza lui, apoi tot LP-ul pentru oral',
     hud: ['tematica oficială: cartea 1 pag. 58–74, 79–85 · caietul pag. 43–50, 79'],
     points: [
       { h: 'Testul-surpriză de marți 22.12', d: ['!!9 grile!! din LP 3 + LP 4 (aici: LP 4)', 'slide-urile 3–4: cum arată și unde se greșește; 5–10: baza, pe scurt'] },
-      { h: 'Examenul final de LP (oral)', d: ['înveți părțile A–F și exersezi cu voce tare caseta **„La oral spui așa”**'] },
+      { h: 'Examenul final de LP (oral)', d: ['înveți părțile A–G și exersezi cu voce tare caseta **„La oral spui așa”**'] },
       { h: 'Aplicațiile practice (cartea 1)', d: ['proiecția tipurilor de anomalii și a fenotipurilor', 'mecanismul și efectele reproductive ale rob(14q21q) și rob(21q21q)'] },
     ],
   },
@@ -113,7 +117,7 @@ export const SLIDES = [
       { h: 'Formatul', d: ['foaie tipărită: **9 întrebări**, variante A–D; ~10 minute; V1 și V2, pe rânduri'] },
       { h: 'Câte variante sunt corecte', d: ['de obicei 1–2, dar a fost și una cu 3', 'aici: inversia și deleția interstițială sunt pe !!un singur cromozom!! → C și D'] },
       { h: 'Totul sau nimic (după colegi)', d: ['punctul se ia doar dacă bifezi !!exact variantele corecte!!'] },
-      { h: 'De unde vin întrebările', d: ['exercițiile din caiet și testele vechi: le găsești rezolvate pe slide-ul 28'] },
+      { h: 'De unde vin întrebările', d: ['exercițiile din caiet și testele vechi: le găsești rezolvate pe slide-ul 30'] },
     ],
   },
   {
@@ -449,17 +453,90 @@ export const SLIDES = [
   },
   {
     scene: 'lists', anim: false,
-    sceneOpts: { cols: [['Ex. 1–3', ['1. doi cromozomi + 2 rupturi: C, D', '2. false: A (paracentrica nu schimbă forma)', '2. D: atenție, sursa zice despicătură palatină', '3. deleții: A, B, D', '3. C greșit: peri / para = inversii']], ['Ex. 4–6', ['4. Turner prepubertar: A, B, C', '4. D greșit: nu e din Turner', '5. heterozomi: A, B, C', '5. D greșit: nu sunt foarte rare', '6. rob 13/21: 6 tipuri de gameți', '6. viabil anormal: trisomie 13 sau 21']]], map: [[0, [0]], [0, [1, 2, 3, 4]], [1, [0, 1, 2, 3]], [1, [4, 5]]] },
+    sceneOpts: { cols: [['Ex. 1–3', ['figura: deleție interstițială 2p', '1. doi cromozomi + 2 rupturi: C, D', '2. false: A (paracentrica nu schimbă forma)', '2. D: atenție, sursa zice despicătură palatină', '3. deleții: A, B, D', '3. C greșit: peri / para = inversii']], ['Ex. 4–6', ['4. Turner prepubertar: A, B, C', '4. D greșit: nu e din Turner', '5. heterozomi: A, B, C', '5. D greșit: nu sunt foarte rare', '6. rob 13/21: 6 tipuri de gameți', '6. viabil anormal: trisomie 13 sau 21']]], map: [[0, [0, 1]], [0, [2, 3, 4, 5]], [1, [0, 1, 2, 3]], [1, [4, 5]]] },
     spec: 'Static: două coloane cu răspunsurile la exercițiile din caiet (pag. 49–50); se aprind răspunsurile punctului.',
     kick: 'F · Exercițiile din caiet', title: 'Exercițiile de la pag. 49–50, rezolvate',
     hud: ['caietul pag. 48–50'],
     points: [
-      { h: 'Ex. 1 · doi cromozomi, două rupturi', d: ['!!C (translocație reciprocă) și D (robertsoniană)!!; inversia și deleția interstițială sunt pe un singur cromozom', 'figura „cr. 2 / der 2” de la pag. 48–49 o identifici la LP, după desen'] },
+      { h: 'Figura și ex. 1', d: ['ex. 1, doi cromozomi și două rupturi: !!C (translocație reciprocă) și D (robertsoniană)!!; inversia și deleția interstițială sunt pe un singur cromozom', 'figura „cr. 2 / der 2” (pag. 49): segmentul B lipsește din brațul p = !!deleție interstițială 2p!!, neechilibrată'] },
       { h: 'Ex. 2 și 3', d: ['ex. 2 (afirmații false): A e falsă, inversia paracentrică nu modifică morfologia; B și C sunt adevărate', 'ex. 3 (deleții): A, B, D; !!C e falsă!!: pericentric / paracentric se spune la inversii'] },
       { h: 'Ex. 4 și 5 (din LP 3)', d: ['ex. 4 (Turner prepubertar): A limfedem congenital, B facies triunghiular, C epicantus, urechi jos inserate', 'ex. 5: A, B, C; D e falsă (anomaliile heterozomilor nu sunt foarte rare)'] },
-      { h: 'Ex. 6 · purtătorul rob 13/21', d: ['6 tipuri de gameți (ca pe tabla de la LP 3); viabili anormali: trisomie 13 și trisomie 21 prin translocație', 'monosomiile 13 și 21 → avorturi spontane'] },
+      { h: 'Ex. 6 · purtătorul rob 13/21', d: ['6 tipuri de gameți; viabili anormali: trisomie 13 și trisomie 21 prin translocație; monosomiile 13 și 21 → avorturi', 'rezolvat pas cu pas, cu riscul: sl. 33'] },
     ],
-    xtra: 'Ex. 2 D: sursa dă pentru DiGeorge „despicătură palatină”, nu „labio-palatină”: dacă ai scris „labio”, D e falsă. La ex. 4 D și ex. 6 (riscul numeric) sursele nu dau cifre sau semne: presupun doar ce scrie mai sus.',
+    xtra: 'Ex. 2 D: cartea dă la DiGeorge microcefalie și anomalii ale palatului, dar „despicătură palatină”, nu „labio-palatină”: întreabă la LP dacă D e considerată falsă.',
+  },
+
+  // ---------------- G · CUM REZOLVI UN EXERCIȚIU (adăugat 18.12.2026) ----------------
+  {
+    scene: 'solve5', anim: false,
+    spec: 'Static: 5 benzi, câte una pe pas (formula, desenul, gameții, zigoții, riscul), cu exemplul rob(14q21q) trecut prin fiecare; se aprinde banda punctului.',
+    kick: 'G · Cum rezolvi un exercițiu', title: 'Orice exercițiu cu formulă: aceiași 5 pași, în aceeași ordine',
+    hud: ['metoda de la tablă, LP 4 · cartea 1 pag. 67–69, 79–85'],
+    points: [
+      { h: 'Citești formula', d: ['câți cromozomi, ce sex, ce anomalie, care cromozomi, unde s-au rupt (sl. 32)'] },
+      { h: 'Desenezi perechile implicate', d: ['fiecare pereche atinsă: cromozomul normal + derivatul, în culori diferite', 'restul cariotipului e normal: nu-l mai desenezi'] },
+      { h: 'Scoți gameții purtătorului', d: ['în meioza I cromozomii implicați se separă în toate felurile posibile: fiecare combinație = un tip de gamet', 'robertsoniană între neomologi: !!6 gameți!! (între doi 21: doar 2); reciprocă: !!4!! (ca pe tabla de la LP)'] },
+      { h: 'Fecundezi cu un gamet normal', d: ['adaugi câte un exemplar normal din fiecare cromozom implicat', 'numeri materialul: normal, purtător echilibrat, trisomie sau monosomie (totală sau parțială)'] },
+      { h: 'Calculezi riscul', d: ['monosomiile (și trisomia 14) → avort spontan; din ce rămâne viabil numeri copiii bolnavi', 'spui și !!riscul real!!, mai mic decât cel teoretic'] },
+    ],
+    say: 'Citesc formula, desenez perechile cu derivatul, scot gameții purtătorului, îi fecundez cu gameți normali și număr ce iese: normali, purtători, trisomici, monosomici; neviabilii se pierd prin avort, iar riscul îl calculez din produșii viabili.',
+  },
+  {
+    scene: 'formula4', anim: false, sceneOpts: { map: [['n', 's'], ['t'], ['c', 'r'], ['p']] },
+    spec: 'Static: 4 formule (rob(13;14), rcp(2;5), der(14;21) + 21, del(1)) tăiate pe bucăți colorate după rol (număr, sex, anomalie, cromozomi, rupturi, în plus); se aprind bucățile punctului.',
+    kick: 'G · Pasul 1 · Formula', title: 'Formula îți spune ce desenezi: fiecare bucată are un rol',
+    hud: ['cartea 1 pag. 79–85 · caietul pag. 79'],
+    points: [
+      { h: 'Numărul și sexul', d: ['!!45 cu rob sau der(…;…)!! = purtător de robertsoniană (doi acrocentrici au devenit unul); 46 cu rcp sau t = purtător de reciprocă', 'apoi sexul: XX sau XY'] },
+      { h: 'Simbolul anomaliei', d: ['rob sau der(…;…) = robertsoniană, rcp sau t = reciprocă: doi cromozomi → !!faci gameții!!', 'del, r, i = un singur cromozom, neechilibrate: spui tipul și consecința; inv = echilibrată, dar purtătorul are risc reproductiv de 5–10%'] },
+      { h: 'Cele două paranteze', d: ['prima: cromozomii, în ordinea mărimii, separați cu „;”', 'a doua: punctele de rupere, în aceeași ordine; q10 = chiar la centromer'] },
+      { h: 'Cromozomul în plus', d: ['46,XX,der(14;21)(q10;q10),+21 = !!Down prin translocație!!: doi 21 liberi + al treilea lipit în der'] },
+    ],
+  },
+  {
+    scene: 'robSolve', anim: false,
+    sceneOpts: { A: '13', B: '21', lenA: 66, lenB: 44, nameA: 'Patau', nameB: 'Down', viaA: true, map: [['c'], ['g'], ['z'], [2, 4, 0, 1]] },
+    spec: 'Static: stânga purtătorul (13 verde-gri, 21 roz, der = 13q + 21q); mijloc cei 6 gameți; dreapta zigoții după + 13, 21 normali; monosomiile cu roșu și tăiate, trisomiile 13 și 21 cu galben.',
+    kick: 'G · Pașii 2–5 · Robertsoniana', title: 'Ex. 6 din caiet, rob(13q21q): 6 gameți, 2 tipuri de copii bolnavi viabili',
+    hud: ['caietul pag. 50, ex. 6 · cartea 1 pag. 68–69'],
+    points: [
+      { h: 'Desenul', d: ['purtătorul: un 13 normal, un 21 normal și der(13;21) = 13q + 21q', '45 de cromozomi, fenotip normal'] },
+      { h: 'Cei 6 gameți', d: ['cei trei cromozomi se separă 2 la 1: !!13 + 21, der, der + 21, 13, der + 13, 21!!'] },
+      { h: 'Zigoții (+ 13 și 21 de la celălalt părinte)', d: ['normal, purtător echilibrat, trisomie 21 (Down), monosomie 21, trisomie 13 (Patau), monosomie 13'] },
+      { h: 'Riscul', d: ['monosomiile → avort; rămân 4 viabili, din care 2 bolnavi: !!risc teoretic 2 din 4 = 50%!!', 'la 14/21: 1 bolnav din 3 viabili = 33%, pentru că și trisomia 14 e neviabilă'] },
+    ],
+    say: 'Purtătorul de rob 13/21 are 45 de cromozomi și fenotip normal; formează 6 tipuri de gameți, iar prin fecundare rezultă un zigot normal, unul purtător, trisomie 21, trisomie 13 și două monosomii neviabile.',
+    xtra: 'Cartea dă cifra teoretică doar pentru 14/21 (33%); la 13/21 am calculat la fel. Dacă la LP se numără din toți zigoții iese 2/6, iar dacă și purtătorul echilibrat contează ca anomalie, 3 din 4.',
+  },
+  {
+    scene: 'rcpSolve', anim: false, sceneOpts: { map: [['c'], ['g'], ['z'], [2, 3]] },
+    spec: 'Static: stânga purtătorul t(18;21) pe segmente (18 = AB|CDEF galben, 21 = k|LMN albastru, acrocentric mic, der(18) = AB|CDN, der(21) = k|LMEF); mijloc cei 4 gameți de pe tabla de la LP; dreapta zigoții după + 18, 21 normali.',
+    kick: 'G · Pașii 2–5 · Reciproca', title: 't(18;21) de pe tabla de la LP: 4 gameți, jumătate dezechilibrați',
+    hud: ['tabla de la LP 4 · cartea 1 pag. 67'],
+    points: [
+      { h: 'Desenul', d: ['două perechi: 18 + der(18) și 21 + der(21)', 'der(18) are vârful lui 21, der(21) are vârful lui 18; 46 de cromozomi, fenotip normal'] },
+      { h: 'Cei 4 gameți', d: ['câte un cromozom din fiecare pereche: !!der(18) + der(21)!! (echilibrat), 18 + 21 (normal), der(18) + 21 și der(21) + 18 (dezechilibrați)'] },
+      { h: 'Zigoții (+ 18 și 21 normali)', d: ['purtător echilibrat, normal, trisomie parțială 21 + monosomie parțială 18, trisomie parțială 18 + monosomie parțială 21'] },
+      { h: 'Riscul', d: ['teoretic !!50%!!; real !!1–10%!!, după tipul translocației', 'majoritatea embrionilor dezechilibrați sunt neviabili'] },
+    ],
+    say: 'Purtătorul de translocație reciprocă echilibrată are fenotip normal, dar prin segregarea derivaților în meioza I formează gameți dezechilibrați; riscul teoretic e de 50%, iar cel real de 1–10%.',
+  },
+  {
+    scene: 'riskBars', anim: false,
+    spec: 'Static: patru rânduri cu bare, riscul teoretic (galben) și riscul real (verde) pentru rob(14q21q), rob(13q21q), rob(21q21q) și reciproca echilibrată; se aprinde rândul.',
+    kick: 'G · Pasul 5 · Riscul', title: 'Riscul teoretic îl calculezi, riscul real îl spui din carte',
+    hud: ['cartea 1 pag. 47–48, 67–69'],
+    table: {
+      head: ['Purtătorul', 'Gameți', 'Teoretic', 'Real'],
+      rows: [
+        ['rob(14q21q)', '6', '33% Down (1 din 3 viabili)', '!!10% mamă, 1–3% tată!!'],
+        ['rob(13q21q) (caiet, ex. 6)', '6', '50% (Down sau Patau, 2 din 4)', 'Down ~10% mamă, 1% tată; Patau ~10%; totalul nu e dat'],
+        ['rob(21q21q)', '2: n + 1 și n − 1', '100% Down', '!!100%!!: doar copii cu Down'],
+        ['reciprocă echilibrată', '4', '50%', '!!1–10%!!'],
+      ],
+    },
+    warn: 'Riscul real e mai mic (în afară de 21/21, unde rămâne 100%) pentru că o parte din embrionii anormali se pierd prin avort; la tată e și mai mic, pentru că anomalia blochează de obicei spermatogeneza.',
+    xtra: 'Cartea dă la tată 1% la pag. 47 și 1–3% la pag. 69 (Down prin rob 14/21).',
   },
 
   // ---------------- RECAPITULARE ----------------
