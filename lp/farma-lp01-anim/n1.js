@@ -64,8 +64,8 @@ export function caf({ spec }) {
   const o = spec.sceneOpts || {}; const still = !!o.still;
   const A1 = [640, 430];
   return {
-    home: HOME, anchors: [[772, 74], [A1[0] + 70, A1[1] - 90], [A1[0] - 90, A1[1] + 60]],
-    phase: (i) => ['adenozina crește în timpul zilei', 'adenozina pe A1 / A2A = frâna', 'cafeina blochează receptorul'][i] || '',
+    home: HOME, anchors: [[772, 74], [A1[0] + 70, A1[1] - 90], [A1[0] - 90, A1[1] + 60], [840, 228]],
+    phase: (i) => ['adenozina crește în timpul zilei', 'adenozina pe A1 / A2A = frâna', 'cafeina blochează receptorul', 'la doze mari: PDE-4 și Ca²⁺'][i] || '',
     draw(g, t, b) {
       bg(g);
       const S = still ? () => 1 : P(b, t, 3, 0.75);
@@ -82,6 +82,8 @@ export function caf({ spec }) {
       txt(g, 'ATP → adenozină', 870, 92, 18, C.cream);
       const lvl = still ? 1 : s0; g.save(); g.fillStyle = 'rgba(184,164,236,.35)'; g.fillRect(790, 182 - 64 * lvl, 160, 64 * lvl); g.restore();
       txt(g, 'dimineața → seara', 870, 198, 16, C.dim, { w: 700 });
+      // mecanismele 2 și 3, la doze mari: PDE-4 inhibată → AMPc ↑; Ca²⁺ din reticulul sarcoplasmatic
+      { const hi = b.i === 3; const al = b.i < 0 || still || hi ? 1 : 0.45; panel(g, 838, 226, 146, 196, { fill: 'rgba(255,236,200,.08)', stroke: hi ? C.hi : 'rgba(255,225,180,.3)', lw: hi ? 5 : 3, alpha: al, r: 18 }); txt(g, 'la doze mari', 920, 262, 16, C.cream, { alpha: al }); txt(g, 'PDE-4 inhibată', 911, 292, 16, '#e0b07a', { alpha: al, w: 700, maxW: 136 }); txt(g, '→ AMPc ↑', 911, 318, 16, '#e0b07a', { alpha: al, w: 700 }); txt(g, 'bronhodilatație', 911, 346, 15, C.dim, { alpha: al, w: 700, maxW: 136 }); txt(g, 'Ca²⁺ ↑ în mușchi', 911, 392, 16, '#ffe36e', { alpha: al, w: 700, maxW: 136 }); }
       // adenozina în fantă și pe receptor
       const nA = Math.round(8 * s0); for (let k = 0; k < nA; k++) { const p = CLEFT[k]; dot(g, p[0], p[1], 9, M.ado, { ow: 2 }); }
       const onRec = s1 * (1 - s2); if (onRec > 0.02) dot(g, A1[0], A1[1] + 52, 12, M.ado, { ow: 3, alpha: onRec });
