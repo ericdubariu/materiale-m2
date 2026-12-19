@@ -4,7 +4,7 @@
 
 export const GLOS = [
   ['LP', 'lucrarea practică'], ['HE', 'colorația hematoxilină-eozină'], ['OSPE', 'examen practic structurat pe stații'],
-  ['DD', 'diagnostic diferențial'], ['SF', 'substanța fundamentală'], ['EN', 'termenul în engleză'], ['LA', 'termenul în latină'], ['ob.', 'obiectivul'], ['p', 'puncte'], ['M1', 'Modulul 1'], ['M2', 'Modulul 2'], ['PDF', 'fișier de document, pentru printat'],
+  ['DD', 'diagnostic diferențial'], ['SF', 'substanța fundamentală'], ['EN', 'termenul în engleză'], ['LA', 'termenul în latină'], ['ob.', 'obiectivul'], ['p', 'puncte'], ['M2', 'Modulul 2'], ['PDF', 'fișier de document, pentru printat'],
 ];
 export const TERMS = [
   ['bazofil', 'bazofil', 'ia hematoxilina (albastru-violet)'],
@@ -63,7 +63,7 @@ export const SLIDES = [
       { h: 'DD · 2 p', d: ['**o singură lamă**: lama + colorația + organul (0,5 p) și !!3 trăsături × 0,5 p!!'] },
     ],
     why: 'Se punctează doar ce spui cu voce tare. Examinatorul tace, tu nu pui întrebări; ce ai scris pe ciornă = 0 puncte. Bonus: până la 0,5 p pentru noțiuni corecte în plus.',
-    xtra: 'Presupus: fișa e cea din M1 (Histologie, „O.S.P.E. – Fișa de evaluare”); pentru M2 nu a apărut alta pe Teams sau pe grupuri.',
+    xtra: 'Presupus: fișa e cea oficială a disciplinei (Histologie, „O.S.P.E. – Fișa de evaluare”); pentru M2 nu a apărut una nouă.',
     beatDur: 6,
   },
   // ---------------- LAMA 1 · CARTILAJ HIALIN ----------------
@@ -428,7 +428,7 @@ const INS = {
 SLIDES.forEach((s) => { if (INS[s.scene]) s.insets = INS[s.scene]; });
 
 // ================= SECȚIUNEA DE RECAPITULARE (adăugată 10.12.2026) =================
-// Din ea înveți singur în zilele de recap din calendar (linkul duce direct la primul ei slide).
+// Recapitularea LP-ului: ultimele slide-uri, pentru repetat fără tot deck-ul.
 // Pozele și cercurile vin din slide-urile atlas de mai sus; textul e condensat din slide-urile ob. mic / ob. mare / DD / script.
 const AT = Object.fromEntries(SLIDES.filter((s) => s.scene === 'atlas').map((s) => [s.sceneOpts.img, s.sceneOpts]));
 const ph = (img, cap, noMarks) => ({ ...AT[img], img, cap, marks: noMarks ? [] : AT[img].marks });

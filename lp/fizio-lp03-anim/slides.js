@@ -48,7 +48,7 @@ export const SLIDES = [
     points: [
       { h: 'Tema 6: transmisie vs percepție', d: ['hipoacuzia de transmisie (otita medie) vs de percepție: !!probele Rinne, Weber, Schwabach și audiograma!!'] },
       { h: 'Cum răspunzi', d: ['boala → proba → ce iese anormal → de ce; scriptul e la finalul părții D'] },
-      { h: 'Recapitularea', d: ['ultimele slide-uri: din ele repeți în zilele de recap'] },
+      { h: 'Recapitularea', d: ['ultimele slide-uri: din ele repeți înainte de examen'] },
     ],
     xtra: 'Formatul stației OSPE de Fiziologie (fișa, baremul) nu l-am găsit încă, deci scriptul urmează tematica: boala, proba care o arată, ce iese anormal și de ce. Când apare baremul, scriptul se aliniază la el.',
   },

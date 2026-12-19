@@ -114,16 +114,16 @@ export const SLIDES = [
   {
     scene: 'ospeOff', anim: false,
     sceneOpts: { sub: [['1', ['a · 2 p']], ['2', ['a · 1 p', 'b · 1 p', 'c · 2 p', 'd · 1 p']], ['3', ['a · 1 p', 'b · 0,5 p', 'c · 0,5 p']]], np: '0,5 p' },
-    spec: 'Static: stânga fișa studentului (subiectele 1–3 cu subpunctele și punctajul lor din baremele Modulului 1), dreapta sus baremul pe noțiuni, dreapta jos regula +50%, jos bara de 7 minute; zona punctului se încadrează.',
+    spec: 'Static: stânga fișa studentului (subiectele 1–3 cu subpunctele și punctajul lor din baremele oficiale), dreapta sus baremul pe noțiuni, dreapta jos regula +50%, jos bara de 7 minute; zona punctului se încadrează.',
     kick: 'Formatul OSPE · Farmacologie', title: 'Trei subiecte scurte, punctate pe noțiuni: 9 puncte + 1 din oficiu',
     hud: ['7 minute', '9 p + 1 p'],
     points: [
-      D('Fișa din Modulul 1', '3 subiecte scurte: 2 p + 5 p + 2 p', 'de regulă un caz din LP, cu altă formulare'),
+      D('Fișa oficială a disciplinei', '3 subiecte scurte: 2 p + 5 p + 2 p', 'de regulă un caz din LP, cu altă formulare'),
       D('Subiectul de 5 p, mereu aceeași ordine', '!!tipul (agonist sau antagonist) → efectul → mecanismul în 4 pași → o indicație sau o consecință!!', '1 p + 1 p + 4 × 0,5 p + 1 p'),
       D('Regula +50%', 'poți spune cel mult cu 50% mai multe noțiuni decât se cer; !!se iau în calcul doar primele!!'),
       D('Timpul', '7 minute; contează doar ce spui cu voce tare'),
     ],
-    xtra: 'Schema vine din baremele oficiale ale celor 9 variante de la Modulul 1. Pentru Modulul 2 nu e confirmată: materia e alta (nume de medicamente, reacții adverse, rețete), forma poate rămâne.',
+    xtra: 'Schema vine din baremele oficiale OSPE ale disciplinei (9 variante). Pentru Modulul 2 nu e confirmată: materia e alta (nume de medicamente, reacții adverse, rețete), forma poate rămâne.',
     beatDur: 6,
   },
 
@@ -202,7 +202,7 @@ export const SLIDES = [
       D('Focar infecțios, pH 6,7', '90,9% în stare ionizată', '!!doar 9,1% în stare neionizată!!'),
       D('Concluzia', '!!în țesutul inflamat, mai acid, eficacitatea anestezicului local e mai scăzută!!'),
     ],
-    xtra: 'Aceeași regulă ca la Modulul 1 (eliminarea renală): forma ionizată nu traversează membranele.',
+    xtra: 'Aceeași regulă ca la farmacocinetică (eliminarea renală): forma ionizată nu traversează membranele.',
     beatDur: 7,
   },
   {
@@ -582,7 +582,7 @@ export const SLIDES = [
       { tm: '3 · Reacțiile adverse', at: '3 noțiuni', tx: 'Greață, vărsături, diaree, scădere ponderală · !!bradicardie sinusală, blocuri atrioventriculare!!, sincope · contraindicate în sindromul de nod sinusal bolnav și în ulcerul gastric activ.' },
     ]),
     kick: 'La OSPE · Cazul 5', title: 'Cazul 5 pe noțiuni: memantina, pentru că pulsul e deja 60',
-    xtra: 'Alegerea de la cerința 1 nu e scrisă în materialul de LP. E dedusă din reacțiile adverse ale anticolinesterazicelor și din indicația memantinei. Metoprololul e beta-blocant (Modulul 1): scade și el frecvența cardiacă.',
+    xtra: 'Alegerea de la cerința 1 nu e scrisă în materialul de LP. E dedusă din reacțiile adverse ale anticolinesterazicelor și din indicația memantinei. Metoprololul e beta-blocant: scade și el frecvența cardiacă.',
   },
 ];
 
@@ -714,7 +714,7 @@ const REC = [
       D('„De ce nu se dă dopamină?” sau „de ce carbidopa?”', 'dopamina nu trece bariera hemato-encefalică; carbidopa inhibă dopa-decarboxilaza periferică'),
       D('„Demență Alzheimer și puls mic”', 'anticolinesterazicele dau bradicardie: !!memantina!!'),
     ],
-    xtra: 'Variantele sunt făcute după felul în care au fost întoarse cazurile la Modulul 1: același subiect, alt cuvânt-cheie. Nu sunt subiecte oficiale.',
+    xtra: 'Variantele sunt făcute după felul în care sunt întoarse cazurile în baremele oficiale: același subiect, alt cuvânt-cheie. Nu sunt subiecte oficiale.',
     beatDur: 6,
   },
   {
@@ -770,7 +770,7 @@ SLIDES.push(...REC);
 {
   const r0 = SLIDES.length - REC.length + 1, last = SLIDES.length;
   REC[0].hud = [`secțiunea de recapitulare · sl. ${r0}–${last}`, '~15 minute'];
-  REC[0].xtra = `Secțiunea asta e făcută pentru zilele de recapitulare: o parcurgi în ~15 minute, spunând fișele cu voce tare. Dacă te blochezi, mecanismele animate sunt la: anestezicele locale sl. ${at('Anestezicele locale · Mecanismul')}, GABA-A sl. ${at('Anestezicele generale · Complexul GABA-A')}, ketamina sl. ${at('Anestezicele generale · Ketamina')}, levodopa sl. ${at('Antiparkinsonienele · Levodopa și cele 3 enzime')}, anticolinesterazicele sl. ${at('Anticolinesterazicele · Mecanismul')}, memantina sl. ${at('Memantina')}.`;
+  REC[0].xtra = `Secțiunea asta e făcută pentru recapitulare: o parcurgi în ~15 minute, spunând fișele cu voce tare. Dacă te blochezi, mecanismele animate sunt la: anestezicele locale sl. ${at('Anestezicele locale · Mecanismul')}, GABA-A sl. ${at('Anestezicele generale · Complexul GABA-A')}, ketamina sl. ${at('Anestezicele generale · Ketamina')}, levodopa sl. ${at('Antiparkinsonienele · Levodopa și cele 3 enzime')}, anticolinesterazicele sl. ${at('Anticolinesterazicele · Mecanismul')}, memantina sl. ${at('Memantina')}.`;
   REC[1].hud = [`mecanismul animat: sl. ${at('Anestezicele locale · Mecanismul')}`];
   REC[2].hud = [`mecanismul animat: sl. ${at('Anestezicele generale · Complexul GABA-A')}`];
   REC[3].hud = [`mecanismul: sl. ${at('Anestezicele generale · Propofolul')}`];

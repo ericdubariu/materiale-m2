@@ -52,7 +52,7 @@ export const SLIDES = [
     scene: 'guide2', anim: false, spec: 'Static: 8 benzi cu părțile recapitulării și intervalele de slide-uri; jos, cum împarți ziua.',
     sceneOpts: { rows: [['LP 1 · cromozomii, mitoza, meioza', '3–4'], ['LP 2 · citogenetica, cariotipul', '5–6'], ['LP 3 · mutațiile de număr', '7–8'], ['LP 4 · anomaliile structurale', '9–10'], ['LP 5 · diagnosticul molecular', '11–12'], ['LP 6 · ereditatea, ABO, Rh', '13–14'], ['Capcane + răspunsul bun', '15–16']], hot: [], groups: [[0, 1, 2], [3, 4, 5], [6]], apps: ['~20 min pe LP', 'spui cu voce tare\nfiecare rând', 'unde te încurci:\ndeschizi deck-ul LP-ului'] },
     kick: 'Înainte să începi', title: 'Ziua dinaintea oralului: 6 LP-uri × ~20 de minute',
-    hud: ['ziua de recapitulare din calendar'],
+    hud: ['recapitularea înainte de oral'],
     points: [
       { h: 'LP 1–3', d: ['citogenetica „clasică”: cromozomul, diviziunea, cariotipul, sindroamele de număr'] },
       { h: 'LP 4–6', d: ['anomaliile structurale, tehnicile moleculare, ereditatea și grupele sanguine'] },

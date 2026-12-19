@@ -1,7 +1,7 @@
 // Conținutul slide-urilor Farmacologie · Modulul 2 · LP 1 (Neurotransmițători. Stimulante centrale).
 // Surse: prezentarea oficială de LP 1 (18 slide-uri) + „Material suport pentru lucrările practice de Farmacologie”, LP 1 (10 pagini).
 // FORMA DE BAREM (19.12.2026): deck-ul e construit pe felul în care se punctează OSPE la Farmacologie
-// (baremele oficiale V1–V9 de la Modulul 1): tipul substanței → efectul → mecanismul în pași → indicația.
+// (baremele oficiale OSPE ale disciplinei, variantele V1–V9): tipul substanței → efectul → mecanismul în pași → indicația.
 // Roșu doar pe noțiuni de tip barem; răspunsurile-model sunt liste scurte de noțiuni; câte o fișă de barem pe substanță.
 // Ce nu e în tematica OSPE (sinapsa, mediatorii) e strâns în 3 slide-uri. `xtra` = doar avertismente scurte.
 
@@ -106,16 +106,16 @@ export const SLIDES = [
   {
     scene: 'ospeOff', anim: false,
     sceneOpts: { sub: [['1', ['a · 2 p']], ['2', ['a · 1 p', 'b · 1 p', 'c · 2 p', 'd · 1 p']], ['3', ['a · 1 p', 'b · 0,5 p', 'c · 0,5 p']]], np: '0,5 p' },
-    spec: 'Static: stânga fișa studentului (subiectele 1–3 cu subpunctele și punctajul lor din baremele Modulului 1), dreapta sus baremul pe noțiuni, dreapta jos regula +50%, jos bara de 7 minute; zona punctului se încadrează.',
+    spec: 'Static: stânga fișa studentului (subiectele 1–3 cu subpunctele și punctajul lor din baremele oficiale), dreapta sus baremul pe noțiuni, dreapta jos regula +50%, jos bara de 7 minute; zona punctului se încadrează.',
     kick: 'Formatul OSPE · Farmacologie', title: 'Trei subiecte scurte, punctate pe noțiuni: 9 puncte + 1 din oficiu',
     hud: ['7 minute', '9 p + 1 p'],
     points: [
-      D('Fișa din Modulul 1', '3 subiecte scurte: 2 p + 5 p + 2 p', 'de regulă un caz din LP, cu altă formulare'),
+      D('Fișa oficială a disciplinei', '3 subiecte scurte: 2 p + 5 p + 2 p', 'de regulă un caz din LP, cu altă formulare'),
       D('Subiectul de 5 p, mereu aceeași ordine', '!!tipul (agonist sau antagonist) → efectul → mecanismul în 4 pași → o indicație sau o consecință!!', '1 p + 1 p + 4 × 0,5 p + 1 p'),
       D('Regula +50%', 'poți spune cel mult cu 50% mai multe noțiuni decât se cer; !!se iau în calcul doar primele!!'),
       D('Timpul', '7 minute; contează doar ce spui cu voce tare'),
     ],
-    xtra: 'Schema vine din baremele oficiale ale celor 9 variante de la Modulul 1. Pentru Modulul 2 nu e confirmată: materia e alta (nume de medicamente, reacții adverse, rețete), forma poate rămâne.',
+    xtra: 'Schema vine din baremele oficiale OSPE ale disciplinei (9 variante). Pentru Modulul 2 nu e confirmată: materia e alta (nume de medicamente, reacții adverse, rețete), forma poate rămâne.',
     beatDur: 6,
   },
 
@@ -299,7 +299,7 @@ export const SLIDES = [
       { h: 'Dependența psihică', c: '#ff9ad5', hc: '#33102a', l: ['dorință crescută de a consuma substanța', 'pentru satisfacție emoțională (euforie)'], fs: 19 },
       { h: 'Dependența fizică', c: '#ff6b5e', hc: '#330b08', l: ['după administrare cronică', 'oprirea bruscă → sindrom de abstinență', 'simptome opuse efectelor substanței'], fs: 19 },
     ] },
-    kick: 'Cazul 1 · Toleranța și dependența', title: 'Patru noțiuni care revin din Modulul 1',
+    kick: 'Cazul 1 · Toleranța și dependența', title: 'Patru noțiuni de farmacologie generală',
     hud: ['cerința 3 a cazului'],
     points: [
       D('Toleranța cronică', 'la administrare repetată, răspunsul scade treptat: !!e nevoie de creșterea dozei!!', 'mecanism: !!down regulation receptorial!! sau metabolizare crescută'),
@@ -307,7 +307,7 @@ export const SLIDES = [
       D('Dependența psihică', 'dorință crescută de a consuma substanța pentru o satisfacție de ordin emoțional (euforie)'),
       D('Dependența fizică', 'modificări fiziologice după administrare cronică', 'oprirea bruscă → !!sindrom de abstinență!!, cu simptome de obicei opuse efectului substanței'),
     ],
-    xtra: 'Definițiile vin din materialul OSPE al disciplinei de la Modulul 1; cerința 3 a cazului le cere. În baremele de la Modulul 1 s-au punctat exact aceste cuvinte.',
+    xtra: 'Definițiile vin din materialul OSPE de farmacologie generală al disciplinei; cerința 3 a cazului le cere. În baremele oficiale se punctează exact aceste cuvinte.',
     beatDur: 6,
   },
   {
@@ -462,7 +462,7 @@ const REC = [
       D('„Are nevoie de doze tot mai mari”', 'toleranță cronică, prin down regulation; la oprirea bruscă, sindrom de abstinență'),
       D('„Pacient de 18 ani cu ADHD, o priză dimineața”', 'metilfenidat: titrarea dozei, eliberarea prelungită, reacțiile adverse'),
     ],
-    xtra: 'Variantele sunt făcute după felul în care au fost întoarse cazurile la Modulul 1: același subiect, alt cuvânt-cheie. Nu sunt subiecte oficiale.',
+    xtra: 'Variantele sunt făcute după felul în care sunt întoarse cazurile în baremele oficiale: același subiect, alt cuvânt-cheie. Nu sunt subiecte oficiale.',
     beatDur: 6,
   },
   {
@@ -511,7 +511,7 @@ SLIDES.push(...REC);
 {
   const r0 = SLIDES.length - REC.length + 1, last = SLIDES.length;
   REC[0].hud = [`secțiunea de recapitulare · sl. ${r0}–${last}`, '~10 minute'];
-  REC[0].xtra = `Secțiunea asta e făcută pentru zilele de recapitulare: o parcurgi în ~10 minute, spunând fișele cu voce tare. Dacă te blochezi, mecanismele animate sunt la: amfetamina sl. ${at('Amfetamina')}, cocaina sl. ${at('Cocaina')}, cafeina sl. ${at('Cafeina')}; cazurile la sl. ${at('La OSPE · Cazul 1')} și ${at('La OSPE · Cazul 2')}.`;
+  REC[0].xtra = `Secțiunea asta e făcută pentru recapitulare: o parcurgi în ~10 minute, spunând fișele cu voce tare. Dacă te blochezi, mecanismele animate sunt la: amfetamina sl. ${at('Amfetamina')}, cocaina sl. ${at('Cocaina')}, cafeina sl. ${at('Cafeina')}; cazurile la sl. ${at('La OSPE · Cazul 1')} și ${at('La OSPE · Cazul 2')}.`;
   REC[1].hud = [`mecanismul animat: sl. ${at('Amfetamina')}`];
   REC[2].hud = [`mecanismul animat: sl. ${at('Cocaina')}`];
   REC[3].hud = [`mecanismul animat: sl. ${at('Cafeina')}`];

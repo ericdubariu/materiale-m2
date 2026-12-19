@@ -50,7 +50,7 @@ export const SLIDES = [
       { h: 'Tema 5: viciile de refracție + cataracta', d: ['miopie, hipermetropie, astigmatism, prezbitism; !!unde cade focarul!! și ce lentilă corectează'] },
       { h: 'Cum răspunzi', d: ['boala → proba → ce iese anormal → de ce; scriptul e la finalul părții B'] },
       { h: 'Electrooculografia', d: ['partea C: nu e în tematica OSPE, dar e din LP'] },
-      { h: 'Recapitularea', d: ['ultimele slide-uri: din ele repeți în zilele de recap'] },
+      { h: 'Recapitularea', d: ['ultimele slide-uri: din ele repeți înainte de examen'] },
     ],
     xtra: 'Formatul stației OSPE de Fiziologie (fișa, baremul) nu l-am găsit încă, deci scriptul urmează tematica: boala, proba care o arată, ce iese anormal și de ce. Când apare baremul, scriptul se aliniază la el.',
   },

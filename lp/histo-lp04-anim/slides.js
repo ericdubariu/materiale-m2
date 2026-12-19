@@ -5,7 +5,7 @@
 export const GLOS = [
   ['LP', 'lucrarea practică'], ['HE', 'colorația hematoxilină-eozină'], ['HF', 'hematoxilina ferică'], ['OSPE', 'examen practic structurat pe stații'],
   ['DD', 'diagnostic diferențial'], ['EN', 'termenul în engleză'], ['LA', 'termenul în latină'], ['ob.', 'obiectivul'], ['p', 'puncte'],
-  ['PDF', 'fișier de document, pentru printat'], ['M1', 'Modulul 1'], ['M2', 'Modulul 2'],
+  ['PDF', 'fișier de document, pentru printat'], ['M2', 'Modulul 2'],
 ];
 export const TERMS = [
   ['fusiform', 'fusiformă', 'în formă de fus: subțire la capete, bombată la mijloc'],
@@ -59,7 +59,7 @@ export const SLIDES = [
       { h: 'DD · 2 p', d: ['**o singură lamă**: cealaltă lamă din LP, cu colorația și organul (0,5 p) și !!3 trăsături × 0,5 p!!'] },
     ],
     why: 'Ambele lame sunt **HE**, deci punctul eliminatoriu îl iei pe **tipul de mușchi**: fusiform cu nucleu central (neted) sau panglică striată cu nuclei periferici (striat).',
-    xtra: 'Presupus: fișa e cea din M1 (Histologie, „O.S.P.E. – Fișa de evaluare”); pentru M2 nu a apărut alta pe Teams sau pe grupuri.',
+    xtra: 'Presupus: fișa e cea oficială a disciplinei (Histologie, „O.S.P.E. – Fișa de evaluare”); pentru M2 nu a apărut una nouă.',
     beatDur: 6,
   },
   // ---------------- LAMA 1 · MUȘCHI NETED ----------------

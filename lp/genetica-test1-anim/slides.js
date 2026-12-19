@@ -1104,7 +1104,7 @@ export const SLIDES = [
    }
   ],
   "why": "Generațiile de tehnici: I (1956) colorare uniformă, pentru aneuploidii, mozaicuri, situsuri fragile; II (1970) bandare, 300–400 de benzi; III (1977) înaltă rezoluție, din prometafază / profază, 550–850 de benzi; IV (1991) citogenetica moleculară, FISH. Alte marcaje: Q (quinacrină, UV), R, C (centromere), NOR (nitrat de argint).",
-  "xtra": "În mini g16 (6.12), Theo: dintre marcaje se învață doar bandarea G (FISH și CGH rămân, au fost la test). Metafaze la mozaic: caietul zice minimum 28, cartea 30; dai 28 (tehnicile se învață din caiet).",
+  "xtra": "Pe grupul anului (6.12): dintre marcaje se învață doar bandarea G (FISH și CGH rămân, au fost la test). Metafaze la mozaic: caietul zice minimum 28, cartea 30; dai 28 (tehnicile se învață din caiet).",
   "warn": "Benzile le dă bandarea G. FISH nu face benzi, iar „bandarea Y” nu există."
  },
  {

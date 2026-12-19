@@ -5,7 +5,7 @@
 export const GLOS = [
   ['LP', 'lucrarea practică'], ['HE', 'colorația hematoxilină-eozină'], ['OSPE', 'examen practic structurat pe stații'],
   ['DD', 'diagnostic diferențial'], ['SNC', 'sistemul nervos central'], ['SNP', 'sistemul nervos periferic'],
-  ['EN', 'termenul în engleză'], ['LA', 'termenul în latină'], ['ob.', 'obiectivul'], ['p', 'puncte'], ['PDF', 'fișier de document, pentru printat'], ['M1', 'Modulul 1'], ['M2', 'Modulul 2'],
+  ['EN', 'termenul în engleză'], ['LA', 'termenul în latină'], ['ob.', 'obiectivul'], ['p', 'puncte'], ['PDF', 'fișier de document, pentru printat'], ['M2', 'Modulul 2'],
 ];
 export const TERMS = [
   ['ependim', 'celule ependimare', 'celule gliale care căptușesc canalul ependimar'],
@@ -62,7 +62,7 @@ export const SLIDES = [
       { h: 'DD · 2 p', d: ['**o singură lamă**: lama + colorația + organul (0,5 p) și **3 trăsături × 0,5 p**'] },
     ],
     why: 'La LP 3 toate lamele sunt HE, deci punctul eliminatoriu îl iei pe **organ**: îl recunoști după unde stă substanța cenușie (în interior, la exterior) sau după capsula ganglionului.',
-    xtra: 'Presupus: fișa e cea din M1 (Histologie, „O.S.P.E. – Fișa de evaluare”); pentru M2 nu a apărut alta pe Teams sau pe grupuri.',
+    xtra: 'Presupus: fișa e cea oficială a disciplinei (Histologie, „O.S.P.E. – Fișa de evaluare”); pentru M2 nu a apărut una nouă.',
     beatDur: 6,
   },
   // ---------------- LAMA 1 · MĂDUVA SPINĂRII ----------------
@@ -499,7 +499,7 @@ const INS = {
 SLIDES.forEach((s) => { if (INS[s.scene]) s.insets = INS[s.scene]; });
 
 // ================= SECȚIUNEA DE RECAPITULARE =================
-// Din ea înveți singur în zilele de recap din calendar (linkul duce direct la primul ei slide).
+// Recapitularea LP-ului: ultimele slide-uri, pentru repetat fără tot deck-ul.
 // Pozele și cercurile vin din slide-urile atlas de mai sus; textul e condensat din slide-urile ob. mic / ob. mare / DD / script.
 const AT = Object.fromEntries(SLIDES.filter((s) => s.scene === 'atlas').map((s) => [s.sceneOpts.img, s.sceneOpts]));
 const ph = (img, cap, noMarks) => ({ ...AT[img], img, cap, marks: noMarks ? [] : AT[img].marks });

@@ -975,7 +975,7 @@ const REC = [
 SLIDES.push(...REC);
 {
   const r0 = SLIDES.length - REC.length + 1, last = SLIDES.length;
-  const mins = Math.round((last - r0 + 1) * 3 * 0.7 / 5) * 5;   // ritmul din calendar: ~3 min/slide × 0,7 la recapitulare
+  const mins = Math.round((last - r0 + 1) * 3 * 0.7 / 5) * 5;   // ~3 min/slide × 0,7 la recapitulare
   const MIN = `${mins}${mins >= 20 ? ' de' : ''} minute`;
   REC[0].hud = [`secțiunea de recapitulare · sl. ${r0}–${last}`, `~${MIN}`];
   REC[1].hud = ['tema OSPE 6', `răspunsul-model: sl. ${at('La OSPE · Cazul 1')}`];
@@ -983,5 +983,5 @@ SLIDES.push(...REC);
   REC[3].hud = ['5-HT2A · sindromul metabolic', `răspunsul-model: sl. ${at('La OSPE · Cazul 1')}`];
   REC[4].hud = ['tema OSPE 5', `răspunsul-model: sl. ${at('La OSPE · Cazul 4')}`];
   REC[5].hud = ['mecanismele', `răspunsul-model: sl. ${at('La OSPE · Cazul 3')}`];
-  REC[0].xtra = `Secțiunea asta e făcută pentru zilele de recapitulare: o parcurgi în ~${MIN}, fără să treci prin tot LP-ul. Dacă te blochezi undeva, te întorci la slide-urile de bază: cele patru căi sl. ${at('Cele patru căi dopaminergice')}, atipicele sl. ${at('Atipicele · mecanismul în două locuri')}, EPS sl. ${at('Reacțiile adverse · simptomele extrapiramidale')}, prolactina sl. ${at('Reacțiile adverse · prolactina')}, crizele sl. ${at('Tipurile de crize')}, mecanismele sl. ${at('Mecanisme de acțiune · canalele de Na⁺')}, CYP450 sl. ${at('Interacțiunile · citocromul P450')}.`;
+  REC[0].xtra = `Secțiunea asta e făcută pentru recapitulare: o parcurgi în ~${MIN}, fără să treci prin tot LP-ul. Dacă te blochezi undeva, te întorci la slide-urile de bază: cele patru căi sl. ${at('Cele patru căi dopaminergice')}, atipicele sl. ${at('Atipicele · mecanismul în două locuri')}, EPS sl. ${at('Reacțiile adverse · simptomele extrapiramidale')}, prolactina sl. ${at('Reacțiile adverse · prolactina')}, crizele sl. ${at('Tipurile de crize')}, mecanismele sl. ${at('Mecanisme de acțiune · canalele de Na⁺')}, CYP450 sl. ${at('Interacțiunile · citocromul P450')}.`;
 }

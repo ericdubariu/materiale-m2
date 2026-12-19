@@ -58,7 +58,7 @@ export const SLIDES = [
       { h: 'Tema 3: leziunea căii piramidale', d: ['AVC, scleroză multiplă → !!reflexe exagerate!! și !!semnul Babinski!!'] },
       { h: 'Tema 4: tiroida pe reflexogramă', d: ['semitimpul de relaxare !!alungit în hipotiroidie!!, scurtat în hipertiroidie'] },
       { h: 'Cum răspunzi', d: ['boala → proba → ce iese anormal → de ce; scripturile sunt la finalul părților B și C'] },
-      { h: 'Recapitularea', d: ['ultimele slide-uri: din ele repeți în zilele de recap'] },
+      { h: 'Recapitularea', d: ['ultimele slide-uri: din ele repeți înainte de examen'] },
     ],
     xtra: 'Formatul stației OSPE de Fiziologie (fișa, baremul) nu l-am găsit încă, deci scripturile urmează tematica: boala, proba care o arată, ce iese anormal și de ce. Când apare baremul, scripturile se aliniază la el. Experimentele pe broască din LP (pag. 31–34) nu sunt în sursa pe care o am; se adaugă când am materialul de LP actualizat.',
   },

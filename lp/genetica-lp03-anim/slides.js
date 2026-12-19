@@ -545,7 +545,7 @@ export const SLIDES = [
 ];
 
 // ================= SECȚIUNEA DE RECAPITULARE (adăugată 10.12.2026) =================
-// Din ea înveți singur în zilele de recap din calendar (linkul duce direct la primul ei slide).
+// Recapitularea LP-ului: ultimele slide-uri, pentru repetat fără tot deck-ul.
 // Start → cele 2 slide-uri de oral ale LP-ului (copiate din genetica-recap-anim) → capcanele → tot LP-ul pe o pagină.
 import { ORAL, GLOS_ADD, TERMS_ADD } from './rec_oral.js';
 {

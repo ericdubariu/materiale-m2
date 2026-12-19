@@ -76,7 +76,7 @@ export const SLIDES = [
       { h: 'Tema 2: neuron motor vs miopatie', d: ['fibrilații, fasciculații, PUM ample vs mici și scurte, traseu interferențial redus'] },
       { h: 'Tema 9: oboseala, sumația, tetanosul', d: ['preparatul neuromuscular (partea E) + recrutarea din partea A'] },
       { h: 'Restul LP-ului', d: ['lucrarea cu BIOPAC (C) și viteza de conducere nervoasă (D)'] },
-      { h: 'Recapitularea', d: ['ultimele slide-uri: din ele repeți în zilele de recap'] },
+      { h: 'Recapitularea', d: ['ultimele slide-uri: din ele repeți înainte de examen'] },
     ],
     xtra: 'Formatul stației OSPE de Fiziologie (fișa, baremul) nu l-am găsit încă, deci scripturile urmează tematica: boala, proba care o arată, ce iese anormal și de ce. Materialul LP 2026 citat la tema 1 e pe fizioms.ro (cu parolă); aici e capitolul din îndreptar. Când apar, deck-ul se aliniază la ele.',
   },
