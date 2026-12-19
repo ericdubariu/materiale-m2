@@ -374,12 +374,12 @@ export const SLIDES = [
   },
   {
     scene: 'lists', anim: false,
-    sceneOpts: { cols: [['Wolf-Hirschhorn · 4p−', ['microcefalie, hipertelorism', 'rădăcina nazală lărgită: „cască de luptător grec”', 'urechi jos inserate', 'DI sever, defect septal atrial / ventricular', '1/3 mor în primul an']], ['Anti-Down · 21q− sau r(21)', ['dolicocefalie, hipertonie', '„profil de pasăre”, „gură de crap”', 'supraviețuire de câteva luni']]], map: [[0, [0, 1, 2]], [0, [3, 4]], [1, [0, 1, 2]]] },
+    sceneOpts: { cols: [['Wolf-Hirschhorn · 4p−', ['hipotrofie staturo-ponderală marcată', 'microcefalie, hipertelorism', 'rădăcina nazală lărgită: „cască de luptător grec”', 'urechi jos inserate', 'DI sever, defect septal atrial / ventricular', '1/3 mor în primul an']], ['Anti-Down · 21q− sau r(21)', ['dolicocefalie, hipertonie', '„profil de pasăre”, „gură de crap”', 'supraviețuire de câteva luni']]], map: [[0, [0, 1, 2, 3]], [0, [4, 5]], [1, [0, 1, 2]]] },
     spec: 'Static: două coloane cu semnele din cartea 1 (Wolf-Hirschhorn, anti-Down); se aprind semnele punctului.',
     kick: 'C · Wolf-Hirschhorn și anti-Down', title: 'Două deleții rare: 4p− cu „cască de luptător grec” și 21q− cu „profil de pasăre”',
     hud: ['cartea 1 pag. 72–73 · caietul pag. 48'],
     points: [
-      { h: 'Wolf-Hirschhorn · !!4p−!!', d: ['monosomie parțială 4; microcefalie, hipertelorism, rădăcină nazală lărgită: facies de !!„cască de luptător grec”!!; urechi jos inserate'] },
+      { h: 'Wolf-Hirschhorn · !!4p−!!', d: ['monosomie parțială 4; hipotrofie staturo-ponderală marcată', 'microcefalie, hipertelorism, rădăcină nazală lărgită: facies de !!„cască de luptător grec”!!; urechi jos inserate'] },
       { h: 'Evoluția', d: ['!!DI sever!!, defect septal atrial sau ventricular; 1/3 mor în primul an', 'se face mereu cariotipul părinților (poate fi o translocație parentală)'] },
       { h: 'Anti-Down (antimongolism)', d: ['pierderea unui segment din 21: 21q− sau r(21); foarte rar', 'dolicocefalie, !!„profil de pasăre”!!, „gură de crap”, hipertonie; supraviețuire de câteva luni'] },
     ],
