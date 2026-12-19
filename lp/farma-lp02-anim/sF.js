@@ -29,8 +29,10 @@ export function harta({ spec }) {
 }
 
 /* =================================================== FORMATUL OSPE OFICIAL: fișa, baremul, regula +50%, 7 min */
-export function ospeOff() {
-  const SUB = [['1', ['a · 1,5 p', 'b · 0,5 p']], ['2', ['a · 0,5 p', 'b · 1 p', 'c · 2 p', 'd · 1,5 p']], ['3', ['a · 2 p']]];
+export function ospeOff({ spec } = {}) {
+  const oo = (spec && spec.sceneOpts) || {};
+  const SUB = oo.sub || [['1', ['a · 1,5 p', 'b · 0,5 p']], ['2', ['a · 0,5 p', 'b · 1 p', 'c · 2 p', 'd · 1,5 p']], ['3', ['a · 2 p']]];
+  const NP = oo.np || '0,75 p';
   return {
     home: HOME, anchors: [[60, 70], [600, 70], [600, 470], [60, 760]],
     phase: (i) => ['fișa cu subpuncte', 'baremul pe noțiuni', 'regula +50%', '7 minute · 9 + 1 p'][i] || '',
@@ -53,7 +55,7 @@ export function ospeOff() {
       // baremul
       panel(g, 580, 50, 390, 380, { stroke: on(1) ? C.hi : 'rgba(255,225,180,.2)', lw: on(1) ? 5 : 3 });
       txt(g, 'baremul: pe noțiuni', 775, 90, 23, C.hi);
-      [['noțiunea 1', '0,75 p'], ['noțiunea 2', '0,75 p']].forEach(([l, p], k) => { pill(g, 720, 160 + k * 80, 200, 56, K.stage[1], l, { size: 19 }); txt(g, p, 885, 160 + k * 80, 22, C.cream); });
+      [['noțiunea 1', NP], ['noțiunea 2', NP]].forEach(([l, p], k) => { pill(g, 720, 160 + k * 80, 200, 56, K.stage[1], l, { size: 19 }); txt(g, p, 885, 160 + k * 80, 22, C.cream); });
       txt(g, 'subpunct = 0 / parțial / maxim', 775, 340, 18, C.cream, { w: 700 });
       txt(g, 'contează noțiunea, nu lungimea', 775, 385, 18, C.dim, { w: 700 });
       // regula +50%

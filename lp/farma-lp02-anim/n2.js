@@ -210,8 +210,8 @@ export function phdiff({ spec }) {
       });
       const s3 = still ? 1 : S(3);
       box(g, 20, 790, 960, 120, b.i === 3);
-      txt(g, 'în țesut inflamat (acid): de aproape 4 ori mai puțină formă activă', 500, 834, 22, s3 > 0.4 ? C.hi : C.cream, { w: 700, maxW: 880 });
-      txt(g, '→ anestezia se instalează greu, incomplet sau deloc', 500, 872, 20, C.cream, { w: 700, maxW: 880 });
+      txt(g, 'în țesut inflamat (acid): mai puțină formă neionizată', 500, 834, 22, s3 > 0.4 ? C.hi : C.cream, { w: 700, maxW: 880 });
+      txt(g, '→ eficacitatea anestezicului local e mai scăzută', 500, 872, 20, C.cream, { w: 700, maxW: 880 });
     },
   };
 }
@@ -541,7 +541,7 @@ export function achsyn({ spec }) {
       RECX.forEach((x, k) => receptor(g, x, 612, k % 2 ? '#8fb8ff' : '#a8d8ff', '', { s: 0.75 }));
       txt(g, 'receptori nicotinici și muscarinici', 500, 700, 20, OUT, { stroke: false });
       [[330, 300], [450, 245], [575, 300]].forEach(([x, y]) => vesicle(g, x, y, 1, ACH));
-      txt(g, 'VAChT', 650, 300, 19, C.cream, { w: 700 });
+      
       // enzima din fantă
       ell(g, ENZ[0], ENZ[1], 60, 44, '#f0a07a', { ow: 5 });
       txt(g, 'AChE', ENZ[0], ENZ[1], 22, OUT, { stroke: false });
@@ -599,7 +599,7 @@ export function nmdar({ spec }) {
       // ionii care intră
       const flux = clamp((mem ? 0.5 + 0.5 * s0 : s0) * (1 - blocked));
       if (flux > 0.05) for (let k = 0; k < 5; k++) { const u = still ? 0.3 : fr(t * 0.7 + k / 5); dot(g, CX + (k - 2) * 8, lerp(MY - 120, MY + 260, u), 12, k % 2 ? M.ca : M.na, { ow: 2, alpha: flux }); }
-      txt(g, 'Ca²⁺ și Na⁺', CX - 160, MY + 80, 20, '#ffe36e', { w: 700 });
+      txt(g, mem ? 'Ca²⁺' : 'Ca²⁺ și Na⁺', CX - 160, MY + 80, 20, '#ffe36e', { w: 700 });
       if (mem) txt(g, flux > 0.5 ? 'calciul intră continuu → apoptoză' : 'influxul toxic de calciu e oprit', 240, MY + 220, 20, flux > 0.5 ? C.key : '#b8f5cf', { w: 700, maxW: 420 });
       else txt(g, flux > 0.5 ? 'transmisie excitatorie masivă' : 'transmisia excitatorie e blocată', 240, MY + 220, 20, flux > 0.5 ? C.cream : '#b8f5cf', { w: 700, maxW: 420 });
       // blocantul intră în canal
@@ -607,7 +607,7 @@ export function nmdar({ spec }) {
         const p = mix([120, MY + 360], [CX, MY + 10], ease(s1));
         g.save(); g.translate(p[0], p[1]); const q = new Path2D(); q.roundRect(-17, -15, 34, 30, 8); paint(g, q, mem ? '#9be15d' : '#ff6b9a', null, null, [-17, -15, 34, 30], OUT, 4); g.restore();
         txt(g, mem ? 'memantină' : 'ketamină', p[0] - 10, p[1] + 52, 20, mem ? '#9be15d' : '#ff6b9a', { w: 700 });
-        txt(g, mem ? 'antagonist necompetitiv, dependent de voltaj:\nse leagă în interiorul canalului' : 'antagonist necompetitiv:\nse leagă în interiorul canalului', 240, 716, 19, C.cream, { w: 700, maxW: 420, alpha: s1 });
+        txt(g, mem ? 'antagonist necompetitiv, dependent de voltaj:\nse leagă în interiorul canalului' : 'antagonist necompetitiv:\nblochează canalul', 240, 716, 19, C.cream, { w: 700, maxW: 420, alpha: s1 });
       }
       // dreapta: cele două panouri clinice
       box(g, 700, 90, 280, 380, b.i === 2);

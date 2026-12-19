@@ -1,6 +1,6 @@
 # Brief: deck-urile de Farmacologie în „forma de barem” (din 19.12.2026)
 
-Regula vine de la Eric (19.12.2026), după comparația dintre baremele oficiale OSPE de la Modulul 1 și materialele de LP. Se aplică la TOATE deck-urile de Farmacologie de pe site-ul M2 (LP 1–6), noi și existente. Modelul gata făcut: `lp/farma-lp01-anim/` (`slides.js`). Restul regulilor (stil, motor, GLOS/TERMS, verificare, „doar ce e în LP”, „esențialul, nu toceala”) rămân cele din `BRIEF_deck.md`, `BRIEF_reguli_16dec.md` și din skill-ul `materiale-animate-site`; unde se bat cap în cap, câștigă brief-ul ăsta.
+Regula vine de la Eric (19.12.2026), după comparația dintre baremele oficiale OSPE de la Modulul 1 și materialele de LP. Se aplică la TOATE deck-urile de Farmacologie de pe site-ul M2 (LP 1–6), noi și existente. Modelele gata făcute: `lp/farma-lp01-anim/` (o temă OSPE, 24 de slide-uri) și `lp/farma-lp02-anim/` (trei teme OSPE, 41 de slide-uri) — te uiți în `slides.js`. Restul regulilor (stil, motor, GLOS/TERMS, verificare, „doar ce e în LP”, „esențialul, nu toceala”) rămân cele din `BRIEF_deck.md`, `BRIEF_reguli_16dec.md` și din skill-ul `materiale-animate-site`; unde se bat cap în cap, câștigă brief-ul ăsta.
 
 ## De ce
 Baremele oficiale ale celor 9 variante de la Modulul 1 (fișierul „Bareme de corectare OSPE M1 MED2 V1-V9 2026-2027.pdf”, în Downloads pe PC-ul lui Eric) arată că:
@@ -40,7 +40,7 @@ Fiecare rând: maximum ~25 de cuvinte, fără introducere; `at` = numărul de no
 - 1–3 pe slide (tehnic 1–4); aceeași noțiune poate fi roșie pe slide-ul de mecanism, în fișă și în tabel.
 
 ## „Cum poate fi întors subiectul”
-Un slide în recapitulare, scena `board`: 4–5 formulări posibile ale enunțului (descrierea mecanismului fără nume, fenomenul fără nume) și la ce duc. Răspunsul stă lângă întrebare (nu e autotest). `xtra`: „Variantele sunt făcute după felul în care au fost întoarse cazurile la Modulul 1; nu sunt subiecte oficiale.”
+Un slide în recapitulare, scena `board`: 4–6 formulări posibile ale enunțului (descrierea mecanismului fără nume, fenomenul fără nume) și la ce duc. Răspunsul stă lângă întrebare (nu e autotest). `xtra`: „Variantele sunt făcute după felul în care au fost întoarse cazurile la Modulul 1; nu sunt subiecte oficiale.”
 
 ## Ce se taie
 - Explicațiile proprii („De ce?” scris de noi), analogiile, chenarele albastre cu informații în plus.
@@ -56,3 +56,14 @@ La fel ca la orice deck (`check_deck.py` + un verificator independent). Verifica
 
 ## Raport către Eric
 Slide-uri înainte → după, cuvinte de conținut înainte → după (%), roșu înainte → după, numerotarea nouă a secțiunii de recapitulare (pentru calendar).
+
+## Practic (învățat la LP 1 și LP 2)
+- `sF.js` se copiază din `lp/farma-lp01-anim/` (acolo `ospeOff` primește punctajul prin `sceneOpts.sub` și `np`). GLOS și TERMS se păstrează din deck-ul vechi; abrevierile nefolosite nu strică.
+- Scena `fisa`: `sub` poate avea două rânduri (`\n`); acolo intră datele cazului (vârstă, valori), ca să nu mai fie nevoie de un slide separat de enunț la cazurile scurte. Etichetele `tm` din stânga sunt scurte (sub ~20 de caractere), altfel se suprapun peste text.
+- La un LP cu mai multe teme OSPE, fișele de barem pot fi comparative (ex. „tiopentalul și midazolamul”, „donepezilul și memantina”), cu rânduri numite după ce conțin, nu neapărat a–e standard. Ținta: cel mult 7–8 fișe pe LP.
+- Scenele animate au un număr fix de pași: păstrezi numărul de puncte al slide-ului vechi și aliniezi fiecare punct la pasul lui din `spec`.
+- Etichetele desenate în scene (`n1.js`, `n2.js`, `n3.js`) pot conține explicații sau cifre care nu mai sunt în text: le cauți cu grep și le aliniezi la textul nou.
+- Un lanț de 5 panouri cu săgeți (`board` + `arrows`) se pune pe o singură coloană, cu poziții explicite (`x, y, w, h2`) și minimum 30 px între panouri; pe 3 coloane săgeata dintre rânduri traversează toată tabla. Model: „Cazul 3 · MPTP” din LP 2.
+- Verificatorul de la LP 2 a prins: titluri care spun altceva decât mecanismul („scad acetilcolina” în loc de „reduc hiperactivitatea colinergică”), numărul de noțiuni (`at`, `n`) nepotrivit cu textul, nume din tematică fără loc în fișe (cocaina, procaina), o indicație pierdută la scurtare. Le verifici singur înainte să-l pornești.
+- Ce s-a măsurat: LP 1 de la 34 la 24 de slide-uri și −41% text; LP 2 de la 48 la 41 de slide-uri și −54% text. Numărul de slide-uri scade puțin când LP-ul are multe substanțe în tematică; textul scade mult.
+- Sursele oficiale (PDF + text extras) sunt și în repo-ul privat `ericdubariu/umfst-surse-anul2`, în `surse_suplimentare/Farmacologie/M2_2026-2027/`. Nu se copiază în repo-ul public.
