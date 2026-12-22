@@ -1,6 +1,6 @@
 // Conținutul slide-urilor Fiziologie LP 2 (Modulul 2): explorarea analizatorului vizual + electrooculografia.
 // Sursa: îndreptarul Disciplinei de Fiziologie (Szilágyi, Habor), capitolele „Explorarea funcției analizatorului vizual”
-// (Dr. Perian Marcel, pag. 97–106) și „Electrooculografia” (Dr. Orbán-Kis Károly, pag. 71–82). La gr. 16, LP-ul a fost pe 25.11.
+// (Dr. Perian Marcel, pag. 97–106) și „Electrooculografia” (Dr. Orbán-Kis Károly, pag. 71–82).
 // Tema OSPE acoperită: 5 (viciile de refracție: miopie, hipermetropie, astigmatism, prezbitism; cataracta).
 
 export const GLOS = [
@@ -33,7 +33,7 @@ export const SLIDES = [
     deckName: 'Fiziologie · LP 2 · Analizatorul vizual și electrooculografia',
     scene: 'cover2', anim: false, spec: 'Static: ochiul în secțiune cu razele care converg pe retină și o electrooculogramă (privirea dreapta – stânga).',
     kick: 'Fiziologie · LP 2 · Modulul 2', title: 'Cum vede ochiul și cum îi înregistrăm mișcările',
-    hud: ['îndreptarul de LP (Szilágyi, Habor) · gr. 16: LP din 25.11'],
+    hud: ['îndreptarul de LP (Szilágyi, Habor)'],
     points: [
       { h: 'Globul ocular', d: ['tunicile, retina, sistemul optic ca un aparat foto'] },
       { h: 'Viciile de refracție', d: ['miopia, hipermetropia, astigmatismul, prezbitismul, cataracta'] },

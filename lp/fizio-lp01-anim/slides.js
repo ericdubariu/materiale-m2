@@ -1,6 +1,6 @@
 // Conținutul slide-urilor Fiziologie LP 1 (Modulul 2): reflexele și timpul de reacție.
 // Sursa: îndreptarul Disciplinei de Fiziologie (Szilágyi, Habor), capitolele „Examinarea reflexelor la om și broască” (pag. 29–30, 35–39)
-// și „Determinarea timpului de reacție” (pag. 41–47). La gr. 16, LP-ul a fost pe 18.11 (repartizarea de pe fizioms.ro).
+// și „Determinarea timpului de reacție” (pag. 41–47).
 // Teme OSPE acoperite: 3 (leziunea căii piramidale: reflexe exagerate, Babinski) și 4 (hipo/hipertiroidia pe reflexograma achileană).
 
 export const GLOS = [
@@ -41,7 +41,7 @@ export const SLIDES = [
     deckName: 'Fiziologie · LP 1 · Reflexele și timpul de reacție',
     scene: 'cover1', anim: false, spec: 'Static (doar ciocanul lovește în buclă): omul așezat cu ciocanul la tendonul rotulian și reflexograma achileană pe hârtie.',
     kick: 'Fiziologie · LP 1 · Modulul 2', title: 'Ciocanul lovește, mușchiul răspunde: reflexele și timpul de reacție',
-    hud: ['îndreptarul de LP (Szilágyi, Habor) · gr. 16: LP din 18.11'],
+    hud: ['îndreptarul de LP (Szilágyi, Habor)'],
     points: [
       { h: 'Arcul reflex', d: ['5 componente, mono- vs. polisinaptic, legile lui Pflüger'] },
       { h: 'Reflexele la om', d: ['osteotendinoase, cutanate, plantar și semnul Babinski'] },

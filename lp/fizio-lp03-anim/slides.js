@@ -1,6 +1,6 @@
 // Conținutul slide-urilor Fiziologie LP 3 (Modulul 2): explorarea analizatorului auditiv.
 // Sursa: îndreptarul Disciplinei de Fiziologie (Szilágyi, Habor), capitolul „Explorarea analizatorului auditiv”
-// (Dr. Szilágyi Tibor, pag. 107–110, cu Figurile 73–76). La gr. 16, LP-ul a fost pe 02.12.
+// (Dr. Szilágyi Tibor, pag. 107–110, cu Figurile 73–76).
 // Tema OSPE acoperită: 6 (hipoacuzia de transmisie, ex. otita medie, vs de percepție: Rinne, Weber, Schwabach, audiograma).
 
 export const GLOS = [
@@ -32,7 +32,7 @@ export const SLIDES = [
     deckName: 'Fiziologie · LP 3 · Analizatorul auditiv',
     scene: 'cover3', anim: false, spec: 'Static: capul din profil cu diapazonul pe mastoidă și o audiogramă de hipoacuzie de transmisie.',
     kick: 'Fiziologie · LP 3 · Modulul 2', title: 'Cât de bine auzi și unde e problema',
-    hud: ['îndreptarul de LP (Szilágyi, Habor) · gr. 16: LP din 02.12'],
+    hud: ['îndreptarul de LP (Szilágyi, Habor)'],
     points: [
       { h: 'Hipoacuziile', d: ['de transmisie, de percepție, mixtă: unde e leziunea'] },
       { h: 'Acumetria fonetică', d: ['vocea șoptită de la 6 m'] },

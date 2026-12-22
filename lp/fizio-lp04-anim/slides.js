@@ -1,7 +1,7 @@
 // Conținutul slide-urilor Fiziologie LP 4 (Modulul 2): electromiografia, viteza de conducere nervoasă, preparatul neuromuscular.
 // Sursa: îndreptarul Disciplinei de Fiziologie (Szilágyi, Habor): „Electromiografia” (Dr. Orbán-Kis Károly, pag. 61–70, Figurile 34–42),
 // „Măsurarea vitezei de conducere nervoasă” (Dr. Orbán-Kis Károly, pag. 15–19, Figurile 6–8),
-// „Experiențe pe preparat neuromuscular” (Dr. Metz Júlia, Dr. Szilágyi Tibor, pag. 7–13, Figurile 1–5). La gr. 16, LP-ul a fost pe 09.12.
+// „Experiențe pe preparat neuromuscular” (Dr. Metz Júlia, Dr. Szilágyi Tibor, pag. 7–13, Figurile 1–5).
 // Temele OSPE acoperite: 1 (electromiografia), 2 (boala neuronului motor vs miopatia), 9 (oboseala, sumația, tetanosul).
 
 export const GLOS = [
@@ -58,7 +58,7 @@ export const SLIDES = [
     deckName: 'Fiziologie · LP 4 · EMG, conducerea nervoasă, preparatul neuromuscular',
     scene: 'cover4', anim: false, spec: 'Static: un traseu EMG interferențial, antebrațul cu stimularea pe nervul ulnar și o miogramă cu sumație.',
     kick: 'Fiziologie · LP 4 · Modulul 2', title: 'Cum comandă nervul mușchiul și cum o măsori',
-    hud: ['îndreptarul de LP (Szilágyi, Habor) · gr. 16: LP din 09.12'],
+    hud: ['îndreptarul de LP (Szilágyi, Habor)'],
     points: [
       { h: 'Electromiografia', d: ['unitatea motorie, aparatul, cele 3 trasee + ritmul Piper'] },
       { h: 'Neuropatie vs miopatie', d: ['ce arată EMG-ul în fiecare'] },
