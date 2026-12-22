@@ -57,7 +57,7 @@ const gs = (t, c, w) => Math.exp(-((t - c) * (t - c)) / (2 * w * w));
 const wig = (t, s) => 3 * Math.sin(TAU * 17.3 * t + s) + 2 * Math.sin(TAU * 29.1 * t + 2 * s);
 export function sig(kind, t) { // t în secunde → µV
   switch (kind) {
-    case 'beta': return 6 * Math.sin(TAU * 20 * t) + 3 * Math.sin(TAU * 27 * t + 1);
+    case 'beta': return 3.5 * Math.sin(TAU * 20 * t) + 1.5 * Math.sin(TAU * 27 * t + 1);
     case 'alpha': return 46 * (0.3 + 0.7 * Math.pow(Math.abs(Math.sin(Math.PI * (t + 0.35) / 1.7)), 1.3)) * Math.sin(TAU * 10 * t);
     case 'alpha1': return 40 * Math.sin(TAU * 10 * t); // alfa regulat, pentru numărat
     case 'theta': return 24 * Math.sin(TAU * 6 * t) + 5 * Math.sin(TAU * 13 * t + 1);
@@ -66,7 +66,7 @@ export function sig(kind, t) { // t în secunde → µV
     case 'awake': case 'rem': return 5 * Math.sin(TAU * 19 * t) + 4 * Math.sin(TAU * 31 * t + 1) + 3 * Math.sin(TAU * 9 * t + 2);
     case 'n3': return sig('delta', t);
     case 'n1': return 20 * Math.sin(TAU * 5.5 * t) + 4 * Math.sin(TAU * 12 * t);
-    case 'n2': return 16 * Math.sin(TAU * 5 * t) + 30 * gs(t, 1.25, 0.28) * Math.sin(TAU * 13 * t) - 95 * gs(t, 2.62, 0.07) + 110 * gs(t, 2.82, 0.1);
+    case 'n2': return 16 * Math.sin(TAU * 5 * t) + 30 * gs(t, 1.25, 0.28) * Math.sin(TAU * 13 * t) + 95 * gs(t, 2.62, 0.07) - 110 * gs(t, 2.82, 0.1);
     case 'f2': return 40 * Math.sin(TAU * 2 * t);
     case 'f4': return 40 * Math.sin(TAU * 4 * t);
     case 'f16': return 40 * Math.sin(TAU * 16 * t);
@@ -206,7 +206,7 @@ export function dipole({ spec }) {
     draw(g, t, b) {
       bg(g); one(g, 250, 'exc', b); one(g, 750, 'inh', b);
       if (shown(b, 3)) { const a = al(b, 3); sign(g, 500, 400, '-', a); sign(g, 500, 600, '+', a); arrow(g, 500, 428, 500, 572, P.ink, 7, a); txt(g, 'vectorul\ndipolului', 500, 690, 19, P.ink, { a }); }
-      txt(g, 'în ambele cazuri: negativ la dendrite, pozitiv la somă', 500, 868, 20, P.ink, { w: 500 });
+      txt(g, 'în mod tipic: negativ la dendrite, pozitiv la somă', 500, 868, 20, P.ink, { w: 500 });
     },
   };
 }
@@ -245,7 +245,7 @@ export function scalp({ spec }) {
       box(g, 440, 130, 120, 58, { fill: P.bg, lw: 5, r: 12 }); path(g, [[500, 130], [500, 60]], 5, P.ink); txt(g, 'electrod', 500, 160, 18, P.ink);
       [200, 320, 440, 560, 680, 800].forEach((x, k) => pyr(g, x, 690, 0.62, { a: !why || act(b, 0) || act(b, 1) ? 1 : 0.4 }));
       if (why) {
-        if (shown(b, 1)) [200, 320, 440, 560, 680, 800].forEach((x) => arrow(g, x + 34, 660, x + 34, 520, P.ink, 5, al(b, 1)));
+        if (shown(b, 1)) [200, 320, 440, 560, 680, 800].forEach((x) => arrow(g, x + 34, 520, x + 34, 660, P.ink, 5, al(b, 1)));
         if (shown(b, 2)) { [[120, 800, 0.6], [900, 790, 2.2], [500, 850, 4]].forEach(([x, y, r]) => { const a = al(b, 2); disc(g, x, y, 15, P.violet, { lw: 3, a }); for (let d = 0; d < 5; d++) path(g, [[x, y], [x + Math.cos(r + d * 1.26) * 44, y + Math.sin(r + d * 1.26) * 44]], 5, P.violet, { a }); }); txt(g, 'celule fără orientare:\nnu contribuie', 720, 880, 17, P.ink, { a: al(b, 2), w: 500 }); }
         if (shown(b, 3)) { arrow(g, 500, 330, 500, 200, P.yellow, 10, al(b, 3)); txt(g, 'conducție de volum', 660, 100, 19, P.ink, { a: al(b, 3) }); }
       } else {
@@ -391,7 +391,7 @@ export function ilae() {
 
 /* ---------- 13. cele patru condiții de înregistrare din LP (static) ---------- */
 export function conds() {
-  const Cd = [[270, 250, 'relaxat,\nochi închiși', 'control', false], [730, 250, 'calcul mental,\nochi închiși', '17 × 6 = ?', false], [270, 610, 'după hiperventilație,\nochi închiși', '2 minute', false], [730, 610, 'relaxat,\nochi deschiși', '', true]];
+  const Cd = [[270, 250, 'relaxat,\nochi închiși', 'control', false], [730, 250, 'calcul mental,\nochi închiși', '20 s', false], [270, 610, 'după hiperventilație,\nochi închiși', '2 minute', false], [730, 610, 'relaxat,\nochi deschiși', '', true]];
   return {
     home: HOME, anchors: Cd.map(([x, y]) => [x - 170, y - 130]),
     draw(g, t, b) {

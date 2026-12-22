@@ -17,8 +17,7 @@ export const GLOS = [
   ['ILAE', 'Liga Internațională împotriva Epilepsiei (EN: International League Against Epilepsy)'],
   ['BIOPAC', 'sistemul de achiziție de date folosit la LP'], ['MP36/35', 'unitatea de achiziție BIOPAC'], ['SS2L', 'cablul BIOPAC cu electrozi'], ['CH', 'canal (EN: channel)'],
   ['RMS', 'valoarea efectivă, rădăcina pătrată a mediei pătratelor (EN: root mean square)'], ['Stddev', 'abaterea standard (EN: standard deviation)'],
-  ['Fp', 'prefrontal'], ['F', 'frontal'], ['C', 'central (rolandic)'], ['T', 'temporal'], ['P', 'parietal'], ['O', 'occipital'],
-  ['A', 'primul electrod sau traseu din figură'], ['B', 'al doilea electrod sau traseu din figură'],
+  ['Fp', 'prefrontal'],
 ];
 export const TERMS = [
   ['sink', 'sink', 'zona prin care curentul intră din extracelular în neuron (EN: sink)'],
@@ -94,7 +93,7 @@ const SL = [
     points: [
       { h: 'Excitație pe dendrita apicală', d: ['sink activ pe dendrită, source pasiv la somă'] },
       { h: 'Inhibiție pe somă', d: ['pe somă sinapsele sunt exclusiv inhibitorii: !!source activ!! la somă, sink pasiv pe dendrite'] },
-      { h: 'Același rezultat', d: ['extracelular !!negativ la dendrite!!, pozitiv la somă'] },
+      { h: 'Același rezultat', d: ['în mod tipic, extracelular !!negativ la dendrite!!, pozitiv la somă'] },
       { h: 'Dipolul', d: ['un vector orientat de la polul negativ (sink) către polul pozitiv (source)'] },
     ],
     warn: 'O negativitate pe EEG nu înseamnă automat excitație, iar o pozitivitate nu înseamnă automat inhibiție.',
@@ -106,7 +105,7 @@ const SL = [
       { h: 'Aproape de polul negativ', d: ['se înregistrează un potențial !!negativ!!'] },
       { h: 'Aproape de polul pozitiv', d: ['se înregistrează un potențial pozitiv'] },
       { h: 'La distanță egală de poli', d: ['perpendicular pe vectorul dipolului: potențial !!nul!!'] },
-      { h: 'Sumare vectorială', d: ['dipolii paraleli, activați simultan, se însumează; cei cu orientări opuse se !!compensează!!'] },
+      { h: 'Sumare vectorială', d: ['dipolii paraleli, activați simultan, se însumează; cei cu orientări opuse se !!compensează!!, parțial sau complet'] },
     ],
   },
   {
@@ -116,7 +115,7 @@ const SL = [
       { h: 'Dendrite apicale lungi, paralele', d: ['orientate perpendicular spre suprafața scoarței'] },
       { h: 'Activi sincron', d: ['contribuțiile se !!însumează!!; electrodul înregistrează suma a milioane de neuroni de sub el'] },
       { h: 'Celelalte celule', d: ['fără orientare specifică: nu contribuie la undele EEG'] },
-      { h: 'Potențialele postsinaptice', d: ['!!durează mai mult!! decât potențialele de acțiune, deci se pot însuma; ajung la electrod prin !!conducție de volum!!, nu ca impuls nervos'] },
+      { h: 'Potențialele postsinaptice', d: ['!!durează mai mult!! decât potențialele de acțiune, deci se pot însuma; potențialele de acțiune, scurte, cauzează un transfer mic de sarcini', 'curenții ajung la electrod prin !!conducție de volum!!, nu ca impuls nervos'] },
     ],
   },
   {
@@ -127,9 +126,9 @@ const SL = [
       ['1', 'diferențe de potențial între electrozii de pe scalp'], ['1', 'activitatea postsinaptică a neuronilor piramidali corticali'],
       ['2', 'sink activ la sinapsă, pe dendrită: curentul intră în neuron'], ['2', 'source pasiv la somă: curentul iese'], ['2', 'extracelular negativ la dendrită, pozitiv la somă'],
       ['3', 'A: potențial negativ'], ['3', 'B: potențial pozitiv'], ['3', 'C: nul, e la distanță egală de poli'],
-      ['4', 'durează mai mult, deci se însumează'], ['4', 'neuronii piramidali sunt paraleli și activi sincron'],
+      ['4', 'durează mai mult, deci se însumează'], ['4', 'potențialele de acțiune sunt scurte: transfer mic de sarcini'],
     ] },
-    xtra: 'Partea aceasta e nouă în materialul din 2026 și nu apare în baremele mai vechi. Întrebările sunt făcute după text, nu după un subiect oficial.',
+    xtra: 'Partea aceasta nu apare în baremele anului trecut. Întrebările sunt făcute după textul LP-ului, nu după un subiect oficial.',
   },
 
   /* ================= NIVELUL 2 · Ritmurile și aparatul ================= */
@@ -148,8 +147,8 @@ const SL = [
     lvl: 2, scene: 'rows', sceneOpts: { rows: [{ k: 'beta', lab: 'Beta' }, { k: 'alpha', lab: 'Alfa' }], secs: 3 }, anim: false, spec: 'Static: două trasee de 3 secunde, cu etalon de 1 s și 50 µV: beta (rapid, foarte mic) și alfa (10 Hz, în fusuri).',
     kick: L2 + ' · Ritmurile · 1', title: 'Beta și alfa: ritmurile stării de veghe', hud: ['material LP · Figura 10'],
     points: [
-      { h: 'Beta', d: ['!!>13–30 Hz!!, amplitudine foarte mică: 5–10 µV', 'regiunea frontală; pe o arie mai extinsă doar în activitatea mentală intensă'] },
-      { h: 'Alfa', d: ['!!8–13 Hz!!, !!20–100 µV!!, în fusuri cu durata de 1–3 s', 'veghe relaxată; se atenuează sau !!dispare la deschiderea ochilor!!; mai mult parietal și occipital'] },
+      { h: 'Beta', d: ['>13–30 Hz, amplitudine foarte mică: 5–10 µV', 'regiunea frontală; pe o arie mai extinsă doar în activitatea mentală intensă'] },
+      { h: 'Alfa', d: ['!!8–13 Hz!!, !!20–100 µV!!, în !!fusuri!! cu durata de 1–3 s', 'veghe relaxată; se atenuează sau !!dispare la deschiderea ochilor!!; mai mult parietal și occipital'] },
     ],
     xtra: 'În baremul OSPE al anului trecut, alfa apare cu 7–13 Hz. Materialul actual scrie 8–13 Hz: la examen dai varianta din LP.',
   },
@@ -171,9 +170,10 @@ const SL = [
       { h: 'Ochi deschiși', d: ['alfa se atenuează sau !!dispare!!'] },
       { h: 'Ochi închiși din nou', d: ['alfa revine'] },
     ],
+    xtra: 'Baremul anului trecut accepta și: alfa dispare la activitate mentală, la atenție crescută sau la stimulare senzorială. În materialul de LP, la ritmul alfa scrie doar deschiderea ochilor.',
   },
   {
-    lvl: 2, scene: 'rows', sceneOpts: { rows: [{ k: 'alpha1', lab: 'traseu' }], secs: 2, count: { row: 0, n: 10, from: 0.5, at: 0 }, anch: [[330, 300], [620, 300], [820, 760], [180, 300]] }, anim: false, spec: 'Static: un traseu de 2 secunde; între două linii punctate, 1 secundă cu vârfurile numerotate de la 1 la 10; jos etalonul de 1 s și 50 µV.',
+    lvl: 2, scene: 'rows', sceneOpts: { rows: [{ k: 'alpha1', lab: 'traseu' }], secs: 2, count: { row: 0, n: 10, from: 0.5, at: 0 }, anch: [[330, 300], [790, 300], [820, 760], [180, 300]] }, anim: false, spec: 'Static: un traseu de 2 secunde; între două linii punctate, 1 secundă cu vârfurile numerotate de la 1 la 10; jos etalonul de 1 s și 50 µV.',
     kick: L2 + ' · Cum citești traseul', title: 'Cum citești un traseu: numeri ciclurile dintr-o secundă', hud: ['exemplu rezolvat'],
     points: [
       { h: 'Numeri', d: ['vârfurile dintr-o secundă: aici 10, deci !!10 cicluri pe secundă = 10 Hz!!'] },
@@ -225,6 +225,7 @@ const SL = [
       { h: 'Sincron', d: ['activitatea neuronală se !!sincronizează!!: unde lente, cu amplitudine mare (teta, delta)'] },
       { h: 'Pragul', d: ['sub !!4–5 Hz!! conștiența se pierde; urmărirea ritmului cortical permite monitorizarea profunzimii anesteziei'] },
     ],
+    xtra: 'În baremul anului trecut pragul apare ca „sub 4 Hz”. Materialul de LP scrie „sub 4–5 Hz”: la examen dai varianta din LP.',
   },
   {
     lvl: 3, scene: 'rows', sceneOpts: { rows: [{ k: 'n1', lab: 'N1', col: '#FFD600' }, { k: 'n2', lab: 'N2', col: '#FFD600', tags: [[1.25, 'fus de somn'], [2.72, 'complex K']] }, { k: 'n3', lab: 'N3', col: '#B14DFF' }], secs: 4, uv: 120, map: [[0], [1], [2], [0, 1, 2]], anch: [[60, 130], [60, 380], [60, 630], [950, 60]] },
@@ -263,10 +264,10 @@ const SL = [
     lvl: 3, scene: 'rows', sceneOpts: { rows: [{ k: 'awake', lab: 'A', col: '#FFFFFF' }, { k: 'n3', lab: 'B', col: '#FFFFFF' }, { k: 'n2', lab: 'C', col: '#FFFFFF' }], secs: 4, uv: 120, x0: 130, anch: [] },
     anim: false, spec: 'Static, fără etichete de răspuns: trei trasee de 4 secunde notate A (rapid, mic), B (lent, amplu), C (fond lent cu un fus și un complex bifazic), cu etalon.',
     kick: L3 + ' · Stația', title: ST, hud: ['stația · traseele fără răspunsuri'],
-    points: q('Compară traseul B cu traseul A: frecvența și amplitudinea.', 'Ce spun cele două trasee despre activitatea neuronală și despre conștiență? Sub ce frecvență se pierde conștiența?', 'Traseul C e din somn: ce stadiu e și după ce elemente îl recunoști?', 'De ce se numește somnul REM „paradoxal”?', 'Ce arată EEG-ul în moartea cerebrală?'),
+    points: q('Compară traseul B cu traseul A: frecvența și amplitudinea.', 'Ce spun cele două trasee despre activitatea neuronală și despre conștiență? Subiectul cu traseul A e conștient? Sub ce frecvență se pierde conștiența?', 'Traseul C e din somn: ce stadiu e și după ce elemente îl recunoști?', 'De ce se numește somnul REM „paradoxal”?', 'Ce arată EEG-ul în moartea cerebrală?'),
     station: { items: [
       ['1', 'B: frecvență mai mică'], ['1', 'B: amplitudine mai mare'],
-      ['2', 'scăderea frecvenței și creșterea amplitudinii = sincronizare neuronală'], ['2', 'activitate sincronizată → nivel de conștiență redus'], ['2', 'frecvență mare, amplitudine mică → stare de veghe'], ['2', 'conștiența se pierde sub 4–5 Hz'],
+      ['2', 'scăderea frecvenței și creșterea amplitudinii = sincronizare neuronală'], ['2', 'activitate sincronizată → nivel de conștiență redus'], ['2', 'frecvență mare, amplitudine mică → stare de veghe'], ['2', 'A: conștient, treaz'], ['2', 'conștiența se pierde sub 4–5 Hz'],
       ['3', 'stadiul N2', 'presupus'], ['3', 'fus de somn', 'presupus'], ['3', 'complex K', 'presupus'],
       ['4', 'EEG ca în veghe (desincronizat), deși somnul persistă', 'presupus'], ['4', 'atonia musculaturii posturale', 'presupus'],
       ['5', 'traseu nul (izoelectric): nicio activitate corticală', 'presupus'],
@@ -300,13 +301,13 @@ const SL = [
     lvl: 4, scene: 'conds', anim: false, spec: 'Static: patru casete cu cele patru condiții de înregistrare: relaxat cu ochii închiși (control), calcul mental cu ochii închiși, după 2 minute de hiperventilație cu ochii închiși, relaxat cu ochii deschiși.',
     kick: L4 + ' · Probele din LP', title: 'Probele din LP: ce face ritmul alfa în patru condiții', hud: ['material LP · pag. 15–18 · tema OSPE 8'],
     points: [
-      { h: 'Control', d: ['relaxat, cu ochii închiși'] },
-      { h: 'Calcul mental', d: ['cu ochii închiși, 20 s; o problemă dificilă, dar nu prea grea'] },
+      { h: 'Control', d: ['relaxat, cu ochii închiși; în prima înregistrare: 10 s ochi deschiși, 10 s închiși, 10 s deschiși'] },
+      { h: 'Calcul mental', d: ['cu ochii închiși, 20 s'] },
       { h: 'Hiperventilație', d: ['2 minute, apoi 10 s de înregistrare; poate provoca !!amețeală și stare de leșin!!: subiect așezat și supravegheat'] },
       { h: 'Ochi deschiși', d: ['relaxat, fără să clipească'] },
-      { h: 'Ce măsori', d: ['!!alfa RMS!!: valoarea efectivă a ritmului alfa, un indice al nivelului lui de activitate, comparat cu controlul'] },
+      { h: 'Ce măsori', d: ['!!alfa RMS!!: valoarea efectivă a ritmului alfa, un indice al nivelului lui de activitate'] },
     ],
-    xtra: 'Materialul descrie proba, dar nu scrie ce se vede după hiperventilație, deși e în tematica OSPE (tema 8). Răspunsul e ce s-a arătat la oră pe alfa RMS.',
+    xtra: 'Materialul descrie proba, dar nu scrie ce se vede după hiperventilație, deși e temă de OSPE (tema 8). Rezultatul: ce s-a măsurat la oră.',
   },
   {
     lvl: 4, scene: 'stops', sceneOpts: { stops: [['Starea de conștiență'], ['Somnul și visul'], ['Epilepsia'], ['Moartea cerebrală']] }, anim: false, spec: 'Static: cele patru utilizări ale EEG ca opriri pe o linie; se aprinde oprirea punctului.',
@@ -322,7 +323,7 @@ const SL = [
     lvl: 4, scene: 'rows', sceneOpts: { rows: [{ k: 'sw4', lab: 'stânga', sub: 'frontal', col: '#FFFFFF' }, { k: 'sw4', lab: 'stânga', sub: 'parietal', col: '#FFFFFF' }, { k: 'sw4', lab: 'dreapta', sub: 'frontal', col: '#FFFFFF' }, { k: 'sw4', lab: 'dreapta', sub: 'parietal', col: '#FFFFFF' }], secs: 4, uv: 140, anch: [] },
     anim: false, spec: 'Static, fără etichete de răspuns: patru canale (stânga frontal și parietal, dreapta frontal și parietal), 4 secunde: fond normal, apoi aceeași descărcare repetată de complexe vârf-undă în toate canalele în același timp, apoi fond normal.',
     kick: L4 + ' · Stația', title: ST, hud: ['stația · traseul fără răspunsuri'],
-    points: q('Ce element patologic apare pe traseu?', 'Ce se întâmplă cu neuronii când apare?', 'Debutul e focal sau generalizat? Argumentează. Ce se întâmplă cu conștiența?', 'Numește tipurile de crize generalizate și descrie absența.', 'Cum poate fi EEG-ul între crize?', 'Numește alte două utilizări ale EEG.'),
+    points: q('Ce element patologic apare pe traseu și ce afecțiune sugerează?', 'Ce se întâmplă cu neuronii când apare?', 'Debutul e focal sau generalizat? Argumentează. Ce se întâmplă cu conștiența?', 'Numește tipurile de crize generalizate și descrie absența.', 'Cum poate fi EEG-ul între crize?', 'Numește alte două utilizări ale EEG.'),
     station: { items: [
       ['1', 'vârf (descărcare epileptiformă)', 'totul sau nimic'], ['1', 'complex vârf-undă: vârf urmat de undă lentă', 'presupus'], ['1', 'epilepsie'],
       ['2', 'o populație largă de neuroni se descarcă sincron, anormal', 'presupus'],
@@ -345,7 +346,7 @@ SL.forEach((s, i) => { s.id = IDS[i]; });
 const REFS = {
   statia1: ['masoara', 'masoara', 'sink', 'sink', 'dipol', 'electrod', 'electrod', 'electrod', 'piramidali', 'piramidali'],
   statia2: ['numarat', 'numarat', 'betaalfa', 'betaalfa', 'betaalfa', 'ochi', 'ochi', 'ochi', 'tetadelta', 'tetadelta'],
-  statia3: ['constienta', 'constienta', 'constienta', 'constienta', 'constienta', 'constienta', 'nrem', 'nrem', 'nrem', 'rem', 'rem', 'stari'],
+  statia3: ['constienta', 'constienta', 'constienta', 'constienta', 'constienta', 'constienta', 'constienta', 'nrem', 'nrem', 'nrem', 'rem', 'rem', 'stari'],
   statia4: ['epilepsia', 'epilepsia', 'epilepsia', 'epilepsia', 'crize', 'crize', 'crize', 'crize', 'crize', 'epilepsia', 'utilizari'],
 };
 const SRC = {
