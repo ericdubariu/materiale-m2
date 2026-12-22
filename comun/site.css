@@ -1,0 +1,146 @@
+/* PAGINILE SITE-ULUI (pagina principală, cifrele): așezarea. Culorile și fonturile vin din tema.css.
+   Telefon → tabletă → laptop → monitor mare: o singură coloană care se lărgește, fără pagini separate. */
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-size:15px;line-height:1.5;min-height:100vh;min-height:100dvh}
+body.viewing{overflow:hidden}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px) 96px}
+
+/* ---------- bara de sus (și bara de jos, pe telefon) ---------- */
+.sus{position:sticky;top:0;z-index:10;background:var(--negru);border-bottom:1px solid var(--linie)}
+.sus .in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:max(10px,env(safe-area-inset-top,0px)) clamp(16px,4vw,40px) 10px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 17px/1 var(--f-titlu);letter-spacing:-.01em;white-space:nowrap}
+.marca i{width:22px;height:22px;border-radius:50%;border:3px solid var(--alb);background:var(--roz);flex:none}
+.marca span{color:var(--gri);font-weight:500}
+.meniu{display:flex;gap:4px;margin-left:auto}
+.meniu a,.meniu button{appearance:none;background:none;border:0;color:var(--gri);font:600 14.5px/1 var(--f-text);padding:10px 14px;border-radius:999px;cursor:pointer;text-decoration:none;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.meniu a:hover,.meniu button:hover{color:var(--alb)}
+.meniu [aria-current="page"],.meniu [aria-selected="true"]{color:var(--negru);background:var(--alb)}
+.rotund{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--linie-tare);background:none;color:var(--alb);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex:none}
+.rotund:hover{border-color:var(--alb)}
+.rotund svg{width:17px;height:17px}
+@media (max-width:760px){
+  .sus .meniu{position:fixed;left:0;right:0;bottom:0;z-index:12;margin:0;justify-content:space-around;gap:0;background:var(--negru);border-top:1px solid var(--linie);padding:6px 6px max(6px,env(safe-area-inset-bottom,0px))}
+  .meniu a,.meniu button{flex:1;text-align:center;padding:12px 4px;font-size:13.5px}
+  .marca{font-size:16px}
+  .sus .in{justify-content:space-between}
+}
+
+/* ---------- capul paginii ---------- */
+.cap{padding:clamp(26px,6vw,64px) 0 clamp(18px,3vw,30px)}
+.cap .supra{font:700 12px/1 var(--f-text);letter-spacing:.16em;text-transform:uppercase;color:var(--gri);margin:0 0 12px}
+.cap h1{margin:0;font:800 clamp(44px,9vw,104px)/.92 var(--f-titlu);letter-spacing:-.035em}
+.cap h1 em{font-style:normal;color:var(--acc)}
+.cap p{margin:14px 0 0;max-width:56ch;font-size:clamp(15px,1.4vw,17px);color:var(--alb)}
+.acum{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:10px;margin:0 0 clamp(22px,4vw,40px)}
+.acum a,.acum div.c{display:flex;flex-direction:column;gap:6px;min-height:104px;padding:16px 18px;border:2px solid var(--linie-tare);border-radius:20px;text-decoration:none;color:var(--alb);position:relative;transition:border-color .15s,transform .15s}
+.acum a:hover{border-color:var(--acc);transform:translateY(-2px)}
+.acum small{font:700 11px/1 var(--f-text);letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.acum b{font:700 clamp(19px,2.2vw,23px)/1.15 var(--f-titlu);letter-spacing:-.01em}
+.acum span{font-size:13.5px;color:var(--gri)}
+.acum b .mare{font:800 44px/1 var(--f-titlu);letter-spacing:-.03em;color:inherit}
+.acum .principal{background:var(--acc);border-color:var(--acc);color:var(--acc-text)}
+.acum .principal small,.acum .principal span{color:var(--acc-text)}
+.acum .principal:hover{border-color:var(--alb)}
+
+/* ---------- filtrele ---------- */
+.filtre{display:flex;align-items:center;gap:8px;margin:0 calc(-1 * clamp(16px,4vw,40px)) 8px;padding:10px clamp(16px,4vw,40px);overflow-x:auto;scrollbar-width:none;position:sticky;top:61px;z-index:5;background:var(--negru)}
+.filtre::-webkit-scrollbar{display:none}
+.pastila{flex:none;display:inline-flex;align-items:center;gap:8px;font:600 13.5px/1 var(--f-text);color:var(--alb);background:var(--negru);border:1.5px solid var(--linie-tare);border-radius:999px;padding:9px 14px;cursor:pointer;text-decoration:none;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.pastila i{width:10px;height:10px;border-radius:50%;background:var(--acc);flex:none}
+.pastila small{font:600 12px/1 var(--f-text);color:var(--gri)}
+.pastila:hover{border-color:var(--alb)}
+.pastila[aria-pressed="true"],.pastila[aria-selected="true"]{background:var(--alb);color:var(--negru);border-color:var(--alb)}
+.pastila[aria-pressed="true"] small,.pastila[aria-selected="true"] small{color:var(--negru)}
+.filtre .sep{flex:none;width:1px;height:22px;background:var(--linie-tare);margin:0 4px}
+@media (max-width:760px){.filtre{top:57px}}
+
+/* ---------- materia ---------- */
+section.mat{padding:clamp(20px,3vw,34px) 0 6px;scroll-margin-top:120px}
+.mh{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:0 0 14px}
+.mh h2{margin:0;font:800 clamp(27px,4vw,40px)/1 var(--f-titlu);letter-spacing:-.025em;display:flex;align-items:center;gap:12px}
+.mh h2 i{width:.62em;height:.62em;border-radius:50%;background:var(--acc);border:3px solid var(--alb);flex:none}
+.mh .n{font:600 13px/1 var(--f-text);color:var(--gri)}
+.mh .dr{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+/* nota „Pe ce se bazează”: două părți, LP și Curs */
+.baza{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 16px}
+.baza .p{border:1.5px solid var(--linie-tare);border-radius:18px;padding:16px 18px;min-width:0}
+.baza h3{margin:0 0 10px;font:700 12px/1 var(--f-text);letter-spacing:.16em;text-transform:uppercase;color:var(--acc);display:flex;align-items:baseline;gap:10px}
+.baza h3 time{margin-left:auto;font:500 12px/1 var(--f-text);letter-spacing:0;text-transform:none;color:var(--gri)}
+.baza dl{margin:0;display:grid;gap:10px}
+.baza dt{font:700 12.5px/1.2 var(--f-text);color:var(--gri);margin:0 0 3px}
+.baza dd{margin:0;font-size:14px;line-height:1.5}
+.baza ul{margin:0;padding-left:18px}
+.baza li+li{margin-top:2px}
+.baza .inca dd{color:var(--albastru)}
+.baza .gol{margin:0;font-size:14px;color:var(--gri)}
+@media (max-width:760px){.baza{grid-template-columns:1fr}}
+
+.grila{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr));gap:12px}
+a.deck{display:flex;flex-direction:column;gap:10px;min-height:178px;padding:16px 18px 14px;border:2px solid var(--linie-tare);border-radius:22px;text-decoration:none;color:var(--alb);transition:border-color .15s,transform .15s;-webkit-tap-highlight-color:transparent}
+a.deck:hover{border-color:var(--acc);transform:translateY(-2px)}
+.deck .r1{display:flex;align-items:center;gap:8px;font:600 12.5px/1 var(--f-text);color:var(--gri)}
+.deck .et{font:700 12.5px/1 var(--f-text);color:var(--acc-text);background:var(--acc);border-radius:999px;padding:6px 10px}
+.deck .nou{color:var(--acc);border:1.5px solid var(--acc);border-radius:999px;padding:4px 8px;font-size:11px;font-weight:700}
+.deck .r1 .dr{margin-left:auto}
+.deck h3{margin:0;font:700 19px/1.18 var(--f-titlu);letter-spacing:-.01em;text-wrap:pretty}
+.deck p{margin:0;font-size:13px;line-height:1.45;color:var(--gri);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.deck .jos{margin-top:auto;display:flex;align-items:center;gap:6px;padding-top:4px}
+.deck .jos .go{margin-left:auto;font:700 13px/1 var(--f-text);color:var(--acc)}
+.niv{display:flex;gap:5px;align-items:center}
+.niv i{width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--linie-tare);font:700 11px/22px var(--f-text);font-style:normal;text-align:center;color:var(--gri)}
+.niv i.citit{box-shadow:inset 0 0 0 2px var(--acc);color:var(--acc)}
+.niv i.spus{background:var(--acc);color:var(--acc-text);box-shadow:none}
+.gol{margin:0;color:var(--gri)}
+.caseta{padding:26px 24px;border:2px dashed var(--linie-tare);border-radius:22px;max-width:680px}
+.caseta h3{margin:0 0 6px;font:700 22px/1.2 var(--f-titlu)}
+.caseta p{margin:0;color:var(--gri)}
+
+/* ---------- examenele ---------- */
+.exlist{display:grid;gap:10px;max-width:860px}
+.ex{display:grid;grid-template-columns:86px minmax(0,1fr);gap:0 18px;padding:16px 18px;border:2px solid var(--linie-tare);border-radius:22px;position:relative}
+.ex .cand{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border-right:1px solid var(--linie);padding-right:14px}
+.ex .cand b{font:800 38px/1 var(--f-titlu);letter-spacing:-.03em;color:var(--acc)}
+.ex .cand span{font:600 12px/1.3 var(--f-text);color:var(--gri)}
+.ex h3{margin:0;font:700 19px/1.2 var(--f-titlu)}
+.ex p{margin:4px 0 0;font-size:14px}
+.ex .det{color:var(--gri);font-size:13px}
+.ex .st{display:inline-block;font:700 11px/1 var(--f-text);border-radius:999px;padding:5px 9px;margin-left:8px;vertical-align:2px;border:1.5px solid var(--linie-tare);color:var(--gri)}
+.ex .st.ok{border-color:var(--verde);color:var(--verde)}
+.ex.trecut{opacity:.45}
+.ex.urm{border-color:var(--acc)}
+.ex .peste{position:absolute;top:-11px;right:16px;font:700 12px/1 var(--f-text);color:var(--acc-text);background:var(--acc);border-radius:999px;padding:6px 10px}
+@media (max-width:520px){.ex{grid-template-columns:64px minmax(0,1fr);gap:0 12px;padding:14px}.ex .cand b{font-size:30px}}
+
+.subsol{margin-top:48px;border-top:1px solid var(--linie);padding-top:16px;font-size:12.5px;line-height:1.6;color:var(--gri)}
+
+/* ---------- deck-ul deschis în pagină ---------- */
+#viewer{position:fixed;inset:0;z-index:30;background:#000}
+#viewer iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+#vbar{position:absolute;left:50%;top:max(8px,env(safe-area-inset-top,0px));transform:translateX(-50%);display:flex;gap:6px;z-index:2;transition:opacity .35s,transform .35s}
+#vbar.hide{opacity:0;pointer-events:none;transform:translate(-50%,-6px)}
+#vbar button{display:inline-flex;align-items:center;gap:6px;font:700 12.5px/1 var(--f-text);color:var(--alb);background:var(--negru);border:1.5px solid var(--alb);border-radius:999px;padding:9px 13px;cursor:pointer}
+#vbar button:hover{background:var(--alb);color:var(--negru)}
+#vbar svg{width:15px;height:15px}
+
+/* ---------- ghidul „pe ecranul principal” ---------- */
+#guide{position:fixed;inset:0;z-index:40;background:var(--negru);overflow:auto;padding:max(20px,env(safe-area-inset-top,0px)) 16px max(20px,env(safe-area-inset-bottom,0px))}
+#guide .in{width:min(560px,100%);margin:0 auto;display:flex;flex-direction:column;gap:14px;min-height:100%;justify-content:center}
+#guide h2{margin:0;font:800 clamp(26px,6vw,34px)/1.08 var(--f-titlu);letter-spacing:-.02em;text-wrap:balance}
+#guide .why{margin:0}
+#gtabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;border:1.5px solid var(--linie-tare);border-radius:14px;padding:4px}
+#gtabs button{font:700 14px/1 var(--f-text);color:var(--gri);background:transparent;border:0;border-radius:10px;padding:12px 8px;cursor:pointer}
+#gtabs button[aria-selected="true"]{color:var(--negru);background:var(--alb)}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.steps li{display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start;border:1.5px solid var(--linie-tare);border-radius:16px;padding:12px 14px}
+.steps li>span{width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--acc-text);font:700 14px/30px var(--f-text);text-align:center}
+.steps p{margin:0;font-size:14.5px}
+.steps small{display:block;margin-top:4px;font-size:12.5px;line-height:1.45;color:var(--gri)}
+.ico{display:inline-flex;align-items:center;justify-content:center;vertical-align:-5px;width:24px;height:24px;border-radius:6px;border:1.5px solid var(--linie-tare);margin:0 2px}
+.ico svg{width:15px;height:15px}
+.gact{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.btn{font:700 15px/1 var(--f-text);color:var(--acc-text);background:var(--acc);border:0;border-radius:14px;padding:15px;cursor:pointer;text-decoration:none;text-align:center}
+.btn.alb{background:var(--alb);color:var(--negru)}
+.btn.contur{background:none;color:var(--alb);box-shadow:inset 0 0 0 1.5px var(--alb)}
+.leg{font:600 13.5px/1 var(--f-text);color:var(--gri);background:transparent;border:0;padding:10px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+@media (prefers-reduced-motion:reduce){a.deck,.acum a,#vbar{transition:none}a.deck:hover,.acum a:hover{transform:none}html{scroll-behavior:auto}}

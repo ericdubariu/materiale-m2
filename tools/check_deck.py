@@ -7,7 +7,7 @@ Utilizare:
 Ce face: pornește deck-ul într-un Chromium headless (server local), trece prin toate slide-urile și toate punctele,
 și raportează: erori în consolă, text tăiat (overflow) în coloana stângă, marcaje vizibile (!! ** undefined),
 roșu 1–4 pe slide și doar în stânga, ş/ţ cu sedilă, abrevieri lipsă din GLOS, anim/spec lipsă, badge-uri suprapuse,
-cifrele din sursă care lipsesc din deck. Scrie lp/<id>/data.json (texts + outline) pentru site și calendar.
+cifrele din sursă care lipsesc din deck. Scrie lp/<id>/data.json (texts + outline; la deck-urile pe niveluri și `levels`) pentru site și calendar.
 --sheet: foi de contact (un cadru/slide la ultimul punct, 9 pe foaie) → out_1.png, out_2.png…
 --frames s:k,…: randează cadrele cerute (slide s, punctul k, numerotare de la 1) → <deck>/_frames/
 """
@@ -62,7 +62,7 @@ JS_INFO = r"""() => {
   const greekUp = [...document.querySelectorAll('body *')].filter(e => getComputedStyle(e).textTransform === 'uppercase' && [...e.childNodes].some(n => n.nodeType === 3 && /[α-ω]/.test(n.nodeValue))).map(e => e.textContent.slice(0, 30));
   return { raw, greekUp, i: c.i, n: S.length, beats: c.beats.length, over, vis, keysLeft, keysWell, kickTitleKey, ovl, lov, small,
            kick: document.getElementById('kick').innerText, title: document.getElementById('title').innerText,
-           anim: S[c.i].anim, spec: S[c.i].spec, foot: document.getElementById('foot') ? document.getElementById('foot').innerText : '' };
+           anim: S[c.i].anim, spec: S[c.i].spec, gen: !!S[c.i].gen, foot: document.getElementById('foot') ? document.getElementById('foot').innerText : '' };
 }"""
 
 texts, outline, errs = [], [], []
@@ -75,6 +75,7 @@ with sync_playwright() as p:
     pg.wait_for_function('window.__deck && window.__deck.cur', timeout=20000)
     pg.wait_for_timeout(800)
     n = pg.evaluate('window.__deck.SLIDES.length')
+    levels = pg.evaluate('window.__deck.NIVELE || null')  # deck pe niveluri (motorul comun): intervalele de slide-uri ale nivelurilor
     shots = []
     for s in range(n):
         pg.evaluate(f'window.__deck.show({s})'); pg.wait_for_timeout(120 if a.fast else 250)
@@ -93,7 +94,8 @@ with sync_playwright() as p:
                 if bad in v: issues.append(f'S{sn}: „{bad}” vizibil pe ecran')
             if info['keysWell']: issues.append(f'S{sn}: roșu în scenă (dreapta) ×{info["keysWell"]}')
             if info['kickTitleKey']: issues.append(f'S{sn}: roșu în kicker/titlu')
-            if s > 0 and not (1 <= info['keysLeft'] <= 4): issues.append(f'S{sn}: roșu = {info["keysLeft"]} (trebuie 1–4)')
+            if info.get('gen'): pass  # ecran de nivel (hartă, stație, final): făcut de motorul comun, fără roșu
+            elif s > 0 and not (1 <= info['keysLeft'] <= 4): issues.append(f'S{sn}: roșu = {info["keysLeft"]} (trebuie 1–4)')
             if info['anim'] is None: issues.append(f'S{sn}: lipsește câmpul anim')
             if info['anim'] is True and not info['spec']: issues.append(f'S{sn}: anim:true fără spec')
             if info['ovl']: issues.append(f'S{sn}: {info["ovl"]} perechi de badge-uri suprapuse')
@@ -103,7 +105,7 @@ with sync_playwright() as p:
             # abrevieri: tokenuri MAJUSCULE din textul stâng care nu apar în subsol
             body_txt = info['raw']
             foot = info['foot']
-            for t in sorted(set(re.findall(r'\b[A-ZĂÂÎȘȚ][A-ZĂÂÎȘȚ0-9]{1,6}\b', body_txt))):
+            for t in ([] if info.get('gen') else sorted(set(re.findall(r'\b[A-ZĂÂÎȘȚ][A-ZĂÂÎȘȚ0-9]{1,6}\b', body_txt)))):
                 if t in ('LP', 'DA', 'NU', 'OSPE') and t in foot: continue
                 if re.fullmatch(r'[IVX]+', t): continue
                 if re.fullmatch(r'[SZ]\d+', t) and re.search(r'\b[SZ]\d', foot): continue
@@ -148,7 +150,9 @@ if a.src:
     if miss: issues.append('ACOPERIRE: cifre din sursă absente din deck: ' + ', '.join(miss[:60]))
 
 if not only:
-    (deck / 'data.json').write_text(json.dumps({'texts': texts, 'outline': outline}, ensure_ascii=False), encoding='utf-8')
+    dj = {'texts': texts, 'outline': outline}
+    if levels: dj['levels'] = levels
+    (deck / 'data.json').write_text(json.dumps(dj, ensure_ascii=False), encoding='utf-8')
     print(f'data.json scris: {len(texts)} slide-uri, {sum(len(t.split()) for t in texts)} cuvinte')
 print(f'{len(issues)} probleme')
 for i in issues: print(' -', i)

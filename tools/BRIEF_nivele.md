@@ -1,6 +1,6 @@
 # Brief: deck-uri „pe niveluri”
 
-Model funcțional (un singur nivel): `lp/proba-nivel-histo/`. Regulile de conținut și de stil rămân cele din `tools/BRIEF_deck.md`; aici e doar ce e specific nivelurilor.
+Model funcțional: `lp/histo-lp03-nivele/` (LP întreg, pe motorul comun). Regulile de conținut și de stil rămân cele din `tools/BRIEF_deck.md`; aici e doar ce e specific nivelurilor.
 
 Pe site nu apare nimic personal (nume, grupă, calendar) și nicio explicație despre de ce e făcut materialul așa. Textele de interfață sunt scurte și neutre.
 
@@ -28,16 +28,8 @@ Noțiunile de bifat vin doar din materialul oficial (fișa, baremul, secțiunea 
 - Contorul: stații spuse în total, azi, zile la rând. Numără stațiile spuse, nu rezultatul.
 - Cufărul: se deschide o dată după o stație spusă și dă o culoare la întâmplare pentru niveluri (comun, rar, epic, legendar).
 - „De reluat data viitoare”: noțiunile nespuse.
-- Totul stă în `localStorage` (cheia `nv.v1`), pe dispozitivul celui care învață. Nimic nu se trimite nicăieri.
+- Contorul și cufărul NU apar între niveluri: după stație, o tastă duce direct în nivelul următor. Se văd la „Gata pe azi” (finalul de repriză) și pe pagina de cifre.
+- Totul stă pe dispozitivul celui care învață, printr-un singur strat de date (`comun/date.js`). Nimic nu se trimite nicăieri.
 
-## Tehnic (cum e făcut modelul)
-- `slides_base.js` = slide-urile LP-ului; `slides.js` alege slide-urile nivelului și adaugă slide-ul de stație (`station: { items: [[grup, noțiune, notă?], …] }`, `extraText` cu abrevierile folosite) și slide-ul final (`finish: true`, scena `nvChest`).
-- `nivel.js` = stația, contorul, cufărul. `nvscenes.js` = scenele `nvPath` (traseul) și `nvChest`.
-- Motorul are 5 cârlige față de cel obișnuit: importul `NV`/`NVSCENES`, `NV.show` după `buildOverlay`, `NV.step` la începutul lui `step`, `NV.active` în `setActive`, `NV.key` în `keydown`, `NV.init` la pornire. Nivelul pornește mereu de la primul slide.
-- Verificare: `python3 tools/check_deck.py lp/<id> --fast` (slide-urile de stație și final n-au roșu: e normal) și o trecere cap-coadă în browser, pe PC și pe ecran de telefon.
-
-## Ce nu e construit încă (se face la prima conversie a unui LP întreg)
-- Harta nivelurilor: primul ecran al LP-ului arată toate nivelurile, care sunt făcute și când, și lasă alegerea nivelului.
-- Mai multe niveluri într-un deck, cu link direct la fiecare (`#n2`) și cu intervalele de slide-uri în `data.json` (`levels: [{id, titlu, de la, până la, minute}]`), ca să poată fi citite din afară.
-- Runda de stații: doar stațiile nivelurilor unui LP (sau ale mai multor LP-uri), una după alta, amestecate; după fiecare se văd noțiunile nespuse și linkul la slide-urile lor. Ține loc de secțiunea de recapitulare citită.
-- Modul în doi: același nivel, unul spune stația, celălalt bifează noțiunile.
+## Tehnic
+Motorul, tema, harta, stația, runda de stații, modul în doi, contorul și cufărul sunt o singură dată în `comun/` (din 22.12.2026). Deck-urile nu le copiază. Cum scrii un deck pe niveluri, câmp cu câmp: **`tools/GHID_motor_nivele.md`**. Modelul complet: `lp/histo-lp03-nivele/`. `lp/proba-nivel-histo/` a fost doar proba de format cu un singur nivel; nu porni de la el.

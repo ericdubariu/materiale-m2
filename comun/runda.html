@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Rundă de stații</title>
+<link rel="stylesheet" href="tema.css">
+<link rel="stylesheet" href="deck.css">
+</head>
+<body>
+<script type="module">
+// Runda de stații peste mai multe deck-uri: comun/runda.html?d=<folder>,<folder>,…  (folderele din lp/ ale deck-urilor pe niveluri)
+import { porneste } from './motor.js';
+const ids = (new URLSearchParams(location.search).get('d') || '').split(',').filter((x) => /^[a-z0-9-]+$/.test(x));
+const decks = [];
+for (const id of ids) {
+  const baza = new URL(`../lp/${id}/`, location.href).href;
+  try { const m = await import(baza + 'deck.js'); decks.push({ ...m, BAZA: baza }); } catch (e) { console.warn('deck fără niveluri:', id); }
+}
+if (decks.length) { document.body.dataset.materie = decks[0].DECK.materie; porneste(decks, { mod: 'runda' }); }
+else document.body.insertAdjacentHTML('beforeend', '<p style="padding:24px;font:500 16px Inter,sans-serif">Niciun material cu stații aici.</p>');
+</script>
+</body>
+</html>

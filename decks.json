@@ -115,7 +115,38 @@
       "path": "lp/histo-lp03-anim/index.html",
       "added": "2026-12-10",
       "updated": "2026-12-17",
-      "ord": 30
+      "ord": 30,
+      "nivele": {
+        "id": "histo-lp03",
+        "path": "lp/histo-lp03-nivele/index.html",
+        "lista": [
+          [
+            "baza",
+            "Baza: unde e substanța cenușie",
+            5,
+            0
+          ],
+          [
+            "maduva",
+            "Măduva spinării",
+            17,
+            18
+          ],
+          [
+            "cerebel",
+            "Cerebelul",
+            14,
+            14
+          ],
+          [
+            "ganglion",
+            "Ganglionul vegetativ",
+            11,
+            15
+          ]
+        ],
+        "sub": "Măduva spinării, cerebelul, ganglionul vegetativ (toate HE) · un nivel pe lamă, cu stația ei la final · script OSPE + DD la fiecare lamă · runda de stații în loc de recapitulare"
+      }
     },
     {
       "id": "genetica-lp04-anim",

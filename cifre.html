@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cifre · Materiale · Modulul 2</title>
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ccircle cx='16' cy='16' r='10' fill='%23FF4FA3' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="comun/tema.css">
+<link rel="stylesheet" href="comun/site.css">
+<style>
+/* pagina de cifre: doar despre proces (ce s-a făcut), niciodată note */
+.cifre{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,46%),1fr));gap:10px;margin:0 0 clamp(26px,4vw,44px)}
+.cf{border:2px solid var(--linie-tare);border-radius:22px;padding:16px 16px 14px;min-width:0}
+.cf b{display:block;font:800 clamp(38px,6vw,58px)/1 var(--f-titlu);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.cf span{display:block;margin-top:8px;font:600 13px/1.3 var(--f-text);color:var(--gri)}
+.cf.plin{background:var(--acc);border-color:var(--acc);color:var(--acc-text)}
+.cf.plin span{color:var(--acc-text)}
+h2.t{margin:0 0 14px;font:800 clamp(24px,3.4vw,34px)/1 var(--f-titlu);letter-spacing:-.025em}
+h2.t small{display:block;margin-top:8px;font:500 14px/1.4 var(--f-text);letter-spacing:0;color:var(--gri)}
+.bloc{margin:0 0 clamp(30px,5vw,54px)}
+.doua{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,48px)}
+@media (max-width:860px){.doua{grid-template-columns:1fr}}
+/* zilele */
+.zile{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,1fr);gap:5px;justify-content:start;overflow-x:auto;padding-bottom:4px}
+.zile i{width:clamp(20px,3.6vw,30px);aspect-ratio:1;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--linie);display:grid;place-items:center;font:700 10px/1 var(--f-text);font-style:normal;color:var(--acc-text)}
+.zile i.a1{background:color-mix(in srgb,var(--acc) 45%,#000);box-shadow:none}
+.zile i.a2{background:color-mix(in srgb,var(--acc) 72%,#000);box-shadow:none}
+.zile i.a3{background:var(--acc);box-shadow:none}
+.zile i.azi{outline:2px solid var(--alb);outline-offset:2px}
+.zile i.ing{box-shadow:inset 0 0 0 1.5px var(--albastru);color:var(--albastru)}
+.zile i.vi{visibility:hidden}
+.leg2{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:12.5px;color:var(--gri)}
+.leg2 i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px;background:var(--acc)}
+.leg2 i.ing{background:none;box-shadow:inset 0 0 0 1.5px var(--albastru)}
+/* materiile */
+.mat2{display:grid;gap:14px}
+.mr{display:grid;grid-template-columns:minmax(120px,190px) 1fr auto;gap:8px 16px;align-items:center}
+.mr b{font:700 17px/1.2 var(--f-titlu);display:flex;align-items:center;gap:9px}
+.mr b i{width:12px;height:12px;border-radius:50%;background:var(--acc);flex:none}
+.mr .seg{display:flex;gap:3px;flex-wrap:wrap}
+.mr .seg i{width:16px;height:16px;border-radius:5px;box-shadow:inset 0 0 0 1.5px var(--linie-tare)}
+.mr .seg i.citit{box-shadow:inset 0 0 0 2px var(--acc)}
+.mr .seg i.spus{background:var(--acc);box-shadow:none}
+.mr .nr{font:600 13px/1.3 var(--f-text);color:var(--gri);text-align:right;white-space:nowrap}
+.mr .fara{font-size:13px;color:var(--gri)}
+@media (max-width:560px){.mr{grid-template-columns:1fr auto}.mr .seg,.mr .fara{grid-column:1/-1;grid-row:2}}
+/* de reluat */
+.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:10px}
+.rel a{display:block;border:2px solid var(--linie-tare);border-radius:20px;padding:14px 16px;text-decoration:none}
+.rel a:hover{border-color:var(--acc)}
+.rel small{font:700 11px/1.2 var(--f-text);letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.rel ul{margin:8px 0 0;padding-left:18px;font-size:14px;line-height:1.45}
+.rel .cand{display:block;margin-top:8px;font-size:12.5px;color:var(--gri)}
+/* orele */
+.ore{display:grid;grid-template-columns:repeat(24,1fr);gap:3px;align-items:end;height:120px}
+.ore i{background:var(--acc);border-radius:4px 4px 0 0;min-height:2px}
+.ore i.z{background:var(--linie-tare)}
+.orel{display:grid;grid-template-columns:repeat(24,1fr);gap:3px;margin-top:6px;font:600 10.5px/1 var(--f-text);color:var(--gri);text-align:center}
+.fapte{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.fapte li{display:flex;align-items:baseline;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--linie)}
+.fapte b{font:800 26px/1 var(--f-titlu);letter-spacing:-.02em;min-width:74px}
+.fapte span{font-size:14px}
+/* culorile */
+.cul{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px}
+.cu{appearance:none;background:none;color:var(--alb);border:2px solid var(--linie-tare);border-radius:20px;padding:14px 8px 12px;display:flex;flex-direction:column;align-items:center;gap:8px;cursor:pointer;font:600 13px/1.2 var(--f-text);text-align:center}
+.cu i{width:44px;height:44px;border-radius:50%;border:3px solid var(--alb)}
+.cu small{font:600 11px/1 var(--f-text);color:var(--gri)}
+.cu.lipsa{cursor:default;color:var(--gri)}
+.cu.lipsa i{background:none!important;border:2px dashed var(--linie-tare)}
+.cu[aria-pressed="true"]{border-color:var(--alb)}
+.cufar{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 16px}
+.cufar .rez{font:600 15px/1.3 var(--f-text)}
+/* rezumatul modulului */
+.rz{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;border:2px solid var(--alb);border-radius:26px;padding:clamp(18px,3vw,28px)}
+.rz h3{margin:0;font:800 clamp(24px,4vw,36px)/1 var(--f-titlu);letter-spacing:-.025em}
+.rz p{margin:6px 0 0;color:var(--gri);font-size:14px}
+.rz .btn{margin-left:auto}
+.rz .puncte{display:flex;gap:6px}
+.rz .puncte i{width:18px;height:18px;border-radius:50%;border:2px solid var(--alb)}
+.date{display:flex;flex-wrap:wrap;gap:8px}
+#st{position:fixed;inset:0;z-index:50;background:#000;color:#000;display:flex;align-items:stretch;justify-content:center;user-select:none;-webkit-user-select:none}
+#st .cadru{position:relative;width:min(100%,560px);display:flex;flex-direction:column;justify-content:center;padding:max(64px,env(safe-area-inset-top,0px) + 52px) clamp(22px,6vw,40px) max(40px,env(safe-area-inset-bottom,0px) + 28px);background:var(--f,#000);color:var(--c,#000);transition:background .35s}
+#st .bare{position:absolute;left:14px;right:14px;top:max(14px,env(safe-area-inset-top,0px) + 8px);display:flex;gap:4px}
+#st .bare i{flex:1;height:4px;border-radius:4px;background:color-mix(in srgb,var(--c) 28%,transparent)}
+#st .bare i.d{background:var(--c)}
+#st .x{position:absolute;z-index:3;right:12px;top:max(26px,env(safe-area-inset-top,0px) + 20px);width:40px;height:40px;border-radius:50%;border:0;background:none;color:var(--c);font:500 26px/1 var(--f-text);cursor:pointer}
+#st .mic{font:700 13px/1.3 var(--f-text);letter-spacing:.16em;text-transform:uppercase;margin:0 0 18px;animation:sus .5s both}
+#st .mare{font:800 clamp(84px,30vw,170px)/.86 var(--f-titlu);letter-spacing:-.05em;margin:0;animation:sus .6s .1s both;font-variant-numeric:tabular-nums}
+#st .mediu{font:800 clamp(40px,11vw,68px)/.98 var(--f-titlu);letter-spacing:-.035em;margin:0;animation:sus .6s .1s both;text-wrap:balance}
+#st .sub{font:600 clamp(18px,4.6vw,24px)/1.25 var(--f-text);margin:18px 0 0;animation:sus .6s .35s both;text-wrap:balance}
+#st .sub2{font:500 15px/1.4 var(--f-text);margin:14px 0 0;opacity:.8;animation:sus .6s .55s both}
+#st ol{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px;animation:sus .6s .35s both}
+#st ol li{display:flex;align-items:baseline;gap:12px;font:700 clamp(19px,5vw,25px)/1.15 var(--f-titlu)}
+#st ol li b{font:800 1em/1 var(--f-titlu);min-width:1.6em}
+#st ol li span{margin-left:auto;font:600 15px/1 var(--f-text);opacity:.8}
+#st .ore{height:150px;margin-top:26px;animation:sus .6s .35s both}
+#st .ore i{background:var(--c)}
+#st .sw{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;animation:sus .6s .35s both}
+#st .sw i{width:42px;height:42px;border-radius:50%;border:3px solid var(--c)}
+#st .zone{position:absolute;inset:0;display:grid;grid-template-columns:1fr 2fr;z-index:1}
+#st .cadru>p,#st .cadru>ol,#st .cadru>.ore,#st .cadru>.sw{pointer-events:none}
+#st .zone button{appearance:none;background:none;border:0;cursor:pointer}
+#st .act{position:relative;z-index:2;display:flex;flex-direction:column;gap:8px;margin-top:26px;animation:sus .6s .5s both}
+#st canvas{width:100%;height:auto;border-radius:18px;border:2px solid #fff;animation:sus .6s both}
+@keyframes sus{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#st *{animation:none!important}}
+</style>
+</head>
+<body>
+<header class="sus"><div class="in">
+  <a class="marca" href="nou.html"><i></i>Materiale <span>· Modulul 2</span></a>
+  <nav class="meniu" aria-label="Secțiuni">
+    <a href="nou.html">Învățat</a><a href="nou.html#exersat">Exersat</a><a href="nou.html#examene">Examene</a><a href="cifre.html" aria-current="page">Cifre</a>
+  </nav>
+</div></header>
+
+<div class="wrap">
+  <div class="cap">
+    <p class="supra">Pe dispozitivul ăsta · fără cont</p>
+    <h1>Ci<em>fre</em></h1>
+    <p id="capP">Se numără stațiile spuse cu voce tare și zilele în care ai învățat. Fără note.</p>
+  </div>
+  <div id="gol" class="caseta" hidden><h3>Încă nimic de numărat</h3><p>Cifrele apar după prima stație spusă cu voce tare, la finalul unui nivel dintr-un material pe niveluri.</p></div>
+  <div id="tot" hidden>
+    <div class="cifre" id="cifre"></div>
+    <div class="bloc"><h2 class="t">Zi de zi<small id="zileSub"></small></h2><div class="zile" id="zile"></div><div class="leg2"><span><i></i>stații spuse în ziua aceea</span><span><i class="ing"></i>zi liberă care nu rupe seria</span></div></div>
+    <div class="bloc"><h2 class="t">Pe materii<small>Fiecare pătrat e un nivel: plin când i-ai spus stația, cu contur când doar l-ai citit.</small></h2><div class="mat2" id="mat"></div></div>
+    <div class="bloc" id="relBloc"><h2 class="t">De reluat<small>Noțiunile nespuse la ultima stație a fiecărui nivel.</small></h2><div class="rel" id="rel"></div></div>
+    <div class="bloc doua">
+      <div><h2 class="t">Când înveți<small>Stațiile spuse, pe ore.</small></h2><div class="ore" id="ore"></div><div class="orel" id="orel"></div></div>
+      <div><h2 class="t">Ritmul</h2><ul class="fapte" id="fapte"></ul></div>
+    </div>
+    <div class="bloc"><h2 class="t">Culori<small id="culSub"></small></h2><div class="cufar" id="cufar"></div><div class="cul" id="cul"></div></div>
+    <div class="bloc"><div class="rz" id="rz"></div></div>
+  </div>
+  <div class="bloc"><h2 class="t">Datele tale<small>Stau doar aici, în browser. Le poți muta pe alt dispozitiv cu un fișier.</small></h2>
+    <div class="date"><button class="pastila" type="button" id="exp">Descarcă o copie</button><button class="pastila" type="button" id="imp">Adaugă dintr-o copie</button><button class="pastila" type="button" id="del">Șterge tot</button><input type="file" id="fis" accept="application/json,.json" hidden></div>
+    <p class="gol" id="dateMsg" style="margin-top:10px"></p></div>
+</div>
+<div id="st" hidden></div>
+
+<script type="module">
+import { D, ziua } from './comun/date.js';
+import { MATERII, CULORI, SANSE, aplicaCuloare, cul } from './comun/tema.js';
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const q = new URLSearchParams(location.search);
+const LUNI = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
+const ZS = ['duminica', 'lunea', 'marțea', 'miercurea', 'joia', 'vinerea', 'sâmbăta'];
+const ZI = 864e5;
+const ia = (u) => fetch(u, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+const [DATA, EX] = await Promise.all([ia('decks.json'), ia('examene.json')]);
+const DECKS = (DATA && DATA.decks) || [];
+const numeMat = (k) => (DATA && DATA.subjects[k] && DATA.subjects[k].name) || MATERII[k] || k;
+const pl = (n, unu, multe) => `${n} ${n === 1 ? unu : n % 100 >= 20 || n % 100 === 0 ? 'de ' + multe : multe}`;
+if (D.demo) document.querySelectorAll('a[href^="nou.html"],a[href="cifre.html"]').forEach((a) => { const [p, h] = a.getAttribute('href').split('#'); a.href = p + '?demo' + (h ? '#' + h : ''); });
+aplicaCuloare(D.culoare());
+
+// nivelurile cunoscute (din decks.json): id deck → { titlu, materie, cale, lista }
+const NIV = {}; for (const d of DECKS) if (d.nivele) NIV[d.nivele.id] = { titlu: d.title, mat: d.subj, cale: d.nivele.path, lista: d.nivele.lista };
+const titluNivel = (e) => { const n = NIV[e.d]; const k = n ? n.lista.findIndex((x) => x[0] === e.n) : -1; return n && k >= 0 ? `${n.titlu.split(' · ')[0]} · ${n.lista[k][1]}` : null; };
+
+/* ---------- calculele (toate din jurnal) ---------- */
+function calc() {
+  const st = D.statii(), toate = D.toate(), zile = D.peZi(), serie = D.serie();
+  const azi0 = new Date(); azi0.setHours(0, 0, 0, 0); const luni = new Date(azi0); luni.setDate(azi0.getDate() - ((azi0.getDay() + 6) % 7));
+  const ore = Array(24).fill(0), zs = Array(7).fill(0), peMat = {}, peNiv = {};
+  for (const e of st) { const d = new Date(e.t); ore[d.getHours()]++; zs[d.getDay()]++; peMat[e.mat] = (peMat[e.mat] || 0) + 1; const k = e.d + '|' + e.n; (peNiv[k] ||= { n: 0, e }).n++; peNiv[k].e = e; }
+  const rep = D.reprize().map((r) => ({ t: r.t0, n: r.ev.filter((e) => e.k === 'st').length })).sort((a, b) => b.n - a.n)[0];
+  const niv = toate.filter((e) => e.k === 'niv' && e.sec); const minNiv = niv.length ? niv.map((e) => e.sec).sort((a, b) => a - b)[Math.floor(niv.length / 2)] / 60 : 0;
+  const oraTop = ore.indexOf(Math.max(...ore)), ziTop = zs.indexOf(Math.max(...zs));
+  const nivTop = Object.values(peNiv).sort((a, b) => b.n - a.n)[0];
+  return {
+    st, zile, serie, tot: st.length, azi: D.azi(), sapt: st.filter((e) => e.t >= luni.getTime()).length, zileActive: Object.keys(zile).length,
+    minVorbit: Math.round(st.reduce((a, e) => a + (e.sec || 0), 0) / 60), notiuni: st.reduce((a, e) => a + (e.s || 0), 0), cufere: D.cufereInchise(),
+    ore, oraTop, ziTop, peMat, rep, minNiv, nivTop, serieMax: D.serieMaxima(),
+    doi: st.filter((e) => e.fel === 'doi').length, runde: st.filter((e) => e.fel === 'runda').length, asc: toate.filter((e) => e.k === 'asc').length,
+    culori: D.culori(),
+  };
+}
+
+function deseneaza() {
+  const c = calc();
+  $('gol').hidden = !!c.tot; $('tot').hidden = !c.tot; if (!c.tot) return;
+  $('cifre').innerHTML = [
+    ['plin', c.tot, c.tot === 1 ? 'stație spusă cu voce tare' : 'stații spuse cu voce tare'], ['', c.serie.zile, c.serie.zile === 1 ? 'zi la rând' : 'zile la rând'],
+    ['', c.azi, 'azi'], ['', c.sapt, 'săptămâna asta'], ['', c.minVorbit, 'minute vorbite'], ['', c.notiuni, 'noțiuni spuse'],
+  ].map(([k, n, t]) => `<div class="cf ${k}"><b>${n}</b><span>${t}</span></div>`).join('');
+
+  // zi de zi: ultimele 10 săptămâni, coloane = săptămâni (luni sus)
+  const azi = new Date(); azi.setHours(0, 0, 0, 0); const start = new Date(azi); start.setDate(azi.getDate() - ((azi.getDay() + 6) % 7) - 7 * 9);
+  const ing = new Set(c.serie.inghetate); let h = '';
+  for (let d = new Date(start); d <= azi || d.getDay() !== 1; d.setDate(d.getDate() + 1)) {
+    const z = ziua(d), n = c.zile[z] || 0, viitor = d > azi;
+    h += `<i class="${viitor ? 'vi' : n ? 'a' + Math.min(3, Math.ceil(n / 2)) : ing.has(z) ? 'ing' : ''}${z === ziua() ? ' azi' : ''}" title="${d.getDate()} ${LUNI[d.getMonth()]}: ${n}">${n || ''}</i>`;
+  }
+  $('zile').innerHTML = h;
+  $('zileSub').textContent = `Ai învățat în ${pl(c.zileActive, 'zi', 'zile')}. Cea mai lungă serie: ${pl(c.serieMax, 'zi', 'zile')}. Duminica și o zi liberă pe săptămână nu rup seria.`;
+
+  // pe materii
+  const mats = [...new Set([...Object.keys(c.peMat), ...Object.values(NIV).map((n) => n.mat)])];
+  $('mat').innerHTML = mats.map((m) => {
+    const dk = Object.entries(NIV).filter(([, n]) => n.mat === m); let seg = '', spuse = 0, cate = 0;
+    for (const [id, n] of dk) { const s = D.peNivel(id); for (const x of n.lista) { if (!x[3]) continue; cate++; const e = s[x[0]]; if (e && e.k === 'st') spuse++; seg += `<i class="${e ? (e.k === 'st' ? 'spus' : 'citit') : ''}" title="${esc(n.titlu.split(' · ')[0] + ' · ' + x[1])}"></i>`; } }
+    return `<div class="mr" data-materie="${esc(m)}"><b><i></i>${esc(numeMat(m))}</b>${cate ? `<span class="seg">${seg}</span>` : '<span class="fara">încă fără materiale pe niveluri</span>'}<span class="nr">${cate ? `${spuse} din ${cate} niveluri · ` : ''}${pl(c.peMat[m] || 0, 'stație', 'stații')}</span></div>`;
+  }).join('');
+
+  // de reluat: ultima stație a fiecărui nivel, dacă a lipsit ceva
+  const ult = {}; for (const e of c.st) ult[e.d + '|' + e.n] = e;
+  const rel = Object.values(ult).filter((e) => (e.lt || []).length).sort((a, b) => b.t - a.t).slice(0, 12);
+  $('relBloc').hidden = !rel.length;
+  $('rel').innerHTML = rel.map((e) => { const n = NIV[e.d]; const k = n ? n.lista.findIndex((x) => x[0] === e.n) : -1; const zl = Math.round((azi - new Date(e.t).setHours(0, 0, 0, 0)) / ZI);
+    return `<a data-materie="${esc(e.mat)}" ${n && k >= 0 ? `href="${esc(n.cale)}#n${k + 1}"` : ''}><small>${esc(titluNivel(e) || numeMat(e.mat))}</small><ul>${e.lt.slice(0, 5).map((t) => `<li>${esc(t)}</li>`).join('')}${e.lt.length > 5 ? `<li>și încă ${e.lt.length - 5}</li>` : ''}</ul><span class="cand">${zl <= 0 ? 'azi' : zl === 1 ? 'ieri' : 'acum ' + pl(zl, 'zi', 'zile')}</span></a>`; }).join('');
+
+  // orele și ritmul
+  const mx = Math.max(1, ...c.ore);
+  $('ore').innerHTML = c.ore.map((n) => `<i class="${n ? '' : 'z'}" style="height:${Math.max(2, (n / mx) * 100)}%" title="${n}"></i>`).join('');
+  $('orel').innerHTML = c.ore.map((_, k) => `<span>${k % 3 === 0 ? k : ''}</span>`).join('');
+  $('fapte').innerHTML = [
+    [`${c.oraTop}:00`, 'ora la care spui cele mai multe stații'], [ZS[c.ziTop], 'e ziua ta cea mai plină'],
+    c.rep ? [c.rep.n, `stații în cea mai lungă repriză (${new Date(c.rep.t).getDate()} ${LUNI[new Date(c.rep.t).getMonth()]})`] : null,
+    c.minNiv ? [`${Math.round(c.minNiv)} min`, 'îți ia, de obicei, un nivel'] : null,
+    c.doi || c.asc ? [c.doi + c.asc, `stații în doi (${c.doi} spuse, ${c.asc} ascultate)`] : null, c.runde ? [c.runde, 'stații spuse în runde'] : null,
+  ].filter(Boolean).map(([b, t]) => `<li><b>${esc(b)}</b><span>${esc(t)}</span></li>`).join('');
+
+  culori(c); rezumatCard(c);
+}
+
+/* ---------- culorile din cufere ---------- */
+function culori(c) {
+  const am = c.culori, activa = D.culoare(), gasite = Object.keys(am).length;
+  $('culSub').textContent = `${gasite} din ${CULORI.length} găsite. Fiecare stație spusă aduce un cufăr; șansele: ${SANSE.map(([n, p]) => `${n} ${Math.round(p * 100)}%`).join(', ')}.`;
+  $('cufar').innerHTML = c.cufere ? `<button class="btn" type="button" id="deschide">Deschide un cufăr · ${c.cufere}</button><span class="rez" id="cufRez"></span>` : '<span class="rez" id="cufRez"></span>';
+  const d = $('deschide'); if (d) d.addEventListener('click', () => { const r = D.deschideCufar(); if (!r) return; if (r.nou) aplicaCuloare(r.id); deseneaza(); $('cufRez').textContent = `${r.rar}: ${r.nume}${r.nou ? ' · culoare nouă' : ''}`; });
+  $('cul').innerHTML = `<button type="button" class="cu" data-c="materie" aria-pressed="${activa === 'materie'}"><i style="background:conic-gradient(var(--m-genetica) 0 16%,var(--m-histo) 0 33%,var(--m-farma) 0 50%,var(--m-fizio) 0 66%,var(--m-anatopat) 0 83%,var(--m-fiziopat) 0)"></i>Culoarea materiei<small>de la început</small></button>`
+    + CULORI.map(([id, nume, rar, prev]) => (am[id] ? `<button type="button" class="cu" data-c="${id}" aria-pressed="${activa === id}"><i style="background:${prev}"></i>${esc(nume)}<small>${rar}${am[id] > 1 ? ' · ×' + am[id] : ''}</small></button>` : `<div class="cu lipsa"><i></i>?<small>${rar}</small></div>`)).join('');
+  $('cul').querySelectorAll('[data-c]').forEach((b) => b.addEventListener('click', () => { D.set('culoare', b.dataset.c); aplicaCuloare(b.dataset.c); deseneaza(); }));
+}
+
+/* ---------- rezumatul modulului: se deschide după ultimul examen ---------- */
+function deschidere() {
+  if (EX && EX.rezumat) return EX.rezumat;
+  const d = ((EX && EX.examene) || []).map((e) => e.dataPana || e.data).filter(Boolean).sort().pop(); if (!d) return null;
+  const [y, m, z] = d.split('-').map(Number); return ziua(new Date(y, m - 1, z + 1));
+}
+function rezumatCard(c) {
+  const d = deschidere(), deschis = q.has('rezumat') || D.demo || (d && ziua() >= d);
+  const [y, m, z] = (d || '2027-01-29').split('-').map(Number);
+  $('rz').innerHTML = `<div class="puncte">${['roz', 'galben', 'albastru', 'verde', 'portocaliu', 'violet'].map((k) => `<i style="background:var(--${k})"></i>`).join('')}</div>
+    <div><h3>Rezumatul Modulului 2</h3><p>${deschis ? 'Modulul tău, în câteva ecrane.' : `Se deschide pe ${z} ${LUNI[m - 1]}, după ultimul examen.`}</p></div>
+    ${deschis ? '<button class="btn alb" type="button" id="rzBtn">Vezi rezumatul</button>' : ''}`;
+  const b = $('rzBtn'); if (b) b.addEventListener('click', () => rezumat(c));
+}
+function rezumat(c) {
+  const P = (k) => cul(k); const top = Object.entries(c.peMat).sort((a, b) => b[1] - a[1]);
+  const oraFel = c.oraTop < 6 ? 'Ești de noapte.' : c.oraTop < 12 ? 'Ești de dimineață.' : c.oraTop < 18 ? 'Ești de după-amiază.' : 'Ești de seară.';
+  const rare = ['legendar', 'epic', 'rar', 'comun']; const culAm = CULORI.filter((x) => c.culori[x[0]]).sort((a, b) => rare.indexOf(a[2]) - rare.indexOf(b[2]));
+  const mx = Math.max(1, ...c.ore); const nt = c.nivTop && titluNivel(c.nivTop.e);
+  const E = [
+    { f: '#000', c: '#fff', h: `<p class="mic">Materiale · UMFST</p><p class="mediu">Modulul 2,<br>în cifre.</p><p class="sub">Ce ai făcut tu, nu ce notă ai luat.</p>` },
+    { f: P('roz'), h: `<p class="mic">Cu voce tare</p><p class="mare" data-n="${c.tot}">0</p><p class="sub">${c.tot === 1 ? 'stație spusă' : 'stații spuse'}, ca la examen.</p><p class="sub2">Adică vreo ${pl(c.minVorbit, 'minut', 'minute')} de vorbit și ${pl(c.notiuni, 'noțiune spusă', 'noțiuni spuse')}.</p>` },
+    { f: P('galben'), h: `<p class="mic">Zi de zi</p><p class="mare" data-n="${c.zileActive}">0</p><p class="sub">${c.zileActive === 1 ? 'zi în care ai învățat' : 'zile în care ai învățat'}.</p><p class="sub2">Cea mai lungă serie: ${pl(c.serieMax, 'zi', 'zile')} la rând.</p>` },
+    top.length ? { f: P('albastru'), h: `<p class="mic">Materia ta</p><p class="mediu">${esc(numeMat(top[0][0]))}</p><ol>${top.slice(0, 4).map(([m, n], k) => `<li><b>${k + 1}</b>${esc(numeMat(m))}<span>${pl(n, 'stație', 'stații')}</span></li>`).join('')}</ol>` } : null,
+    { f: P('verde'), h: `<p class="mic">Ora ta</p><p class="mare">${c.oraTop}:00</p><p class="sub">${oraFel} Și ${ZS[c.ziTop]} e ziua ta.</p><div class="ore">${c.ore.map((n) => `<i style="height:${Math.max(2, (n / mx) * 100)}%"></i>`).join('')}</div>` },
+    c.rep && c.rep.n > 1 ? { f: P('portocaliu'), h: `<p class="mic">Cea mai lungă repriză</p><p class="mare" data-n="${c.rep.n}">0</p><p class="sub">stații una după alta, pe ${new Date(c.rep.t).getDate()} ${LUNI[new Date(c.rep.t).getMonth()]}.</p>${c.minNiv ? `<p class="sub2">Un nivel îți ia, de obicei, ${Math.round(c.minNiv)} minute.</p>` : ''}` } : null,
+    c.nivTop && c.nivTop.n > 1 && nt ? { f: P('violet'), h: `<p class="mic">Te-ai tot întors la</p><p class="mediu">${esc(nt)}</p><p class="sub">I-ai spus stația de ${c.nivTop.n} ori.</p>` } : null,
+    c.doi + c.asc + c.runde ? { f: '#fff', h: `<p class="mic">Nu doar singur</p><p class="mare" data-n="${c.doi + c.asc}">0</p><p class="sub">stații în doi: ${c.doi} spuse, ${c.asc} ascultate.</p>${c.runde ? `<p class="sub2">Plus ${pl(c.runde, 'stație', 'stații')} în runde.</p>` : ''}` } : null,
+    culAm.length ? { f: '#000', c: '#fff', h: `<p class="mic">Din cufere</p><p class="mare">${culAm.length}<span style="font-size:.4em;letter-spacing:-.02em"> din ${CULORI.length}</span></p><p class="sub">culori găsite. Cea mai rară: ${esc(culAm[0][1])} (${culAm[0][2]}).</p><div class="sw">${culAm.map((x) => `<i style="background:${x[3]}"></i>`).join('')}</div>` } : null,
+    { f: '#000', c: '#fff', fin: true, h: `<canvas id="afis" width="1080" height="1350"></canvas><div class="act"><button class="btn alb" type="button" id="salv">Salvează imaginea</button><button class="btn contur" type="button" id="gata">Închide</button></div>` },
+  ].filter(Boolean);
+  const st = $('st'); let i = 0, tm = 0;
+  function arata() {
+    const e = E[i]; clearTimeout(tm);
+    st.innerHTML = `<div class="cadru" style="--f:${e.f};--c:${e.c || '#000'}"><div class="bare">${E.map((_, k) => `<i class="${k <= i ? 'd' : ''}"></i>`).join('')}</div><button class="x" type="button" aria-label="Închide">×</button>${e.fin ? '' : '<div class="zone"><button type="button" data-d="-1" aria-label="Înapoi"></button><button type="button" data-d="1" aria-label="Înainte"></button></div>'}${e.h}</div>`;
+    st.querySelector('.x').addEventListener('click', inchide);
+    st.querySelectorAll('[data-d]').forEach((b) => b.addEventListener('click', () => mergi(+b.dataset.d)));
+    st.querySelectorAll('[data-n]').forEach((el) => { const n = +el.dataset.n, t0 = performance.now(); const f = (t) => { const u = Math.min(1, (t - t0) / 900); el.textContent = Math.round(n * (1 - Math.pow(1 - u, 3))); if (u < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); });
+    if (e.fin) { afis(c, top, culAm); $('salv').addEventListener('click', salveaza); $('gata').addEventListener('click', inchide); }
+  }
+  function mergi(d) { i = Math.max(0, Math.min(E.length - 1, i + d)); arata(); }
+  function inchide() { st.hidden = true; st.innerHTML = ''; document.body.classList.remove('viewing'); removeEventListener('keydown', taste); }
+  function taste(e) { if (e.key === 'ArrowRight' || e.key === ' ') mergi(1); else if (e.key === 'ArrowLeft') mergi(-1); else if (e.key === 'Escape') inchide(); }
+  function salveaza() { $('afis').toBlob((b) => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'modulul-2-in-cifre.png'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); }); }
+  st.hidden = false; document.body.classList.add('viewing'); addEventListener('keydown', taste); document.fonts.ready.then(arata);
+}
+// afișul de la final (imaginea de salvat): fără nume, doar cifre
+function afis(c, top, culAm) {
+  const cv = $('afis'), g = cv.getContext('2d'), W = 1080, H = 1350, T = '"Bricolage Grotesque", Inter, sans-serif';
+  g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
+  g.fillStyle = '#fff'; g.font = `700 30px Inter, sans-serif`; g.fillText('MATERIALE · UMFST · ANUL 2', 70, 110);
+  g.font = `800 150px ${T}`; g.fillText('Modulul 2', 62, 262);
+  const cel = [[c.tot, 'stații spuse', 'roz'], [c.zileActive, 'zile de învățat', 'galben'], [c.serieMax, 'zile la rând', 'albastru'], [c.minVorbit, 'minute vorbite', 'verde']];
+  cel.forEach(([n, t, k], j) => { const x = 70 + (j % 2) * 480, y = 340 + Math.floor(j / 2) * 330; g.fillStyle = cul(k); g.beginPath(); g.roundRect(x, y, 450, 300, 44); g.fill(); g.fillStyle = '#000'; g.font = `800 170px ${T}`; g.fillText(String(n), x + 34, y + 180); g.font = '700 34px Inter, sans-serif'; g.fillText(t, x + 38, y + 250); });
+  g.fillStyle = '#fff'; g.font = '700 30px Inter, sans-serif'; g.fillText('MATERIA', 70, 1070); g.fillText('ORA', 620, 1070);
+  g.font = `800 76px ${T}`; g.fillText(top.length ? numeMat(top[0][0]) : '–', 66, 1150, 520); g.fillText(`${c.oraTop}:00`, 616, 1150);
+  culAm.slice(0, 9).forEach((x, j) => { g.fillStyle = x[3].startsWith('#') ? x[3] : '#FF4FA3'; g.strokeStyle = '#fff'; g.lineWidth = 6; g.beginPath(); g.arc(100 + j * 84, 1250, 30, 0, 7); g.fill(); g.stroke(); });
+}
+
+/* ---------- datele ---------- */
+$('exp').addEventListener('click', () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([D.exporta()], { type: 'application/json' })); a.download = `materiale-cifre-${ziua()}.json`; a.click(); });
+$('imp').addEventListener('click', () => $('fis').click());
+$('fis').addEventListener('change', async (e) => { const f = e.target.files[0]; if (!f) return; try { const n = D.importa(await f.text()); $('dateMsg').textContent = n ? `Adăugate: ${n}. Ce era aici a rămas.` : 'Nimic nou în copie.'; deseneaza(); } catch { $('dateMsg').textContent = 'Fișierul nu e o copie făcută de aici.'; } e.target.value = ''; });
+$('del').addEventListener('click', () => { if ($('del').dataset.sigur) { D.stergeTot(); aplicaCuloare('materie'); delete $('del').dataset.sigur; $('del').textContent = 'Șterge tot'; $('dateMsg').textContent = 'Șters.'; deseneaza(); } else { $('del').dataset.sigur = '1'; $('del').textContent = 'Sigur? Apasă încă o dată'; setTimeout(() => { delete $('del').dataset.sigur; $('del').textContent = 'Șterge tot'; }, 4000); } });
+
+deseneaza();
+D.laSchimbare(deseneaza);
+if (q.has('rezumat') && D.statii().length) rezumat(calc());
+</script>
+</body>
+</html>

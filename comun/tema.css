@@ -1,0 +1,94 @@
+/* TEMA COMUNĂ a site-ului: singurul loc cu culori și fonturi.
+   Paginile (pagina principală, cifrele) și deck-urile pe niveluri o încarcă pe asta; nimic nu se copiază în deck-uri.
+   Schimbi o culoare aici → se schimbă peste tot (desenele o citesc prin comun/tema.js). */
+
+@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/inter-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/inter-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-stretch:100%;font-display:swap;src:url(fonts/bricolage-grotesque-latin-ext-wght-normal.woff2) format("woff2-variations");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-stretch:100%;font-display:swap;src:url(fonts/bricolage-grotesque-latin-wght-normal.woff2) format("woff2-variations");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{
+  color-scheme:dark;
+
+  /* fundal și text: negru pur, alb pur */
+  --negru:#000000;
+  --alb:#FFFFFF;
+  /* gri: DOAR rândul de jos (abrevieri, termeni), liniile și etichetele mărunte ale interfeței */
+  --gri:#9A9A9A;
+  --gri-inchis:#5E5E5E;
+  --linie:#2E2E2E;
+  --linie-tare:#4A4A4A;
+
+  /* roșu = ce dă puncte la examen. Nu se folosește pentru nimic altceva. */
+  --punctaj:#FF4D4D;
+
+  /* paleta desenelor: culori pure, aceeași tărie */
+  --albastru:#00B7FF;
+  --verde:#00E676;
+  --galben:#FFD600;
+  --portocaliu:#FF8A00;
+  --violet:#B14DFF;
+  --roz:#FF4FA3;
+
+  /* culoarea fiecărei materii (pagina principală, hărți, cifre) */
+  --m-genetica:var(--verde);
+  --m-histo:var(--roz);
+  --m-farma:var(--portocaliu);
+  --m-fizio:var(--albastru);
+  --m-anatopat:var(--galben);
+  --m-fiziopat:var(--violet);
+  --m-ospe:var(--alb);
+  --m-unix:var(--alb);
+
+  /* stări ale interfeței de stație (nu sunt note) */
+  --spus:var(--verde);
+  --nespus:#6A6A6A;
+
+  /* accentul paginii: materia, dacă nu e aleasă o culoare din cufăr */
+  --acc:var(--roz);
+  --acc-text:#000000;           /* textul pus peste accent */
+
+  --f-titlu:"Bricolage Grotesque","Inter",system-ui,sans-serif;
+  --f-text:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+
+/* materia paginii sau a unui element: <body data-materie="histo"> / <a data-materie="farma"> */
+[data-materie="genetica"]{--acc:var(--m-genetica)}
+[data-materie="histo"]{--acc:var(--m-histo)}
+[data-materie="farma"]{--acc:var(--m-farma)}
+[data-materie="fizio"]{--acc:var(--m-fizio)}
+[data-materie="anatopat"]{--acc:var(--m-anatopat)}
+[data-materie="fiziopat"]{--acc:var(--m-fiziopat)}
+[data-materie="ospe"],[data-materie="unix"]{--acc:var(--alb)}
+
+/* culorile din cufăr (setul Modulului 2). Se aplică pe <html data-culoare="…"> și înlocuiesc accentul materiei în deck-uri. */
+:root[data-culoare="albastru"] body{--acc:var(--albastru)}
+:root[data-culoare="verde"] body{--acc:var(--verde)}
+:root[data-culoare="galben"] body{--acc:var(--galben)}
+:root[data-culoare="portocaliu"] body{--acc:var(--portocaliu)}
+:root[data-culoare="violet"] body{--acc:var(--violet)}
+:root[data-culoare="roz"] body{--acc:var(--roz)}
+:root[data-culoare="turcoaz"] body{--acc:#00E5C8}
+:root[data-culoare="lime"] body{--acc:#B6FF00}
+:root[data-culoare="magenta"] body{--acc:#FF2BD6}
+:root[data-culoare="alb"] body{--acc:#FFFFFF}
+:root[data-culoare="azur"] body{--acc:#2979FF;--acc-text:#FFFFFF}
+:root[data-culoare="auriu"] body{--acc:#FFC400}
+:root[data-culoare="curcubeu"] body{--acc:#FF4FA3;animation:curcubeu 9s linear infinite}
+@property --acc{syntax:"<color>";inherits:true;initial-value:#FF4FA3}
+@keyframes curcubeu{0%{--acc:#FF4FA3}17%{--acc:#B14DFF}34%{--acc:#00B7FF}50%{--acc:#00E676}67%{--acc:#FFD600}84%{--acc:#FF8A00}100%{--acc:#FF4FA3}}
+@media (prefers-reduced-motion:reduce){:root[data-culoare="curcubeu"] body{animation:none}}
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;background:var(--negru);color:var(--alb)}
+body{font-family:var(--f-text);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--alb);outline-offset:3px}
+::selection{background:var(--acc);color:var(--acc-text)}

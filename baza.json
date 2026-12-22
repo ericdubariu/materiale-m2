@@ -1,0 +1,21 @@
+{
+ "_cum": "Nota publică „Pe ce se bazează”, pe materii, cu două părți separate: lp și curs. O completează chaturile de materiale, din secțiunea „Rezumat public” a dosarului de cercetare al materiei. Câmpurile unei părți: surse (listă), adancime (text sau listă), verificare (text sau listă), data (AAAA-LL-ZZ, ultima cercetare), presupus (listă: ce e încă presupus sau neconfirmat). Dacă partea nu are materiale, pui doar nota (un rând). Fără nume de persoane sau de grupuri, fără fișiere oficiale, nimic personal. Formatul complet: tools/GHID_motor_nivele.md.",
+ "histo": {
+  "lp": {
+   "surse": [
+    "Materialele oficiale de LP ale disciplinei pentru Modulul 2 (2026–2027): textul și pozele preparatelor",
+    "Tematica oficială a examenului practic OSPE pentru Modulul 2: lista preparatelor și paginile din îndrumătorul de lucrări practice",
+    "Fișa de evaluare OSPE a disciplinei: recunoaștere, descriere, diagnostic diferențial"
+   ],
+   "adancime": "Textul fiecărui LP urmează materialul oficial al lucrării; din afara lui nu s-a adăugat materie. Cercurile de pe poze sunt puse doar unde materialul disciplinei arată structura.",
+   "verificare": "Fiecare material a trecut printr-o verificare automată (text, abrevieri, ce e marcat ca punctat) și printr-un al doilea verificator, separat de cel care l-a scris, care l-a comparat cu sursa.",
+   "presupus": [
+    "Fișa de evaluare e cea folosită în Modulul 1; pentru Modulul 2 nu a apărut alta.",
+    "Țesutul muscular cardiac nu e în tematica modulului și nu apare în materiale."
+   ]
+  },
+  "curs": {
+   "nota": "Pe site nu sunt materiale de curs la Histologie."
+  }
+ }
+}
