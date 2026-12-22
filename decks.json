@@ -193,12 +193,48 @@
       "tip": "lp",
       "modul": 2,
       "title": "LP 1 · Reflexele și timpul de reacție",
-      "sub": "arcul reflex, reflexele osteotendinoase și cutanate, semnul Babinski, reflexograma achileană și tiroida, timpul de reacție · teme OSPE 3 și 4 · recapitulare la final (sl. 23–28)",
-      "slides": 28,
-      "path": "lp/fizio-lp01-anim/index.html",
+      "sub": "arcul reflex, mono- și polisinaptic, reflexele osteotendinoase, semnul Babinski și calea piramidală, reflexograma achileană și tiroida, timpul de reacție · teme OSPE 3 și 4 · un nivel pe temă, cu stația lui la final · runda de stații în loc de recapitulare",
+      "slides": 25,
+      "path": "lp/fizio-lp01-nivele/index.html",
       "added": "2026-12-10",
-      "updated": "2026-12-10",
-      "ord": 10
+      "updated": "2026-12-22",
+      "ord": 10,
+      "nivele": {
+        "id": "fizio-lp01",
+        "path": "lp/fizio-lp01-nivele/index.html",
+        "lista": [
+          [
+            "arcul",
+            "Arcul reflex, mono- și polisinaptic",
+            14,
+            10
+          ],
+          [
+            "osteotendinoase",
+            "Reflexele osteotendinoase",
+            12,
+            12
+          ],
+          [
+            "babinski",
+            "Babinski și calea piramidală",
+            11,
+            10
+          ],
+          [
+            "reflexograma",
+            "Reflexograma achileană și tiroida",
+            13,
+            11
+          ],
+          [
+            "reactia",
+            "Timpul de reacție",
+            6,
+            0
+          ]
+        ]
+      }
     },
     {
       "id": "fizio-lp02-anim",
