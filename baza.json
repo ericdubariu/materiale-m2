@@ -1,86 +1,86 @@
 {
-  "_cum": "Nota publică „Pe ce se bazează”, pe materii, cu două părți separate: lp și curs. O completează chaturile de materiale, din secțiunea „Rezumat public” a dosarului de cercetare al materiei. Câmpurile unei părți: surse (listă), adancime (text sau listă), verificare (text sau listă), data (AAAA-LL-ZZ, ultima cercetare), presupus (listă: ce e încă presupus sau neconfirmat). Dacă partea nu are materiale, pui doar nota (un rând). Fără nume de persoane sau de grupuri, fără fișiere oficiale, nimic personal. Formatul complet: tools/GHID_motor_nivele.md.",
-  "histo": {
-    "lp": {
-      "surse": [
-        "Materialele oficiale de LP ale disciplinei pentru Modulul 2 (2026–2027): textul și pozele preparatelor",
-        "Tematica oficială a examenului practic OSPE pentru Modulul 2: lista preparatelor și paginile din îndrumătorul de lucrări practice",
-        "Fișa de evaluare OSPE a disciplinei: recunoaștere, descriere, diagnostic diferențial"
-      ],
-      "adancime": "Textul fiecărui LP urmează materialul oficial al lucrării; din afara lui nu s-a adăugat materie. Cercurile de pe poze sunt puse doar unde materialul disciplinei arată structura.",
-      "verificare": "Fiecare material a trecut printr-o verificare automată (text, abrevieri, ce e marcat ca punctat) și printr-un al doilea verificator, separat de cel care l-a scris, care l-a comparat cu sursa.",
-      "presupus": [
-        "Fișa de evaluare e cea folosită în Modulul 1; pentru Modulul 2 nu a apărut alta.",
-        "Țesutul muscular cardiac nu e în tematica modulului și nu apare în materiale."
-      ]
-    },
-    "curs": {
-      "nota": "Pe site nu sunt materiale de curs la Histologie."
-    }
+ "_cum": "Nota publică „Pe ce se bazează”, pe materii, cu două părți separate: lp și curs. O completează chaturile de materiale, din secțiunea „Rezumat public” a dosarului de cercetare al materiei. Câmpurile unei părți: surse (listă), adancime (text sau listă), verificare (text sau listă), data (AAAA-LL-ZZ, ultima cercetare), presupus (listă: ce e încă presupus sau neconfirmat). Dacă partea nu are materiale, pui doar nota (un rând). Fără nume de persoane sau de grupuri, fără fișiere oficiale, nimic personal. Formatul complet: tools/GHID_motor_nivele.md.",
+ "histo": {
+  "lp": {
+   "surse": [
+    "Materialele oficiale de LP ale disciplinei pentru Modulul 2 (2026–2027): textul și pozele preparatelor",
+    "Tematica oficială a examenului practic OSPE pentru Modulul 2: lista preparatelor și paginile din îndrumătorul de lucrări practice",
+    "Fișa de evaluare OSPE a disciplinei: recunoaștere, descriere, diagnostic diferențial"
+   ],
+   "adancime": "Textul fiecărui LP urmează materialul oficial al lucrării; din afara lui nu s-a adăugat materie. Cercurile de pe poze sunt puse doar unde materialul disciplinei arată structura.",
+   "verificare": "Fiecare material a trecut printr-o verificare automată (text, abrevieri, ce e marcat ca punctat) și printr-un al doilea verificator, separat de cel care l-a scris, care l-a comparat cu sursa.",
+   "presupus": [
+    "Fișa de evaluare e cea folosită în Modulul 1; pentru Modulul 2 nu a apărut alta.",
+    "Țesutul muscular cardiac nu e în tematica modulului și nu apare în materiale."
+   ]
   },
-  "fizio": {
-    "lp": {
-      "surse": [
-        "Materialele oficiale de lucrări practice ale disciplinei pentru Modulul 2 (8 capitole; cel de electroencefalografie e ediția 2026)",
-        "Tematica oficială OSPE pentru Modulul 2 (9 teme)",
-        "12 fișe de barem reale de la OSPE-ul disciplinei din 2025–2026, când materia se făcea în anul III, și răspunsul disciplinei la contestații",
-        "Regulamentul disciplinei"
-      ],
-      "adancime": [
-        "LP 5 (electroencefalografia), făcut pe 22.12.2026 direct pe niveluri: materialul oficial (18 pagini) citit integral, figurile privite pagină cu pagină. Stațiile folosesc itemii de electroencefalografie din cele 4 fișe de barem în care a picat; unde nu există barem (dipolii, stadiile somnului, clasificarea crizelor), noțiunile sunt luate din text și marcate „presupus”.",
-        "LP 3 (analizatorul auditiv): recitit integral pe 22.12.2026, pe materialul oficial și pe cele 3 fișe de barem cu etapă de auz, apoi rescris pe niveluri. Stațiile nivelurilor 2 și 3 folosesc noțiunile din aceste bareme; stația nivelului 1 e formulată din LP și e marcată „presupus”.",
-        "LP 4 (electromiografia, preparatul neuromuscular, viteza de conducere): rescris pe niveluri pe 22.12.2026, pe cele trei materiale oficiale (cel de electromiografie e ediția 2026) și pe fișele de barem cu etape de electromiografie, preparat neuromuscular și viteză de conducere. Partea de electromiografie și cea de viteză de conducere au fost aliniate la materialele de acum; pașii de lucru la aparat au fost scoși. Noțiunile stațiilor vin din bareme; cele luate doar din text sunt marcate „presupus”. Două întrebări pe care LP-ul le pune fără să le răspundă (de ce a doua contracție e mai amplă, de ce nu apare superpoziție la miocard) au rămas fără răspuns și în material.",
-        "LP 1 și 2 sunt în forma din 10.12.2026: scrise din textul capitolelor de LP, înainte să existe baremele. Pe 19.12.2026 au fost comparate cu cele 12 bareme: cam o treime din text citită rând cu rând, restul verificat automat (cifre și termeni). Sunt corecte față de LP, dar au în jur de un sfert de text în afara tematicii și răspunsuri-model mai lungi decât cere examenul."
-      ],
-      "verificare": [
-        "LP 5 și LP 3: verificare automată și un verificator separat de cel care le-a scris, cu sursa și baremele alături (la LP 5 și pe desene, față de figurile din material; la LP 3 doar pe text, desenele fiind revăzute cadru cu cadru după recolorare de cel care le-a făcut). Ce a găsit a fost corectat.",
-        "LP 4: verificare automată și un verificator separat de cel care l-a scris, cu materialele oficiale și baremele alături: fiecare cifră și fiecare sens pe text, calculele stațiilor refăcute, figurile stațiilor citite din cod, desenele privite pe foi și comparate cu figurile din LP. A găsit, între altele, o valoare luată din afara LP-ului și un răspuns propriu la o întrebare fără răspuns în LP; au fost scoase.",
-        "LP 1 și 2: nu e consemnată nicio verificare independentă făcută la scriere, deci le socotim neverificate independent. Desenele și animațiile lor nu au fost reverificate față de figurile din LP."
-      ],
-      "data": "2026-12-22",
-      "presupus": [
-        "Forma stației (două etape, câte un traseu sau o figură cu 2–5 întrebări scurte) vine din baremele anului trecut; nu există încă un barem de anul II pentru acest modul.",
-        "La electroencefalografie, materialul oficial descrie proba de hiperventilație, dar nu scrie ce rezultat dă, deși tema e în tematica OSPE.",
-        "Tematica OSPE leagă absența de complexele vârf-undă; în materialul oficial legătura nu e scrisă."
-      ]
-    },
-    "curs": {
-      "nota": "Pe site nu sunt materiale de curs la Fiziologie. Cursurile disciplinei nu au fost citite."
-    }
-  },
-  "farma": {
-    "lp": {
-      "surse": [
-        "Prezentările oficiale de LP ale disciplinei și materialele-suport ale lor (unde există: LP 1–3)",
-        "Tematica oficială OSPE pentru Modulul 2 (9 teme)",
-        "Baremele reale ale celor 9 variante de la OSPE-ul din Modulul 1 și materialul OSPE al disciplinei din Modulul 1"
-      ],
-      "adancime": "LP 1–3 au fost scrise pe 11.12.2026 din prezentările și materialele-suport oficiale și refăcute pe 19–22.12.2026 în forma de barem. Forma (ce se cere, câte noțiuni, în ce ordine) vine din compararea celor 27 de subiecte din baremele Modulului 1 cu materialele de LP. Cursurile disciplinei nu au fost folosite. LP 4–6 nu sunt încă făcute.",
-      "verificare": "O verificare independentă e consemnată la LP 2. La LP 1 și LP 3 nu e consemnat ce verificare independentă s-a făcut.",
-      "data": "2026-12-22",
-      "presupus": [
-        "Că fișa de examen are aceeași formă și în Modulul 2 ca în Modulul 1.",
-        "Materialul sintetic al disciplinei pentru OSPE-ul din Modulul 2 nu fusese publicat la această dată; când apare, materialele se aliniază la el."
-      ]
-    },
-    "curs": {
-      "nota": "Pe site nu sunt materiale de curs la Farmacologie. Cursurile publicate de disciplină nu au fost citite."
-    }
-  },
-  "fiziopat": {
-    "lp": {
-      "surse": [
-        "Cele 3 prezentări oficiale de LP ale disciplinei pentru Modulul 2 și cele 6 cazuri clinice",
-        "Tematica și regulamentul disciplinei"
-      ],
-      "adancime": "La 22.12.2026 au fost citite integral doar regulamentul și tematica. Prezentările de LP nu au fost încă citite în adâncime și pe site nu există încă materiale de Fiziopatologie pentru acest modul.",
-      "data": "2026-12-22",
-      "presupus": [
-        "Lista oficială de subiecte pentru examenul practic nu fusese publicată; forma examenului e presupusă după cea din Modulul 1."
-      ]
-    },
-    "curs": {
-      "nota": "Pe site nu sunt materiale de curs la Fiziopatologie."
-    }
+  "curs": {
+   "nota": "Pe site nu sunt materiale de curs la Histologie."
   }
+ },
+ "fizio": {
+  "lp": {
+   "surse": [
+    "Materialele oficiale de lucrări practice ale disciplinei pentru Modulul 2 (8 capitole; cel de electroencefalografie e ediția 2026)",
+    "Tematica oficială OSPE pentru Modulul 2 (9 teme)",
+    "12 fișe de barem reale de la OSPE-ul disciplinei din 2025–2026, când materia se făcea în anul III, și răspunsul disciplinei la contestații",
+    "Regulamentul disciplinei"
+   ],
+   "adancime": [
+    "LP 5 (electroencefalografia), făcut pe 22.12.2026 direct pe niveluri: materialul oficial (18 pagini) citit integral, figurile privite pagină cu pagină. Stațiile folosesc itemii de electroencefalografie din cele 4 fișe de barem în care a picat; unde nu există barem (dipolii, stadiile somnului, clasificarea crizelor), noțiunile sunt luate din text și marcate „presupus”.",
+    "LP 3 (analizatorul auditiv): recitit integral pe 22.12.2026, pe materialul oficial și pe cele 3 fișe de barem cu etapă de auz, apoi rescris pe niveluri. Stațiile nivelurilor 2 și 3 folosesc noțiunile din aceste bareme; stația nivelului 1 e formulată din LP și e marcată „presupus”.",
+    "LP 4 (electromiografia, preparatul neuromuscular, viteza de conducere): rescris pe niveluri pe 22.12.2026, pe cele trei materiale oficiale (cel de electromiografie e ediția 2026) și pe fișele de barem cu etape de electromiografie, preparat neuromuscular și viteză de conducere. Partea de electromiografie și cea de viteză de conducere au fost aliniate la materialele de acum; pașii de lucru la aparat au fost scoși. Noțiunile stațiilor vin din bareme; cele luate doar din text sunt marcate „presupus”. Două întrebări pe care LP-ul le pune fără să le răspundă (de ce a doua contracție e mai amplă, de ce nu apare superpoziție la miocard) au rămas fără răspuns și în material.",
+    "LP 1 și 2 sunt în forma din 10.12.2026: scrise din textul capitolelor de LP, înainte să existe baremele. Pe 19.12.2026 au fost comparate cu cele 12 bareme: cam o treime din text citită rând cu rând, restul verificat automat (cifre și termeni). Sunt corecte față de LP, dar au în jur de un sfert de text în afara tematicii și răspunsuri-model mai lungi decât cere examenul."
+   ],
+   "verificare": [
+    "LP 5 și LP 3: verificare automată și un verificator separat de cel care le-a scris, cu sursa și baremele alături (la LP 5 și pe desene, față de figurile din material; la LP 3 doar pe text, desenele fiind revăzute cadru cu cadru după recolorare de cel care le-a făcut). Ce a găsit a fost corectat.",
+    "LP 4: verificare automată și un verificator separat de cel care l-a scris, cu materialele oficiale și baremele alături: fiecare cifră și fiecare sens pe text, calculele stațiilor refăcute, figurile stațiilor citite din cod, desenele privite pe foi și comparate cu figurile din LP. A găsit, între altele, o valoare luată din afara LP-ului și un răspuns propriu la o întrebare fără răspuns în LP; au fost scoase.",
+    "LP 1 și 2: nu e consemnată nicio verificare independentă făcută la scriere, deci le socotim neverificate independent. Desenele și animațiile lor nu au fost reverificate față de figurile din LP."
+   ],
+   "data": "2026-12-22",
+   "presupus": [
+    "Forma stației (două etape, câte un traseu sau o figură cu 2–5 întrebări scurte) vine din baremele anului trecut; nu există încă un barem de anul II pentru acest modul.",
+    "La electroencefalografie, materialul oficial descrie proba de hiperventilație, dar nu scrie ce rezultat dă, deși tema e în tematica OSPE.",
+    "Tematica OSPE leagă absența de complexele vârf-undă; în materialul oficial legătura nu e scrisă."
+   ]
+  },
+  "curs": {
+   "nota": "Pe site nu sunt materiale de curs la Fiziologie. Cursurile disciplinei nu au fost citite."
+  }
+ },
+ "farma": {
+  "lp": {
+   "surse": [
+    "Prezentările oficiale de LP ale disciplinei și materialele-suport ale lor (unde există: LP 1–3)",
+    "Tematica oficială OSPE pentru Modulul 2 (9 teme)",
+    "Baremele reale ale celor 9 variante de la OSPE-ul din Modulul 1 și materialul OSPE al disciplinei din Modulul 1"
+   ],
+   "adancime": "LP 1–3 au fost scrise pe 11.12.2026 din prezentările și materialele-suport oficiale și refăcute pe 19–22.12.2026 în forma de barem. Forma (ce se cere, câte noțiuni, în ce ordine) vine din compararea celor 27 de subiecte din baremele Modulului 1 cu materialele de LP. Cursurile disciplinei nu au fost folosite. LP 4–6 nu sunt încă făcute.",
+   "verificare": "O verificare independentă e consemnată la LP 2. La LP 1 și LP 3 nu e consemnat ce verificare independentă s-a făcut.",
+   "data": "2026-12-22",
+   "presupus": [
+    "Că fișa de examen are aceeași formă și în Modulul 2 ca în Modulul 1.",
+    "Materialul sintetic al disciplinei pentru OSPE-ul din Modulul 2 nu fusese publicat la această dată; când apare, materialele se aliniază la el."
+   ]
+  },
+  "curs": {
+   "nota": "Pe site nu sunt materiale de curs la Farmacologie. Cursurile publicate de disciplină nu au fost citite."
+  }
+ },
+ "fiziopat": {
+  "lp": {
+   "surse": [
+    "Cele 3 prezentări oficiale de LP ale disciplinei pentru Modulul 2 și cele 6 cazuri clinice",
+    "Tematica și regulamentul disciplinei"
+   ],
+   "adancime": "La 22.12.2026 au fost citite integral doar regulamentul și tematica. Prezentările de LP nu au fost încă citite în adâncime și pe site nu există încă materiale de Fiziopatologie pentru acest modul.",
+   "data": "2026-12-22",
+   "presupus": [
+    "Lista oficială de subiecte pentru examenul practic nu fusese publicată; forma examenului e presupusă după cea din Modulul 1."
+   ]
+  },
+  "curs": {
+   "nota": "Pe site nu sunt materiale de curs la Fiziopatologie."
+  }
+ }
 }
