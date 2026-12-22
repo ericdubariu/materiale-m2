@@ -14,7 +14,7 @@ export const TERMS = [
   ['hipocrom', 'hipocrom', 'colorat palid'],
   ['eozinofil', 'eozinofil', 'ia eozina (roz)'],
   ['tunici', 'tunicile', 'straturile peretelui unui organ tubular'],
-  ['seroasa', 'seroasa', 'tunica externă a intestinului, acoperită de mezoteliu (peritoneul visceral)'],
+  ['seroasa', 'seroasa', 'tunica externă a peretelui intestinal'],
   ['etalare', 'etalare', 'întinderea unui organ subțire direct pe lamă, fără secționare'],
   ['pensulare', 'pensulare', 'îndepărtarea unui strat prin periere cu pensula'],
   ['sarcolem', 'sarcolema', 'membrana celulei musculare striate'],
@@ -75,7 +75,7 @@ const S = [
     beatDur: 7,
   },
   {
-    scene: 'neWhy', kick: 'Lama 1 · De ce arată așa?', title: 'De ce același mușchi apare o dată ca fuse, o dată ca puncte',
+    scene: 'neWhy', kick: 'Lama 1 · De ce arată așa?', title: 'De ce același mușchi apare o dată ca fuse, o dată rotund sau ovalar',
     hud: ['animație · 3 pași'], anim: true,
     spec: 'Stânga: un segment de intestin desenat ca cilindru orizontal (de la x 180 la 640), cu fața tăiată spre dreapta. Punctul 1: stratul intern se înfășoară în jurul tubului: benzi verticale roz închis apar una câte una de la stânga la dreapta pe cilindru (fibre circulare); în dreapta, pe secțiunea transversală (inel, centrul la 800,467), inelul interior se umple cu fuse alungite, așezate tangent, în același sens. Punctul 2: stratul extern: linii orizontale roz deschis cresc de la stânga la dreapta de-a lungul tubului (fibre longitudinale); pe secțiune, inelul exterior se umple cu puncte rotunde. Punctul 3: un cuțit (linie albă punctată, verticală) coboară peste capătul drept al cilindrului și o săgeată duce spre secțiune; cele două inele se încercuiesc pe rând. Totul se oprește pe cadrul final.',
     points: [
@@ -105,7 +105,7 @@ const S = [
       { h: 'Fibrele izolate', d: ['celule **fusiforme**, citoplasmă eozinofilă, omogenă, **un nucleu unic, central, hipocrom, alungit**'] },
       { h: 'Fasciculele', d: ['de grosime și cu **orientare variabilă**: !!aspect de rețea!!'] },
     ],
-    xtra: 'Broasca e doar în LP. La OSPE, lama din tematică e jejunul (ileonul).',
+    xtra: 'Broasca e doar în LP. La OSPE lama e intestinul (jejun în LP, ileon în tematică).',
     beatDur: 7,
   },
   {
@@ -113,7 +113,7 @@ const S = [
     hud: ['stânga: neted', 'dreapta: striat'], anim: false, spec: 'Două câmpuri fixe față în față (fibre netede fusiforme; fibre striate în panglică); ambele câmpuri se încercuiesc la fiecare punct.',
     points: [
       { h: 'Asemănarea', d: ['ambele: **țesut muscular, HE**, fibre alungite cu citoplasmă eozinofilă, grupate în fascicule'] },
-      { h: 'Forma fibrei', d: ['neted: !!fusiformă!!, capete efilate, centru bombat', 'striat: **panglică**, fără capete efilate'] },
+      { h: 'Forma fibrei', d: ['neted: !!fusiformă!!, capete efilate, centru bombat', 'striat: **panglică**'] },
       { h: 'Nucleii', d: ['neted: !!un singur nucleu, central!!, alungit', 'striat: **nuclei multipli, periferici**, sub sarcolemă'] },
       { h: 'Citoplasma', d: ['neted: **omogenă**', 'striat: **heterogenă**, cu striații longitudinale și transversale'] },
     ],
@@ -135,8 +135,8 @@ const S = [
     scene: 'atlas', sceneOpts: { img: 'jej1', W: 1487, H: 831, marks: [
       { x: 430, y: 100, rx: 55, lab: 'mucoasa', ly: 190 },
       { x: 988, y: 330, rx: 32, lab: 'submucoasa', ly: 420 },
-      { x: 1209, y: 448, rx: 55, lab: 'musculara', ly: 540 },
-      { x: 1368, y: 650, rx: 30, lab: 'seroasa', ly: 740, lx: 1250 },
+      { x: 1255, y: 450, rx: 210, ry: 80, lab: 'musculara', ly: 565 },
+      { x: 1371, y: 650, rx: 10, by: -14, lab: 'seroasa', ly: 740, lx: 1250 },
     ] },
     kick: 'Lama 1 · Pe lama reală · Ob. mic · HE', title: 'Jejunul pe lamă: mucoasa, submucoasa, musculara, seroasa',
     hud: ['poză reală · ob. mic'], anim: false, spec: 'Poza reală (LP 4 oficial), fixă, cu 4 cercuri aprinse pe rând.',
@@ -179,12 +179,13 @@ const S = [
   },
   {
     scene: 'atlas', sceneOpts: { img: 'bro2', W: 1503, H: 808, marks: [
-      { x: 1192, y: 704, rx: 32, lab: 'fibră izolată', ly: 784 },
-      { x: 1050, y: 317, rx: 32, lab: 'fibră izolată', ly: 397 },
+      { x: 1201, y: 722, rx: 62, ry: 22, rot: -0.63, by: -30, lab: 'fibră izolată', ly: 790 },
+      { x: 1050, y: 317, rx: 70, ry: 24, rot: -1.25, by: -52, lab: 'fibră izolată', ly: 412 },
       { x: 236, y: 216, rx: 40, lab: 'fibre în fascicul', ly: 304 },
     ] },
-    kick: 'Lama 1 · Pe lama reală · Ob. mare · HE', title: 'Fibra izolată: fus cu nucleu central; în fascicul, capăt lângă mijloc',
-    hud: ['poză reală · ob. mare'], anim: false, spec: 'Poza reală (LP 4 oficial), fixă, cu 3 cercuri aprinse pe rând.',
+    xtra: 'Broasca e doar în LP. La OSPE lama e intestinul (jejun în LP, ileon în tematică).',
+    kick: 'Lama 1 · Preparat din LP · Vezica urinară de broască · etalare', title: 'Fibra izolată: fus cu nucleu central; în fascicul, capăt lângă mijloc',
+    hud: ['poză reală · etalare'], anim: false, spec: 'Poza reală (LP 4 oficial), fixă, cu 3 cercuri aprinse pe rând.',
     points: [
       { h: 'Fibră izolată', d: ['celulă !!fusiformă!!, citoplasmă eozinofilă, omogenă'] },
       { h: 'Fibră izolată', d: ['**nucleu unic, central, hipocrom, alungit**'] },
@@ -306,8 +307,8 @@ const S = [
   },
   {
     scene: 'atlas', sceneOpts: { img: 'st3', W: 966, H: 604, marks: [
-      { x: 443, y: 298, rx: 16, lab: 'disc clar', ly: 360, lx: 300 },
-      { x: 459, y: 209, rx: 16, lab: 'disc întunecat', ly: 150, lx: 320 },
+      { x: 444, y: 296, rx: 18, ry: 7, rot: 0.52, lab: 'disc clar', ly: 360, lx: 300 },
+      { x: 459, y: 209, rx: 18, ry: 7, rot: 0.52, lab: 'disc întunecat', ly: 150, lx: 320 },
       { x: 861, y: 124, rx: 24, lab: 'citoplasmă eozinofilă, heterogenă', ly: 200, lx: 740 },
     ] },
     kick: 'Lama 2 · Pe lama reală · Ob. mare · HE', title: 'Striațiile transversale: discuri clare și întunecate, alternând',
@@ -323,8 +324,8 @@ const S = [
       { x: 745, y: 365, rx: 36, lab: 'fibră secționată transversal', ly: 449 },
       { x: 860, y: 292, rx: 24, lab: 'nucleu periferic', ly: 364 },
       { x: 269, y: 524, rx: 36, lab: 'fibră secționată transversal', ly: 608 },
-      { x: 1090, y: 510, rx: 36, lab: 'câmpuri Cohnheim', ly: 594 },
-      { x: 369, y: 1104, rx: 36, lab: 'câmpuri Cohnheim', ly: 1188 },
+      { x: 1125, y: 500, rx: 36, lab: 'câmpuri Cohnheim', ly: 584 },
+      { x: 410, y: 1150, rx: 36, lab: 'câmpuri Cohnheim', ly: 1040 },
     ] },
     kick: 'Lama 2 · Pe lama reală · Ob. mare · HE', title: 'Fibre striate de-a curmezișul și câmpurile Cohnheim',
     hud: ['poză reală · ob. mare'], anim: false, spec: 'Poza reală (LP 4 oficial), fixă, cu 5 cercuri aprinse pe rând.',
@@ -343,7 +344,7 @@ const S = [
       { x: 684, y: 263, rx: 36, lab: 'striații transversale', ly: 347 },
       { x: 1013, y: 694, rx: 36, lab: 'striații transversale', ly: 778 },
     ] },
-    kick: 'Lama 2 · Pe lama reală · Limba, hematoxilină ferică', title: 'Hematoxilina ferică scoate în evidență striațiile',
+    kick: 'Lama 2 · Pe lama reală · Limba, hematoxilină ferică', title: 'Limba în hematoxilină ferică: striații longitudinale și transversale',
     hud: ['poză reală · HF'], anim: false, spec: 'Poza reală (LP 4 oficial), fixă, cu 4 cercuri aprinse pe rând.',
     points: [
       { h: 'Striații longitudinale', d: ['aspect striat longitudinal al sarcoplasmei'] },
@@ -411,10 +412,10 @@ const S = [
 
 const P = (img, cap) => ({ img, cap });
 const INS = {
-  neLow: [P('z_jej1_2', 'Musculara pe lamă'), P('z_jej1_0', 'Mucoasa pe lamă'), P('z_jej1_2', 'Musculara pe lamă'), P('z_jej1_3', 'Seroasa pe lamă')],
+  neLow: [P('z_jej1_2', 'Musculara pe lamă'), P('z_jej1_0', 'Mucoasa pe lamă'), P('z_jej1_2', 'Musculara pe lamă'), P('z_jej1_3', 'Stratul extern și seroasa (la margine)')],
   neLayers: [P('z_jej2_0', 'Stratul intern pe lamă'), P('z_jej2_1', 'Stratul extern pe lamă')],
   neWhy: [P('z_jej2_0', 'Intern: fibre pe lung'), P('z_jej2_1', 'Extern: fibre rotunde'), P('jej2', 'Cele două straturi')],
-  neFiber: [P('z_bro2_0', 'Fibra izolată pe lamă'), P('z_bro2_1', 'Citoplasma omogenă'), P('z_bro2_1', 'Nucleul central'), P('z_bro2_2', 'Fibre în fascicul')],
+  neFiber: [P('z_bro2_0', 'Fibra izolată pe lamă (vezica de broască)'), P('z_bro2_1', 'Citoplasma omogenă (vezica de broască)'), P('z_bro2_1', 'Nucleul central (vezica de broască)'), P('z_bro2_2', 'Fibre în fascicul (vezica de broască)')],
   neBro: [P('bro1', 'Vezica de broască, etalată'), P('bro1', 'Fără mucoasă'), P('z_bro1_0', 'Fibră izolată'), P('z_bro1_4', 'Fascicule în rețea')],
   stLow: [P('z_lim1_0', 'Fibre pe lung'), P('z_st1_0', 'Marginea fibrei'), P('z_st1_2', 'Sarcoplasma'), P('z_lim1_2', 'Țesut conjunctiv')],
   stLong: [P('z_st1_2', 'Sarcoplasma heterogenă'), P('z_st2_0', 'Colonetele Leydig'), P('z_st3_1', 'Discuri clare și întunecate'), P('z_st1_0', 'Nuclei periferici')],
@@ -446,7 +447,7 @@ export const NIVELE = [
     id: 'neted', titlu: 'Mușchiul neted', minute: 15,
     slides: sl('neLow', 'neLayers', 'neWhy', 'neFiber', 'neBro', 'at-jej1', 'at-jej2', 'at-bro1', 'at-bro2', 'dd-ne', 'script-ne'),
     statie: statie('at-jej1', [
-      I('Recunoașterea', 'țesut muscular neted, jejun, colorație HE', 'neLow', { elim: true }),
+      I('Recunoașterea', 'țesut muscular neted, jejun (în tematică: ileon), colorație HE', 'neLow', { elim: true }),
       I('Ob. mic', 'secțiune transversală prin jejun', 'script-ne'),
       I('Ob. mic', 'cele patru tunici ale peretelui intestinal: mucoasa, submucoasa, musculara, seroasa', 'neLow'),
       I('Ob. mic', 'musculara: țesut muscular neted, în două straturi suprapuse', 'neLow'),
