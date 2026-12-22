@@ -499,12 +499,42 @@
       "tip": "lp",
       "modul": 2,
       "title": "LP 1 · Neurotransmițători. Stimulante centrale",
-      "sub": "formă nouă, pe barem: sinapsa și mediatorii pe scurt (3 slide-uri), clasele și indicațiile, mecanismele amfetaminei, cocainei și cafeinei, reacțiile adverse, cele 2 cazuri clinice cu răspunsul pe noțiuni · tema OSPE 3 · recapitulare la final, cu fișele de barem (sl. 18–24)",
-      "slides": 24,
-      "path": "lp/farma-lp01-anim/index.html",
+      "sub": "în forma de barem: sinapsa și mediatorii pe scurt, amfetamina și derivații ei, cocaina și cafeina, intoxicația acută, toleranța și dependența, cele 2 cazuri clinice · tema OSPE 3 · un nivel pe clasă, cu stația lui la final · runda de stații în loc de recapitulare",
+      "slides": 22,
+      "path": "lp/farma-lp01-nivele/index.html",
       "added": "2026-12-11",
-      "updated": "2026-12-19",
-      "ord": 10
+      "updated": "2026-12-22",
+      "ord": 10,
+      "nivele": {
+        "id": "farma-lp01",
+        "path": "lp/farma-lp01-nivele/index.html",
+        "lista": [
+          [
+            "baza",
+            "Baza: sinapsa",
+            9,
+            0
+          ],
+          [
+            "amfetamina",
+            "Amfetamina și derivații ei",
+            15,
+            15
+          ],
+          [
+            "cocaina-cafeina",
+            "Cocaina și cafeina",
+            11,
+            15
+          ],
+          [
+            "intoxicatia",
+            "Intoxicația acută",
+            15,
+            15
+          ]
+        ]
+      }
     },
     {
       "id": "farma-lp02-anim",
