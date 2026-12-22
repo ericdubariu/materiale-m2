@@ -440,12 +440,60 @@
       "tip": "lp",
       "modul": 2,
       "title": "LP 2 · Anestezice locale și generale. Parkinson și Alzheimer",
-      "sub": "formă nouă, pe barem: anestezicele locale (tipuri, esteri și amide, mecanismul, pH-ul, reacțiile adverse), anestezicele generale (GABA-A, tiopental, midazolam, propofol, ketamină), antiparkinsonienele, medicația bolii Alzheimer, cele 5 cazuri clinice cu răspunsul pe noțiuni · temele OSPE 1, 2 și 4 · recapitulare la final, cu fișele de barem (sl. 31–41)",
-      "slides": 41,
-      "path": "lp/farma-lp02-anim/index.html",
+      "sub": "în forma de barem: anestezicele locale (tipuri, esteri și amide, mecanismul, pH-ul, reacțiile adverse, toxicitatea sistemică), anestezicele generale (GABA-A, tiopental, midazolam, propofol, ketamină), antiparkinsonienele, medicația bolii Alzheimer, cele 5 cazuri clinice · temele OSPE 1, 2 și 4 · un nivel pe clasă, cu stația lui la final · runda de stații în loc de recapitulare",
+      "slides": 38,
+      "path": "lp/farma-lp02-nivele/index.html",
       "added": "2026-12-11",
-      "updated": "2026-12-19",
-      "ord": 20
+      "updated": "2026-12-22",
+      "ord": 20,
+      "nivele": {
+        "id": "farma-lp02",
+        "path": "lp/farma-lp02-nivele/index.html",
+        "lista": [
+          [
+            "locale",
+            "Anestezicele locale",
+            15,
+            17
+          ],
+          [
+            "locale-riscuri",
+            "Anestezice locale: riscurile",
+            13,
+            15
+          ],
+          [
+            "gabaa",
+            "Anestezice pe GABA-A",
+            15,
+            17
+          ],
+          [
+            "ketamina",
+            "Ketamina și inhalatoriile",
+            11,
+            13
+          ],
+          [
+            "levodopa",
+            "Parkinson: levodopa",
+            13,
+            14
+          ],
+          [
+            "agonisti",
+            "Parkinson: agoniștii, rețeta",
+            11,
+            12
+          ],
+          [
+            "alzheimer",
+            "Medicația bolii Alzheimer",
+            15,
+            14
+          ]
+        ]
+      }
     },
     {
       "id": "farma-lp03-anim",
@@ -453,12 +501,54 @@
       "tip": "lp",
       "modul": 2,
       "title": "LP 3 · Antipsihotice. Antiepileptice",
-      "sub": "formă nouă, pe barem: antipsihoticele (cele 4 căi dopaminergice, tipice și atipice, reacțiile adverse, sindromul neuroleptic malign, prolactina, sindromul metabolic, clozapina), antiepilepticele (tipurile de crize, mecanismele, indicațiile diferențiate, citocromul P450, sarcina), cele 4 cazuri clinice cu răspunsul pe noțiuni · temele OSPE 5 și 6 · recapitulare la final, cu fișele de barem (sl. 33–41)",
-      "slides": 41,
-      "path": "lp/farma-lp03-anim/index.html",
+      "sub": "în forma de barem: antipsihoticele (cele 4 căi dopaminergice, tipice și atipice, reacțiile adverse, sindromul neuroleptic malign, prolactina, sindromul metabolic, clozapina), antiepilepticele (tipurile de crize, mecanismele, indicațiile diferențiate, citocromul P450, sarcina), cele 4 cazuri clinice · temele OSPE 5 și 6 · un nivel pe clasă, cu stația lui la final · runda de stații în loc de recapitulare",
+      "slides": 39,
+      "path": "lp/farma-lp03-nivele/index.html",
       "added": "2026-12-11",
       "updated": "2026-12-22",
-      "ord": 30
+      "ord": 30,
+      "nivele": {
+        "id": "farma-lp03",
+        "path": "lp/farma-lp03-nivele/index.html",
+        "lista": [
+          [
+            "antipsihotice",
+            "Antipsihotice: mecanisme",
+            17,
+            17
+          ],
+          [
+            "antipsihotice-riscuri",
+            "Antipsihotice: riscuri",
+            17,
+            14
+          ],
+          [
+            "antiepileptice",
+            "Antiepileptice: mecanisme",
+            15,
+            15
+          ],
+          [
+            "antiepileptice-indicatii",
+            "Antiepileptice: indicații",
+            11,
+            13
+          ],
+          [
+            "antiepileptice-riscuri",
+            "Antiepileptice: riscuri",
+            15,
+            17
+          ],
+          [
+            "epilepsie-cazuri",
+            "Epilepsie: cele 3 cazuri",
+            17,
+            16
+          ]
+        ]
+      }
     },
     {
       "id": "farma-lp04-anim",
