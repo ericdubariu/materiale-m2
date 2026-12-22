@@ -1,4 +1,4 @@
-// Logica nivelului de probă: „spui întâi”, stația cu bifat, contorul de stații spuse și cufărul.
+// Logica nivelului: stația spusă cu voce tare (cu bifat), contorul de stații spuse și cufărul.
 // Nimic nu pleacă din browser: contorul stă în localStorage, pe dispozitivul celui care învață.
 import { LEVEL } from './slides.js';
 
@@ -49,57 +49,30 @@ function rollDrop(st) {
   return pool[Math.floor(Math.random() * pool.length)];
 }
 
-/* ---------- „spui întâi” ---------- */
-let opened = false, dir = 1, pts = [], realTitle = '';
+/* ---------- legătura cu motorul ---------- */
 let station = null;   // starea stației curente
 let lastRun = null;   // rezultatul ultimei stații spuse (pentru slide-ul final)
 let fin = null;       // starea slide-ului final
-
-function setDone(cur) {
-  document.body.classList.add('nv-done');
-  if (realTitle) $('title').textContent = realTitle;
-}
 
 export const NV = {
   init() { applySkin(load().skin); },
 
   // un slide nou a fost randat
-  show(cur, pointEls) {
-    const s = cur.spec; pts = pointEls; opened = false; station = null; fin = null;
+  show(cur) {
+    const s = cur.spec; station = null; fin = null;
     const b = document.body;
-    b.classList.toggle('nv-ask', !!s.ask); b.classList.toggle('nv-blind', s.ask === 'blind');
-    b.classList.remove('nv-done', 'nv-hide'); b.classList.toggle('nv-station', !!s.station); b.classList.toggle('nv-fin', !!s.finish);
-    realTitle = '';
-    if (s.ask && !/\?$/.test(s.title)) { realTitle = s.title; $('title').textContent = 'Spune întâi ce știi, apoi →'; }
+    b.classList.toggle('nv-station', !!s.station); b.classList.toggle('nv-fin', !!s.finish);
     if (cur.i === 0) { const st = load(); if (st.total) $('hud').insertAdjacentHTML('beforeend', `<span class="chip">stații spuse: <b>${st.total}</b></span>`); }
     if (s.station) buildStation(s.station);
     if (s.finish) buildFinish();
   },
 
-  // punctul activ s-a schimbat
-  active(pi, cur) {
-    const s = cur.spec; if (!s.ask) return;
-    const back = dir < 0; dir = 1;
-    pts.forEach((e, k) => { if (k <= pi) e.classList.add('seen'); if (k < pi || (back && k <= pi)) e.classList.add('open'); });
-    opened = pi < 0 ? false : pts[pi].classList.contains('open');
-    document.body.classList.toggle('nv-hide', !opened);
-    if (opened && pi === pts.length - 1) setDone(cur);
-  },
+  active() { /* nimic: slide-urile de învățat se citesc normal, fără text ascuns */ },
 
   // săgeata: true = am consumat-o aici
-  step(d, cur) {
-    dir = d;
+  step(d) {
     if (station && stationStep(d)) return true;
     if (fin && finishStep(d)) return true;
-    const s = cur.spec;
-    if (s.ask && d > 0) {
-      const pi = cur.beats[cur.k].i;
-      if (pi >= 0 && !opened) {
-        opened = true; pts[pi].classList.add('open'); document.body.classList.remove('nv-hide');
-        if (pi === pts.length - 1) setDone(cur);
-        return true;
-      }
-    }
     return false;
   },
 

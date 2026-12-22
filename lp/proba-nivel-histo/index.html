@@ -141,16 +141,7 @@ body.quiz b.key{color:inherit!important}
 #moreHint{position:absolute;right:4px;z-index:2;font:700 10.5px/1 var(--f-ui);letter-spacing:.04em;color:#fff;background:var(--histo);padding:5px 9px;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.45);opacity:0;transition:opacity .3s;pointer-events:none}
 #txt.more #moreHint{opacity:.92}
 
-/* ===== nivel de probă: „spui întâi”, stația, finalul ===== */
-body.nv-ask .pt:not(.seen){opacity:0}
-body.nv-ask .pt{transition:background .35s,box-shadow .35s,opacity .3s}
-body.nv-ask .pt.seen:not(.open) p{filter:blur(7px);user-select:none}
-body.nv-blind .pt.seen:not(.open) h3{filter:blur(7px);user-select:none}
-body.nv-ask .pt p,body.nv-ask .pt h3{transition:filter .25s}
-body.nv-ask:not(.nv-done) #body .box,body.nv-ask:not(.nv-done) #foot{opacity:0}
-body.nv-ask #body .box,body.nv-ask #foot{transition:opacity .3s}
-body.nv-hide .lbl,body.nv-hide #phase{opacity:0!important}
-body.nv-ask:not(.nv-done) #title{color:var(--muted)}
+/* ===== nivel: stația spusă și finalul ===== */
 .nvst,.nvfin{display:flex;flex-direction:column;gap:14px;padding-top:4px}
 .nvclock{display:flex;align-items:baseline;gap:10px}
 .nvclock b{font:800 44px/1 var(--f-display);font-variant-numeric:tabular-nums;color:var(--ink)}
