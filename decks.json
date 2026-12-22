@@ -242,12 +242,54 @@
       "tip": "lp",
       "modul": 2,
       "title": "LP 2 · Analizatorul vizual și electrooculografia",
-      "sub": "globul ocular, sistemul optic, acomodarea, viciile de refracție și cataracta, bancul optic, optotipul, Purkinje-Sanson, reflexul pupilar, pata oarbă, câmpul vizual, iluziile, sacadele și EOG cu BIOPAC · tema OSPE 5 · recapitulare la final (sl. 28–33)",
-      "slides": 33,
-      "path": "lp/fizio-lp02-anim/index.html",
+      "sub": "ochiul, retina și pupila pe scurt, miopia și hipermetropia, astigmatismul, prezbitismul și cataracta, câmpul vizual, mișcările sacadate și electrooculograma · tema OSPE 5 · un nivel pe temă, cu stația lui la final · runda de stații în loc de recapitulare",
+      "slides": 32,
+      "path": "lp/fizio-lp02-nivele/index.html",
       "added": "2026-12-10",
-      "updated": "2026-12-10",
-      "ord": 20
+      "updated": "2026-12-22",
+      "ord": 20,
+      "nivele": {
+        "id": "fizio-lp02",
+        "path": "lp/fizio-lp02-nivele/index.html",
+        "lista": [
+          [
+            "baza",
+            "Baza: ochiul, retina, pupila",
+            10,
+            0
+          ],
+          [
+            "miopie-hipermetropie",
+            "Miopia și hipermetropia",
+            15,
+            12
+          ],
+          [
+            "astigmatism-prezbitism-cataracta",
+            "Astigmatism, prezbitism, cataractă",
+            15,
+            12
+          ],
+          [
+            "camp-vizual",
+            "Câmpul vizual",
+            12,
+            12
+          ],
+          [
+            "sacadele",
+            "Mișcările sacadate",
+            11,
+            11
+          ],
+          [
+            "electrooculograma",
+            "Electrooculograma",
+            11,
+            11
+          ]
+        ]
+      }
     },
     {
       "id": "histo-lp04-anim",
