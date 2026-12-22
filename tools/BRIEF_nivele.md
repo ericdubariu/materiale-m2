@@ -31,4 +31,4 @@ Noțiunile de bifat vin doar din materialul oficial (fișa, baremul, secțiunea 
 - Totul stă pe dispozitivul celui care învață, printr-un singur strat de date (`comun/date.js`). Nimic nu se trimite nicăieri.
 
 ## Tehnic
-Motorul, tema, harta, stația, runda de stații, modul în doi, contorul și cufărul sunt o singură dată în `comun/` (din 22.12.2026). Deck-urile nu le copiază. Cum scrii un deck pe niveluri, câmp cu câmp: **`tools/GHID_motor_nivele.md`**. Modelul complet: `lp/histo-lp03-nivele/`. `lp/proba-nivel-histo/` a fost doar proba de format cu un singur nivel; nu porni de la el.
+Motorul, tema, harta, stația, runda de stații, modul în doi, contorul și cufărul sunt o singură dată în `comun/` (din 22.12.2026). Deck-urile nu le copiază. Cum scrii un deck pe niveluri, câmp cu câmp: **`tools/GHID_motor_nivele.md`**. Modelul complet: `lp/histo-lp03-nivele/`. Proba de format cu un singur nivel (`lp/proba-nivel-histo/`) a fost ștearsă.

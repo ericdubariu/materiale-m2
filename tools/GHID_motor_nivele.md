@@ -10,11 +10,13 @@ Pentru chaturile care fac sau convertesc deck-uri în `lp/<deck>/`. Regulile de 
 |---|---|
 | `lp/<deck>/` (slides.js, scenes2d.js, deck.js, index.html, img/) | chatul materiei |
 | `baza.json`, rândul materiei tale | chatul materiei (vezi „Pe ce se bazează”) |
-| `comun/`, `index.html`, `nou.html`, `cifre.html`, `decks.json`, `tools/` | chatul care ține site-ul. Nu modifica nimic aici. |
+| `comun/`, `index.html`, `cifre.html`, `decks.json`, `tools/` | chatul care ține site-ul. Nu modifica nimic aici. |
 
 Dacă îți lipsește ceva din motor (un tip de stație, un câmp, un desen comun), nu-l cârpești în deck și nu copiezi motorul: scrii ce-ți trebuie în raportul tău, ca să intre în `comun/` pentru toată lumea.
 
 Deck-urile vechi (cu motorul copiat în folder) merg în continuare neschimbate. Se convertesc pe rând, în ordinea din calendar.
+
+**Unde pui deck-ul convertit:** într-un folder nou, `lp/<materie>-lpNN-nivele/`. Când e gata, chatul care ține site-ul îl trece în `decks.json` (pagina principală îl deschide pe el), iar folderul vechi rămâne doar ca redirecționare, ca linkurile vechi să meargă.
 
 ## Fișierele unui deck
 
