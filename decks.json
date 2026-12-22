@@ -219,12 +219,36 @@
       "tip": "lp",
       "modul": 2,
       "title": "LP 4 · Țesutul muscular: neted și striat scheletal",
-      "sub": "Mușchi neted HE (jejun) și mușchi striat scheletal HE (limbă) · atlas pe lamele reale · recapitulare pe sl. 29–33, conspect pe sl. 33",
+      "sub": "Mușchi neted HE (jejun) și mușchi striat scheletal HE (limbă) · un nivel pe lamă, cu stația ei la final · atlas pe lamele reale · script OSPE + DD la fiecare lamă · runda de stații în loc de recapitulare",
       "slides": 33,
-      "path": "lp/histo-lp04-anim/index.html",
+      "path": "lp/histo-lp04-nivele/index.html",
       "added": "2026-12-10",
-      "updated": "2026-12-17",
-      "ord": 40
+      "updated": "2026-12-22",
+      "ord": 40,
+      "nivele": {
+        "id": "histo-lp04",
+        "path": "lp/histo-lp04-nivele/index.html",
+        "lista": [
+          [
+            "baza",
+            "Baza: celule alungite, în fascicule",
+            5,
+            0
+          ],
+          [
+            "neted",
+            "Mușchiul neted",
+            15,
+            15
+          ],
+          [
+            "striat",
+            "Mușchiul striat scheletal",
+            20,
+            14
+          ]
+        ]
+      }
     },
     {
       "id": "fizio-lp03-anim",
@@ -232,8 +256,8 @@
       "tip": "lp",
       "modul": 2,
       "title": "LP 3 · Analizatorul auditiv",
-      "sub": "hipoacuzia de transmisie, de percepție și mixtă, acumetria fonetică, probele Schwabach, Rinne și Weber, audiometria tonală și audiogramele tipice · tema OSPE 6 · recapitulare la final (sl. 15–20)",
-      "slides": 20,
+      "sub": "hipoacuzia de transmisie, de percepție și mixtă, acumetria fonetică, probele Schwabach, Rinne și Weber, audiometria tonală și audiogramele tipice · tema OSPE 6 · un nivel pe temă, cu stația lui la final · runda de stații în loc de recapitulare",
+      "slides": 18,
       "path": "lp/fizio-lp03-nivele/index.html",
       "added": "2026-12-10",
       "updated": "2026-12-22",
