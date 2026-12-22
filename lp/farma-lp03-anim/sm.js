@@ -308,7 +308,7 @@ export function rx({ spec }) {
   const LH = 44; const y0 = 120;
   const hl = o.hl || [];
   return {
-    W: WW, H: HH, home: { x: WW / 2, y: HH / 2, z: 1 }, anchors: (o.anchors || []).map((r) => [50, y0 + r * LH]),
+    W: WW, H: HH, home: { x: WW / 2, y: HH / 2, z: 1 }, anchors: (o.anchors || []).map((r) => [26, y0 + r * LH]),
     phase: (i) => (o.phases || [])[i] || '',
     draw(g, t, b) {
       bg(g, WW, HH);

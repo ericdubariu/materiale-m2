@@ -35,7 +35,7 @@ export function paths({ spec }) {
   // [de, la, eticheta de, eticheta la, culoare, textul efectului]
   const PA = [
     { a: [360, 520], b: [215, 470], n: 'mezolimbică', f: 'VTA → nucleul accumbens', e: 'blocarea D2 → scad simptomele pozitive', col: '#ff6b9a', lo: [0, -34] },
-    { a: [360, 520], b: [205, 310], n: 'mezocorticală', f: 'VTA → cortexul prefrontal', e: 'blocarea D2 → se agravează simptomele negative', col: '#ffb347', lo: [0, -34] },
+    { a: [360, 520], b: [205, 310], n: 'mezocorticală', f: 'VTA → cortexul prefrontal', e: 'tipicele pot agrava simptomele negative', col: '#ffb347', lo: [0, -34] },
     { a: [430, 600], b: [560, 400], n: 'nigrostriatală', f: 'substanța neagră → striat', e: 'blocarea D2 → simptome extrapiramidale', col: '#9be15d', lo: [0, -34] },
     { a: [470, 640], b: [600, 740], n: 'tubero-infundibulară', f: 'hipotalamus → hipofiză', e: 'blocarea D2 → prolactina crește', col: '#7fe8ff', lo: [100, -44] },
   ];
@@ -115,8 +115,8 @@ export function eps() {
   const SEG = [
     { t: 'ore – zile', n: 'Distonia', d: 'spasme musculare: limbă, față, gât, spate\ncrize oculogire (ochii în sus și în afară)', col: '#ffd36e' },
     { t: 'zile – 1 lună', n: 'Acatizia și pseudoparkinsonismul', d: 'acatizie: agitație, nevoia imperioasă de a mișca membrele\npseudoparkinsonism: rigiditate, față „de mască”, bradikinezie, tremor', col: '#ffb347' },
-    { t: 'luni – ani', n: 'Diskinezia tardivă', d: 'mișcări involuntare, ritmice, constante, periorale\npoate fi ireversibilă → se oprește medicația la primul semn', col: '#ff8a8a' },
     { t: 'zile – săptămâni', n: 'Sindromul neuroleptic malign', d: 'confuzie, comă, agitație, rigiditate, convulsii, hipertermie\ncel mai periculos: poate duce la rabdomioliză', col: '#ff6b6b' },
+    { t: 'luni – ani', n: 'Diskinezia tardivă', d: 'mișcări involuntare, ritmice, constante, periorale\npoate fi ireversibilă → se oprește medicația la primul semn', col: '#ff8a8a' },
   ];
   return {
     home: HOME, anchors: [[72, 220], [72, 392], [72, 564], [72, 736]],
@@ -167,7 +167,7 @@ export function nmsdd() {
         txt(g, r[2], 820, y, 19, dif ? '#d9b3ff' : C.cream, { w: dif ? 800 : 600, maxW: 290 });
       });
       box(g, 40, 858, 920, 62, b.i === 2);
-      txt(g, 'ambele pot ajunge la rabdomioliză', 500, 890, 19, C.cream, { w: 700, maxW: 880 });
+      txt(g, 'sindromul neuroleptic malign poate ajunge la rabdomioliză', 500, 890, 19, C.cream, { w: 700, maxW: 880 });
     },
   };
 }
@@ -183,7 +183,7 @@ export function metab() {
     ['colesterol total', '260 mg%', '150–220 mg%', true],
     ['leucocite', '2500/mm³', '4000–10000/mm³', true],
   ];
-  const DRUG = [['olanzapină', 0.95, '#ff8a8a'], ['clozapină', 0.9, '#ff8a8a'], ['quetiapină', 0.6, '#ffd36e'], ['risperidonă', 0.45, '#ffd36e'], ['ziprasidonă', 0.25, '#cfe8d8'], ['aripiprazol', 0.15, '#cfe8d8']];
+  const DRUG = [['olanzapină', 0.95, '#ff8a8a'], ['clozapină', 0.9, '#ff8a8a'], ['aripiprazol', 0.15, '#cfe8d8']];
   return {
     home: HOME, anchors: [[60, 150], [60, 560], [624, 124], [612, 622]],
     draw(g, t, b) {
@@ -282,7 +282,7 @@ export function crize() {
   ];
   const IX = [40, 90, 140, 40, 40, 40, 40, 40, 40, 40];
   return {
-    home: HOME, anchors: [[46, 150], [46, 282], [46, 466], [560, 200], [560, 640]],
+    home: HOME, anchors: [[46, 150], [46, 282], [46, 466], [46, 656], [560, 200]],
     draw(g, t, b) {
       bg(g);
       const act = { 0: [0, 1], 1: [2, 3, 4], 2: [5, 6, 7], 3: [8, 9, 10, 11], 4: [] }[b.i] || [];
@@ -293,12 +293,12 @@ export function crize() {
         else txt(g, s, x + w / 2, y, 18, C.cream, { maxW: w - 10, alpha: a });
       });
       // status epilepticus + faza post-ictală
-      box(g, 560, 100, 420, 380, b.i === 3);
+      box(g, 560, 100, 420, 380, b.i === 4);
       txt(g, 'status epilepticus', 770, 142, 21, C.hi, { maxW: 380 });
       txt(g, 'majoritatea crizelor se termină în 5 minute', 770, 200, 18, C.cream, { maxW: 380 });
       txt(g, 'o criză de 5 minute sau mai mult,\nsau crize repetate fără revenirea completă\na conștienței între ele', 770, 290, 19, C.key, { w: 700, maxW: 380 });
       txt(g, 'convulsiv (de obicei tonico-clonic)\nsau nonconvulsiv (privire prelungită)', 770, 410, 18, C.cream, { maxW: 380 });
-      box(g, 560, 520, 420, 380, b.i === 4);
+      box(g, 560, 520, 420, 380, false);
       txt(g, 'faza post-ictală', 770, 562, 21, C.hi, { maxW: 380 });
       txt(g, 'după criză, de la minute la ore:\noboseală, lentoare, greu de trezit', 770, 650, 19, C.cream, { maxW: 380 });
       txt(g, 'uneori e singurul semn\ncă a existat o criză neobservată', 770, 780, 19, '#ffd36e', { w: 700, maxW: 380 });
@@ -341,7 +341,7 @@ export function aemech({ spec }) {
         txt(g, 'Na⁺', 300, MY - 205, 22, '#8fb8ff');
         if (s1 > 0.02) { const q = mix([90, 870], [300, MY + 8], ease(s1)); const p = new Path2D(); p.roundRect(q[0] - 18, q[1] - 15, 36, 30, 8); g.save(); paint(g, p, BLK, null, null, [q[0] - 18, q[1] - 15, 36, 30], OUT, 4); g.restore(); txt(g, 'antiepilepticul', q[0], q[1] + 118, 18, '#4b1d7a', { w: 800, maxW: 260, stroke: false }); }
         // traseul potențialelor de acțiune care se răresc
-        box(g, 640, 100, 340, 420, b.i === 2);
+        box(g, 640, 100, 340, 420, b.i === 1);
         txt(g, 'potențiale de acțiune', 810, 142, 20, C.hi, { maxW: 300 });
         const nSp = still ? 2 : Math.round(6 - 4 * s2);
         chart(g, 668, 200, 290, 270, (x) => {
@@ -400,7 +400,7 @@ export function aemech({ spec }) {
 export function cyp({ spec }) {
   const o = spec.sceneOpts || {}; const still = !!o.still;
   return {
-    home: HOME, anchors: [[60, 160], [60, 520], [620, 180], [620, 740]],
+    home: HOME, anchors: [[60, 160], [60, 520], [620, 180], [40, 650]],
     phase: (i) => ['ficatul și CYP450', 'carbamazepina și fenitoina induc enzima', 'celelalte medicamente dispar mai repede', 'valproatul face invers'][i] || '',
     draw(g, t, b) {
       bg(g);
@@ -423,8 +423,7 @@ export function cyp({ spec }) {
       // valproatul, invers
       box(g, 20, 630, 580, 280, b.i === 3);
       txt(g, 'acidul valproic: INHIBITOR enzimatic', 310, 674, 20, C.hi, { maxW: 540 });
-      txt(g, 'încetinește metabolizarea celorlalte medicamente\n→ concentrațiile lor cresc, cu risc de toxicitate', 310, 760, 19, C.cream, { maxW: 540, alpha: still ? 1 : 0.35 + 0.65 * s3 });
-      txt(g, 'de aceea asocierea valproat + carbamazepină\nse urmărește prin dozare plasmatică', 310, 860, 18, '#ffd36e', { maxW: 540, alpha: still ? 1 : 0.35 + 0.65 * s3 });
+      txt(g, 'efect inhibitor enzimatic\nasupra citocromului P450', 310, 770, 19, C.cream, { maxW: 540, alpha: still ? 1 : 0.35 + 0.65 * s3 });
       // vitaminele scăzute
       box(g, 620, 630, 360, 280, false);
       txt(g, 'carbamazepina, în plus', 800, 674, 19, C.hi, { maxW: 320 });
@@ -454,7 +453,7 @@ export function preg() {
         txt(g, 'teratogen', 222, y + 70, 17, C.key, { w: 700, maxW: 260, alpha: a });
       });
       box(g, 30, 800, 940, 110, b.i === 3);
-      txt(g, 'sfatul: sarcina se planifică din timp, cu medicul · acid folic înainte de concepție · se trece pe monoterapie, la doza minimă eficace · nu se oprește tratamentul singură', 545, 856, 19, C.cream, { maxW: 810 });
+      txt(g, 'sfatul (presupus, nu e în LP): sarcina se planifică din timp, cu medicul · tratamentul nu se oprește de la sine', 545, 856, 19, C.cream, { maxW: 810 });
     },
   };
 }

@@ -29,8 +29,10 @@ export function harta({ spec }) {
 }
 
 /* =================================================== FORMATUL OSPE OFICIAL: fișa, baremul, regula +50%, 7 min */
-export function ospeOff() {
-  const SUB = [['1', ['a · 1,5 p', 'b · 0,5 p']], ['2', ['a · 0,5 p', 'b · 1 p', 'c · 2 p', 'd · 1,5 p']], ['3', ['a · 2 p']]];
+export function ospeOff({ spec } = {}) {
+  const oo = (spec && spec.sceneOpts) || {};
+  const SUB = oo.sub || [['1', ['a · 1,5 p', 'b · 0,5 p']], ['2', ['a · 0,5 p', 'b · 1 p', 'c · 2 p', 'd · 1,5 p']], ['3', ['a · 2 p']]];
+  const NP = oo.np || '0,75 p';
   return {
     home: HOME, anchors: [[60, 70], [600, 70], [600, 470], [60, 760]],
     phase: (i) => ['fișa cu subpuncte', 'baremul pe noțiuni', 'regula +50%', '7 minute · 9 + 1 p'][i] || '',
@@ -53,7 +55,7 @@ export function ospeOff() {
       // baremul
       panel(g, 580, 50, 390, 380, { stroke: on(1) ? C.hi : 'rgba(255,225,180,.2)', lw: on(1) ? 5 : 3 });
       txt(g, 'baremul: pe noțiuni', 775, 90, 23, C.hi);
-      [['noțiunea 1', '0,75 p'], ['noțiunea 2', '0,75 p']].forEach(([l, p], k) => { pill(g, 720, 160 + k * 80, 200, 56, K.stage[1], l, { size: 19 }); txt(g, p, 885, 160 + k * 80, 22, C.cream); });
+      [['noțiunea 1', NP], ['noțiunea 2', NP]].forEach(([l, p], k) => { pill(g, 720, 160 + k * 80, 200, 56, K.stage[1], l, { size: 19 }); txt(g, p, 885, 160 + k * 80, 22, C.cream); });
       txt(g, 'subpunct = 0 / parțial / maxim', 775, 340, 18, C.cream, { w: 700 });
       txt(g, 'contează noțiunea, nu lungimea', 775, 385, 18, C.dim, { w: 700 });
       // regula +50%
@@ -88,7 +90,7 @@ export function fisa({ spec }) {
         if (on) { g.save(); g.fillStyle = 'rgba(255,207,80,.4)'; g.beginPath(); g.roundRect(40, y + 6, 520, rh - 12, 12); g.fill(); g.restore(); }
         g.save(); g.globalAlpha = a;
         pill(g, 80, y + rh / 2, 54, 54, K.stage[o.stage ?? 0], r.l, { size: 26, r: 27 });
-        txt(g, r.t, 322, y + rh / 2 - (r.n ? 14 : 0), 19, '#3d2a1a', { stroke: false, w: 700, maxW: 398 });
+        txt(g, r.t, 330, y + rh / 2 - (r.n ? 14 : 0), 19, '#3d2a1a', { stroke: false, w: 700, maxW: 420 });
         for (let j = 0; j < (r.n || 0); j++) dot(g, 140 + j * 30, y + rh / 2 + 26, 10, b.i > k || on ? K.stage[3] : '#d8c8b0', { ow: 3 });
         if (r.n) txt(g, `${r.n} ${r.n === 1 ? 'noțiune' : 'noțiuni'}`, 150 + r.n * 30, y + rh / 2 + 26, 16, '#7a3d10', { stroke: false, align: 'left', w: 700 });
         g.restore();
@@ -102,14 +104,13 @@ export function fisa({ spec }) {
 
 /* =================================================== RECAPITULARE PE BENZI (coloana îngustă) */
 export function recapT({ spec }) {
-  // TOP: lasă liber capul pânzei, unde stau chipsurile HUD
-  const R = spec.sceneOpts.rows; const WW = 600, HH = 897, TOP = 72; const BH = Math.min(118, (HH - 12 - TOP) / R.length - 8);
+  const R = spec.sceneOpts.rows; const WW = 600, HH = 897; const BH = Math.min(118, (HH - 24) / R.length - 8);
   return {
-    W: WW, H: HH, home: { x: WW / 2, y: HH / 2, z: 1 }, anchors: R.map((_, k) => [30, TOP + k * (BH + 8) + 22]),
+    W: WW, H: HH, home: { x: WW / 2, y: HH / 2, z: 1 }, anchors: R.map((_, k) => [30, 12 + k * (BH + 8) + 22]),
     draw(g, t, b) {
       bg(g, WW, HH);
       R.forEach(([si, l, h], k) => {
-        const y = TOP + k * (BH + 8); const on = b.i === k; const a = b.i < 0 || on ? 1 : 0.5;
+        const y = 12 + k * (BH + 8); const on = b.i === k; const a = b.i < 0 || on ? 1 : 0.5;
         panel(g, 12, y, 576, BH, { fill: on ? 'rgba(255,207,133,.15)' : 'rgba(255,236,200,.06)', stroke: on ? C.hi : 'rgba(255,225,180,.2)', lw: on ? 5 : 3, alpha: a });
         pill(g, 80, y + BH / 2, BH * 0.55, BH * 0.55, K.stage[si], l, { size: BH * 0.28, r: BH * 0.27, alpha: a });
         txt(g, h, 340, y + BH / 2, 21, C.cream, { alpha: a, maxW: 430 });
