@@ -1,7 +1,11 @@
 /* PAGINILE SITE-ULUI (pagina principală, cifrele): așezarea. Culorile și fonturile vin din tema.css.
    Telefon → tabletă → laptop → monitor mare: o singură coloană care se lărgește, fără pagini separate. */
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{background:transparent}
+html{background:#000}
 body{font-size:15px;line-height:1.5;min-height:100vh;min-height:100dvh}
+/* peste stele, tot ce are text stă pe negru plin */
+.acum a,.acum div.c,a.deck,.baza .p,.caseta,.ex,.pastila,.cf,.rel a,.rz,.rotund{background-color:var(--negru)}
 body.viewing{overflow:hidden}
 a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px) 96px}
@@ -39,7 +43,7 @@ a{color:inherit}
 .acum b{font:700 clamp(19px,2.2vw,23px)/1.15 var(--f-titlu);letter-spacing:-.01em}
 .acum span{font-size:13.5px;color:var(--gri)}
 .acum b .mare{font:800 44px/1 var(--f-titlu);letter-spacing:-.03em;color:inherit}
-.acum .principal{background:var(--acc);border-color:var(--acc);color:var(--acc-text)}
+.acum a.principal{background:var(--acc);border-color:var(--acc);color:var(--acc-text)}
 .acum .principal small,.acum .principal span{color:var(--acc-text)}
 .acum .principal:hover{border-color:var(--alb)}
 
@@ -50,7 +54,7 @@ a{color:inherit}
 .pastila i{width:10px;height:10px;border-radius:50%;background:var(--acc);flex:none}
 .pastila small{font:600 12px/1 var(--f-text);color:var(--gri)}
 .pastila:hover{border-color:var(--alb)}
-.pastila[aria-pressed="true"],.pastila[aria-selected="true"]{background:var(--alb);color:var(--negru);border-color:var(--alb)}
+.pastila[aria-pressed="true"],.pastila[aria-selected="true"]{background-color:var(--alb);color:var(--negru);border-color:var(--alb)}
 .pastila[aria-pressed="true"] small,.pastila[aria-selected="true"] small{color:var(--negru)}
 .filtre .sep{flex:none;width:1px;height:22px;background:var(--linie-tare);margin:0 4px}
 @media (max-width:760px){.filtre{top:57px}}

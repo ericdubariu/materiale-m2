@@ -3,7 +3,8 @@
 // Nimic de aici nu dă note: se numără stațiile spuse și se arată ce noțiuni au lipsit.
 import { OUTA, clamp, ease } from './kit2d.js';
 import { D } from './date.js';
-import { cul, aplicaCuloare, CULORI } from './tema.js';
+import { cul } from './tema.js';
+import { deschideCufar, cufarDeDeschis, cat, LISTA, GRUPE } from './realizari.js';
 
 const fmt = (sec) => `${Math.floor(sec / 60)}:${String(Math.floor(sec % 60)).padStart(2, '0')}`;
 const ZI = 864e5;
@@ -35,12 +36,32 @@ function codCiteste(text, cheie, niv, n) {
 
 /* ---------- scenele comune ---------- */
 let HARTA = null;   // datele hărții curente, citite de scenă la fiecare cadru
-const CUF = { open: false, t0: 0, col: '#FFD600', n: 0 };
+const CUF = { open: false, t0: 0, r: null };  // r = realizarea arătată deasupra cufărului
+// stele pe fundalul scenelor de interfață (harta, cufărul): fiecare pâlpâie în ritmul ei, unele stau fixe
+const STELE = Array.from({ length: 70 }, (_, k) => { const r = (n) => { const x = Math.sin(k * 127.1 + n * 311.7) * 43758.5453; return x - Math.floor(x); }; return [r(1) * 1700 - 350, r(2) * 1300 - 180, 1.2 + r(3) * 2.6, r(4) < 0.3 ? 0 : 0.25 + r(5) * 0.9, r(6) * 6.28]; });
+function stele(g, t) { g.save(); g.fillStyle = '#fff'; for (const [x, y, r, w, f] of STELE) { g.globalAlpha = w ? 0.15 + 0.75 * (0.5 + 0.5 * Math.sin(t * w + f)) ** 2 : 0.55; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); } g.restore(); }
+const RAR = { comun: '#FFFFFF', rar: '#00B7FF', epic: '#B14DFF', legendar: '#FFD600' };
+// semnul fiecărei grupe de realizări, desenat în negru pe medalion (în jurul lui 0,0, raza ~40)
+function semn(g, grup) {
+  g.save(); g.strokeStyle = '#000'; g.fillStyle = '#000'; g.lineWidth = 11; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath();
+  if (grup === 'pasi') { g.moveTo(-26, 0); g.lineTo(26, 0); g.moveTo(6, -22); g.lineTo(28, 0); g.lineTo(6, 22); g.stroke(); }
+  else if (grup === 'timp') { g.arc(0, 0, 34, 0, 7); g.moveTo(0, -18); g.lineTo(0, 0); g.lineTo(14, 10); g.stroke(); }
+  else if (grup === 'niveluri') { for (const y of [-22, 0, 22]) { g.moveTo(-28 + (y + 22) / 4, y); g.lineTo(28 - (y + 22) / 4, y); } g.stroke(); }
+  else if (grup === 'statii') { g.roundRect(-13, -38, 26, 46, 13); g.fill(); g.beginPath(); g.arc(0, -2, 27, 0.12 * Math.PI, 0.88 * Math.PI); g.moveTo(0, 26); g.lineTo(0, 38); g.stroke(); }
+  else if (grup === 'zile') { g.moveTo(0, -38); g.bezierCurveTo(34, -8, 30, 36, 0, 36); g.bezierCurveTo(-30, 36, -30, 6, -12, -10); g.bezierCurveTo(-8, 4, 2, 0, 0, -38); g.fill(); }
+  else if (grup === 'ritm') { g.moveTo(10, -40); g.lineTo(-20, 6); g.lineTo(0, 6); g.lineTo(-10, 40); g.lineTo(22, -8); g.lineTo(2, -8); g.closePath(); g.fill(); }
+  else if (grup === 'materii') { for (const [x, y] of [[-18, -18], [18, -18], [-18, 18], [18, 18]]) { g.moveTo(x + 12, y); g.arc(x, y, 12, 0, 7); } g.fill(); }
+  else if (grup === 'repetat') { g.arc(0, 0, 28, -0.3 * Math.PI, 1.25 * Math.PI); g.stroke(); g.beginPath(); g.moveTo(8, -40); g.lineTo(22, -22); g.lineTo(0, -16); g.closePath(); g.fill(); }
+  else if (grup === 'noroc') { for (const [x, y] of [[0, -17], [17, 0], [0, 17], [-17, 0]]) { g.moveTo(x + 15, y); g.arc(x, y, 15, 0, 7); } g.fill(); }
+  else { g.font = '800 78px "Bricolage Grotesque", Inter, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('?', 0, 4); }
+  g.restore();
+}
 function nvHarta() {
   const pos = (n) => Array.from({ length: n + 1 }, (_, k) => [k ? (k % 2 ? 790 : 210) : 500, 850 - (n ? k / n : 0) * 710]);
   return {
     home: { x: 500, y: 467, z: 1 }, anchors: [], labels: [],
     draw(g, t) {
+      stele(g, t);
       const H = HARTA; if (!H) return; const P = pos(H.niv.length); const c = cul('acc');
       const line = new Path2D(); line.moveTo(P[0][0], P[0][1]);
       for (let k = 1; k < P.length; k++) { const a = P[k - 1], d = P[k]; line.bezierCurveTo(a[0], a[1] - 70, d[0], d[1] + 70, d[0], d[1]); }
@@ -67,27 +88,38 @@ function nvCufar() {
   return {
     home: { x: 500, y: 467, z: 1 }, anchors: [], labels: [],
     draw(g, t) {
-      const open = CUF.open; const k = open ? ease(clamp((performance.now() - CUF.t0) / 900)) : 0;
-      const col = CUF.col, cx = 500, cy = 560, w = 380, h = 220;
-      if (open) {
-        g.save(); g.translate(cx, cy - h / 2 - 10);
-        for (let r = 0; r < 9; r++) {
-          const a = -Math.PI + (r + 0.5) * (Math.PI / 9); const L = (270 + 60 * Math.sin(t * 2 + r)) * k;
-          g.strokeStyle = col; g.lineWidth = 22; g.lineCap = 'round'; g.globalAlpha = 0.9; g.setLineDash([L * 0.55, 40]); g.beginPath(); g.moveTo(Math.cos(a) * 60, Math.sin(a) * 60); g.lineTo(Math.cos(a) * (60 + L), Math.sin(a) * (60 + L)); g.stroke();
-        }
+      stele(g, t);
+      const open = CUF.open; const dt = (performance.now() - CUF.t0) / 1000; const k = open ? ease(clamp(dt / 0.9)) : 0;
+      const col = (CUF.r && RAR[CUF.r.rar]) || '#FFD600', cx = 500, cy = 640, w = 360, h = 200;
+      const tr = open ? 0 : Math.sin(t * 9) * (Math.sin(t * 1.3) > 0.7 ? 5 : 0); // din când în când cufărul închis tresare
+      g.save(); g.translate(tr, 0);
+      if (open) { // razele și scânteile
+        g.save(); g.translate(cx, cy - h / 2 - 10); g.lineCap = 'round';
+        for (let r = 0; r < 11; r++) { const a = -Math.PI + (r + 0.5) * (Math.PI / 11); const L = (300 + 70 * Math.sin(t * 2 + r)) * k; g.strokeStyle = col; g.lineWidth = 16; g.globalAlpha = 0.85; g.setLineDash([L * 0.5, 46]); g.lineDashOffset = -t * 60; g.beginPath(); g.moveTo(Math.cos(a) * 70, Math.sin(a) * 70); g.lineTo(Math.cos(a) * (70 + L), Math.sin(a) * (70 + L)); g.stroke(); }
+        g.setLineDash([]); g.fillStyle = '#fff';
+        for (let p = 0; p < 26; p++) { const a = -Math.PI * (0.08 + 0.84 * ((p * 0.618) % 1)), v = 240 + (p % 7) * 60, u = (dt * 0.7 + p * 0.13) % 1.6; const x = Math.cos(a) * v * u, y = Math.sin(a) * v * u + 220 * u * u; g.globalAlpha = clamp(1.2 - u); g.beginPath(); g.arc(x, y, 5 + (p % 3) * 2, 0, 7); g.fill(); }
         g.restore();
       }
-      g.save(); g.lineJoin = 'round'; g.strokeStyle = OUTA;
-      if (open) { g.fillStyle = col; g.lineWidth = 8; g.beginPath(); g.ellipse(cx, cy - h / 2, w / 2 - 14, 34 * k, 0, 0, 7); g.fill(); g.stroke(); }
+      g.lineJoin = 'round'; g.strokeStyle = OUTA;
+      if (open) { g.fillStyle = col; g.lineWidth = 8; g.beginPath(); g.ellipse(cx, cy - h / 2, w / 2 - 14, 32 * k, 0, 0, 7); g.fill(); g.stroke(); }
       g.fillStyle = '#FF8A00'; g.lineWidth = 10; g.beginPath(); g.roundRect(cx - w / 2, cy - h / 2, w, h, 18); g.fill(); g.stroke();
-      for (const dx of [-120, 120]) { g.fillStyle = '#FFD600'; g.beginPath(); g.roundRect(cx + dx - 20, cy - h / 2, 40, h, 4); g.fill(); g.lineWidth = 7; g.stroke(); }
-      g.save(); g.translate(cx, cy - h / 2 - 150 * k); g.rotate(-0.16 * k);
-      g.fillStyle = '#FF8A00'; g.lineWidth = 10; g.beginPath(); g.moveTo(-w / 2 - 10, 0); g.lineTo(-w / 2 - 10, -50); g.quadraticCurveTo(0, -150, w / 2 + 10, -50); g.lineTo(w / 2 + 10, 0); g.closePath(); g.fill(); g.stroke();
-      for (const dx of [-120, 120]) { g.fillStyle = '#FFD600'; g.lineWidth = 7; g.beginPath(); g.rect(dx - 20, -92, 40, 92); g.fill(); g.stroke(); }
+      for (const dx of [-115, 115]) { g.fillStyle = '#FFD600'; g.beginPath(); g.roundRect(cx + dx - 19, cy - h / 2, 38, h, 4); g.fill(); g.lineWidth = 7; g.stroke(); }
+      g.save(); g.translate(cx - w / 2 - 10, cy - h / 2); g.rotate(-1.15 * k); // capacul se dă pe spate, din balama
+      g.fillStyle = '#FF8A00'; g.lineWidth = 10; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -46); g.quadraticCurveTo((w + 20) / 2, -140, w + 20, -46); g.lineTo(w + 20, 0); g.closePath(); g.fill(); g.stroke();
+      for (const dx of [-115, 115]) { g.fillStyle = '#FFD600'; g.lineWidth = 7; g.beginPath(); g.rect(w / 2 + 10 + dx - 19, -86, 38, 86); g.fill(); g.stroke(); }
       g.restore();
-      if (!open) { g.fillStyle = '#FFD600'; g.lineWidth = 8; g.beginPath(); g.roundRect(cx - 30, cy - h / 2 - 22, 60, 62, 10); g.fill(); g.stroke(); g.fillStyle = '#000'; g.beginPath(); g.arc(cx, cy - h / 2 + 4, 9, 0, 7); g.fill(); g.fillRect(cx - 4, cy - h / 2 + 6, 8, 18); }
-      if (CUF.n > 1 && !open) { g.fillStyle = '#fff'; g.font = '800 64px "Bricolage Grotesque", Inter, sans-serif'; g.textAlign = 'center'; g.fillText('× ' + CUF.n, cx, cy + h / 2 + 100); }
+      if (!open) { g.fillStyle = '#FFD600'; g.lineWidth = 8; g.beginPath(); g.roundRect(cx - 28, cy - h / 2 - 20, 56, 58, 10); g.fill(); g.stroke(); g.fillStyle = '#000'; g.beginPath(); g.arc(cx, cy - h / 2 + 4, 8, 0, 7); g.fill(); g.fillRect(cx - 4, cy - h / 2 + 6, 8, 16); }
       g.restore();
+      if (open && CUF.r) { // medalionul realizării urcă din cufăr și plutește
+        const u = ease(clamp((dt - 0.35) / 0.8)); if (u > 0) {
+          const y = cy - h / 2 - 20 - 300 * u + Math.sin(t * 1.6) * 8, R = 118 * (0.4 + 0.6 * u);
+          g.save(); g.translate(cx, y); g.rotate(Math.sin(t * 0.9) * 0.05);
+          g.globalAlpha = 0.3; g.strokeStyle = col; g.lineWidth = 6; for (let q = 0; q < 2; q++) { g.beginPath(); g.arc(0, 0, R + 26 + q * 26 + 6 * Math.sin(t * 2 + q), 0, 7); g.stroke(); }
+          g.globalAlpha = 1; g.fillStyle = col; g.strokeStyle = OUTA; g.lineWidth = 12; g.beginPath(); g.arc(0, 0, R, 0, 7); g.fill(); g.stroke();
+          g.strokeStyle = '#000'; g.lineWidth = 4; g.setLineDash([3, 13]); g.lineCap = 'round'; g.beginPath(); g.arc(0, 0, R - 20, 0, 7); g.stroke(); g.setLineDash([]);
+          g.scale(R / 78, R / 78); semn(g, CUF.r.grup); g.restore();
+        }
+      }
     },
   };
 }
@@ -117,12 +149,23 @@ export function creeazaNivele(api, opt = {}) {
   let citit = !!D.get('citit', false);
   let doi = null;                 // null | 'spun' | 'bifez'  (doar cât e pagina deschisă)
   let sel = 0;                    // nivelul ales pe hartă
-  const sec = {};                 // secunde petrecute în fiecare nivel, în sesiunea asta
+  const sec = {};                 // secunde active în fiecare nivel, încă nescrise în jurnal
+  const secTot = {};              // …și cu tot cu cele deja scrise (la plecarea din pagină)
+  const T0 = (() => { try { const v = +sessionStorage.getItem('deschis'); if (v) return v; sessionStorage.setItem('deschis', String(Date.now())); } catch {} return Date.now(); })(); // când a fost deschis site-ul
+  let EXTRA = {};                 // decks.json + examene.json, pentru realizările care depind de ele
+  const iaExtra = () => Promise.all(['decks', 'examene'].map((n) => fetch(new URL(`../${n}.json`, import.meta.url)).then((r) => (r.ok ? r.json() : null)).catch(() => null))).then(([decks, examene]) => { EXTRA = { decks, examene }; });
   const citite = new Set();       // niveluri citite până la capăt în sesiunea asta
   let S = null;                   // starea stației de pe ecran
   let R = null;                   // starea rundei: { rez: [{niv, lipsa:[idx]}] }
   const sesiune = [];             // stațiile spuse de când e pagina deschisă: { niv, lipsa }
   let fin = null;
+  // un LP e „întreg” când fiecare nivel al lui are stația spusă (sau, la cele fără stație, e citit); se scrie o dată pe zi
+  function lpIntreg(n) {
+    const st = D.peNivel(n.deck); const ale = NIV.filter((x) => x.deck === n.deck);
+    if (!ale.every((x) => st[x.id] && (!x.statie || citit || st[x.id].k === 'st'))) return;
+    const azi = new Date().toDateString(); if (D.toate().some((e) => e.k === 'lp' && e.d === n.deck && new Date(e.t).toDateString() === azi)) return;
+    D.adauga({ k: 'lp', d: n.deck, mat: n.mat });
+  }
 
   const stareNiv = (n) => { const e = D.peNivel(n.deck)[n.id]; return e ? { stare: e.k === 'st' ? 'spus' : 'citit', t: e.t } : { stare: '', t: 0 }; };
   const gen = (o) => ({ noIntro: true, anim: false, spec: 'ecran de nivel', gen: true, hud: [], ...o });
@@ -163,7 +206,7 @@ export function creeazaNivele(api, opt = {}) {
   function hartaCorp() {
     const b = $('body'); b.dataset.fix = '1';
     HARTA = { sel, niv: NIV.map((n) => ({ titlu: n.titlu, stare: stareNiv(n).stare })) };
-    const cuf = citit ? 0 : D.cufereInchise();
+    const cuf = !citit && cufarDeDeschis();
     b.innerHTML = `<div class="nvmap">
       <ol class="nvlev">${NIV.map((n, k) => { const st = stareNiv(n); const info = [n.minute ? `~${n.minute} min` : '', doi === 'bifez' ? (n.statie ? `${n.statie.items.length} noțiuni` : 'fără stație') : st.stare === 'spus' ? `stația spusă ${cand(st.t)}` : st.stare === 'citit' ? `citit ${cand(st.t)}` : ''].filter(Boolean).join(' · ');
         return `<li><button type="button" class="nvl nvtap${k === sel ? ' sel' : ''}${st.stare ? ' ' + st.stare : ''}" data-k="${k}"${doi === 'bifez' && !n.statie ? ' disabled' : ''}><span class="nr">${k + 1}</span><span class="t">${esc(multi ? n.scurt + ' · ' + n.titlu : n.titlu)}<small>${esc(info)}</small></span><span class="go">→</span></button></li>`; }).join('')}</ol>
@@ -171,7 +214,7 @@ export function creeazaNivele(api, opt = {}) {
         ${citit ? '' : `<button type="button" class="nvc" id="nvRunda">Runda de stații</button>
         <button type="button" class="nvc${doi ? ' on' : ''}" id="nvDoi">${doi === 'spun' ? 'În doi · spun eu' : doi === 'bifez' ? 'În doi · bifez eu' : 'În doi'}</button>`}
         <button type="button" class="nvc${citit ? ' on' : ''}" id="nvCitit" aria-pressed="${citit}">Doar citit</button>
-        ${cuf ? `<button type="button" class="nvc cuf" id="nvCuf">${cuf === 1 ? 'Un cufăr de deschis' : cuf + ' cufere de deschis'}</button>` : ''}
+        ${cuf ? '<button type="button" class="nvc cuf" id="nvCuf">Cufărul te așteaptă</button>' : ''}
       </div>
       <div class="nvduo" id="nvDuoBox" hidden>
         <button type="button" class="nvc" data-doi="spun">Spun eu, bifează colegul</button>
@@ -278,6 +321,7 @@ export function creeazaNivele(api, opt = {}) {
     st.tot = toate.length; st.lipsa = toate.map((a, k) => (a ? -1 : k)).filter((k) => k >= 0); st.ph = 'gata';
     const ev = { k: 'st', d: st.n.deck, n: st.n.id, mat: st.n.mat, mod: st.n.mod, s: st.tot - st.lipsa.length, tot: st.tot, lipsa: st.lipsa, lt: st.lipsa.map((k) => st.nume[k]), sec: Math.round(st.secs), fel: st.fel };
     if (st.ev) D.schimba(st.ev, ev); else { st.ev = D.adauga(ev).id; sesiune.push({ ni: st.ni, st }); }
+    lpIntreg(st.n);
     if (st.runda && R) { const r = R.rez.find((x) => x.st === st); const lip = st.lipsa.filter((k) => k < items.length); if (r) r.lipsa = lip; else R.rez.push({ st, niv: st.ni, lipsa: lip }); }
     statieCorp();
   }
@@ -308,6 +352,7 @@ export function creeazaNivele(api, opt = {}) {
   function rfinalCorp() {
     const b = $('body'); b.dataset.fix = '1';
     const cu = R.rez.filter((r) => r.lipsa.length); const nsl = faRecitire().length - 1;
+    if (!R.scris && R.rez.length) { R.scris = 1; D.adauga({ k: 'rd', n: R.rez.length, lipsa: R.rez.reduce((a, r) => a + r.lipsa.length, 0) }); }
     b.innerHTML = `<div class="nvst"><div class="nvres"><b>${R.rez.length}</b> ${R.rez.length === 1 ? 'stație spusă' : 'stații spuse'}</div>
       ${cu.length ? cu.map((r) => { const n = NIV[r.niv]; return `<div class="nvmiss"><span>${esc(multi ? n.scurt + ' · ' : '')}${esc(n.titlu)}</span><ul>${r.lipsa.map((k) => `<li>${esc(n.statie.items[k].t)}</li>`).join('')}</ul></div>`; }).join('') : '<p class="nvlead">Nicio noțiune nespusă.</p>'}
       <div class="nvbtns"><button type="button" class="nvb go nvtap" id="nvRecit">${nsl > 0 ? (cu.length ? `Recitește doar ce a lipsit · ${nsl} ${nsl === 1 ? 'slide' : 'slide-uri'}` : 'Mai departe') : 'Gata'} <kbd>→</kbd></button></div></div>`;
@@ -316,33 +361,38 @@ export function creeazaNivele(api, opt = {}) {
   }
 
   /* ---------- finalul de repriză: aici se văd contorul și cuferele, nu între niveluri ---------- */
+  const durata = (sec) => (sec < 3600 ? `${Math.max(1, Math.round(sec / 60))} min` : `${Math.floor(sec / 3600)} h ${Math.round((sec % 3600) / 60)} min`);
   function finalCorp() {
-    const b = $('body'); b.dataset.fix = '1';
-    const rep = D.repriza().filter((e) => e.k === 'st').length, tot = D.statii().length, ser = D.serie(), cuf = D.cufereInchise();
-    CUF.open = false; CUF.n = cuf; fin = { cuf };
+    const b = $('body'); b.dataset.fix = '1'; iaExtra();
+    NV.laPlecare(); // timpul strâns până acum intră în cifre
+    const rep = D.repriza(), nv = rep.filter((e) => e.k === 'niv').length, stn = rep.filter((e) => e.k === 'st').length, azi = D.azi(), ser = D.serie(), cuf = cufarDeDeschis();
+    CUF.open = false; CUF.r = null; fin = { cuf, coada: null };
     const lip = sesiune.filter((x) => x.st.lipsa.some((k) => k < x.st.def.items.length));
     b.innerHTML = `<div class="nvfin">
-      <div class="nvstats"><div><b>${rep}</b><span>${rep === 1 ? 'stație spusă acum' : 'stații spuse acum'}</span></div><div><b>${tot}</b><span>în total</span></div><div><b>${ser.zile}</b><span>${ser.zile === 1 ? 'zi la rând' : 'zile la rând'}</span></div></div>
-      <div id="nvDrop" class="nvdrop">${cuf ? `${cuf === 1 ? 'Ai un cufăr' : 'Ai ' + cuf + ' cufere'}. Deschide: <b>→</b>` : tot ? 'Niciun cufăr de deschis.' : 'Fiecare stație spusă cu voce tare aduce un cufăr.'}</div>
+      <div class="nvstats"><div><b>${nv}</b><span>${nv === 1 ? 'nivel acum' : 'niveluri acum'}${stn ? ` · ${stn} ${stn === 1 ? 'stație' : 'stații'}` : ''}</span></div><div><b>${durata(azi.sec).replace(' min', '')}</b><span>${azi.sec < 3600 ? 'minute active azi' : 'timp activ azi'}</span></div><div><b>${ser.zile}</b><span>${ser.zile === 1 ? 'zi la rând' : 'zile la rând'}</span></div></div>
+      <div id="nvDrop" class="nvdrop">${cuf ? 'Deschide cufărul: <b>→</b>' : 'Cufărul se deschide după ce termini un nivel.'}</div>
       ${lip.length ? `<div class="nvmiss"><span>De reluat data viitoare</span><ul>${lip.map((x) => x.st.lipsa.filter((k) => k < x.st.def.items.length).map((k) => `<li>${esc(x.st.def.items[k].t)}</li>`).join('')).join('')}</ul></div>` : ''}
-      <div class="nvact"><button type="button" class="nvc" id="nvF1">Harta</button><button type="button" class="nvc" id="nvF2">Runda de stații</button><button type="button" class="nvc" id="nvF3">Cifrele</button></div>
+      <div class="nvact"><button type="button" class="nvc" id="nvF1">Harta</button><button type="button" class="nvc" id="nvF2">Runda de stații</button><button type="button" class="nvc" id="nvF3">Cifrele și albumul</button></div>
     </div>`;
+    $('nvDrop').addEventListener('click', () => api.step(1));
     $('nvF1').addEventListener('click', () => NV.laHarta()); $('nvF2').addEventListener('click', () => runda());
     $('nvF3').addEventListener('click', () => { const u = new URL('../cifre.html', import.meta.url).href; if (api.solo) location.href = u; else parent.postMessage({ type: 'lp3d-cifre' }, '*'); });
     api.autoFit();
   }
+  // cufărul: întâi se deschide, apoi fiecare realizare nouă vine pe rând, cu o tastă
   function finalPas(d) {
     if (d < 0) return false;
-    if (!fin || !fin.cuf) return true;
-    const dr = D.deschideCufar(); if (!dr) return true;
-    fin.cuf--; CUF.n = fin.cuf; CUF.t0 = performance.now(); CUF.open = true; CUF.col = dr.prev.startsWith('#') ? dr.prev : '#FFD600';
+    if (!fin) return true;
     const box = $('nvDrop');
-    setTimeout(() => {
-      if (dr.nou) aplicaCuloare(dr.id);
-      const am = D.culori();
-      box.innerHTML = `<span class="nvrar ${dr.rar}">${dr.rar}</span> <b>${esc(dr.nume)}</b><small>${dr.nou ? 'culoare nouă · ' : `o ai de ${am[dr.id]} ori · `}${Object.keys(am).length} din ${CULORI.length} găsite${fin.cuf ? ` · încă ${fin.cuf}: <b>→</b>` : ''}</small>`;
-      if (fin.cuf) setTimeout(() => { CUF.open = false; }, 1400);
-    }, 700);
+    if (fin.cuf) { fin.cuf = false; const r = deschideCufar(EXTRA); fin.coada = [...r.noi]; fin.rez = r; CUF.t0 = performance.now(); CUF.open = true; CUF.r = fin.coada[0] || null; box.classList.add('deschis'); }
+    else if (fin.coada && fin.coada.length) { fin.coada.shift(); CUF.r = fin.coada[0] || null; if (CUF.r) CUF.t0 = performance.now() - 350; }
+    else return true;
+    const r = fin.coada[0], rez = fin.rez, ap = rez.aproape;
+    const aproape = ap ? `<small>Cea mai aproape: <b>${esc(ap.nume)}</b> · ${esc(cat(ap))}</small>` : '';
+    if (r) box.innerHTML = `<span class="nvrar ${r.rar}">${r.rar}</span><span class="nvgr">${esc(GRUPE[r.grup])}</span><b class="nvrz">${esc(r.nume)}</b><small>${esc(r.cum)}</small>${fin.coada.length > 1 ? `<small>încă ${fin.coada.length - 1}: <b>→</b></small>` : `<small>${rez.total} din ${LISTA.length} în album</small>`}`;
+    else box.innerHTML = rez.noi.length ? `<b class="nvrz">${rez.noi.length === 1 ? 'O realizare nouă' : rez.noi.length + ' realizări noi'}</b><small>${rez.total} din ${LISTA.length} în album</small>${aproape}` : `<b class="nvrz">Nimic nou de data asta</b>${aproape}`;
+    box.classList.remove('pop'); void box.offsetWidth; box.classList.add('pop');
+    api.autoFit();
     return true;
   }
 
@@ -365,9 +415,10 @@ export function creeazaNivele(api, opt = {}) {
       // nivelul citit până la capăt intră în jurnal când treci de ultimul lui slide
       if (prev && prev.spec._k === 'slide' && prev.spec._niv != null && !prev.spec._recit && prev.spec._j === prev.spec._nj - 1 && cur.i > prev.i && !citite.has(prev.spec._niv)) {
         const n = NIV[prev.spec._niv]; citite.add(prev.spec._niv);
-        if ((sec[prev.spec._niv] || 0) > 20) D.adauga({ k: 'niv', d: n.deck, n: n.id, mat: n.mat, mod: n.mod, sec: Math.round(sec[prev.spec._niv]) });
+        if ((secTot[prev.spec._niv] || 0) > 20) { D.adauga({ k: 'niv', d: n.deck, n: n.id, mat: n.mat, mod: n.mod, sec: Math.round(sec[prev.spec._niv] || 0) }); sec[prev.spec._niv] = 0; lpIntreg(n); }
       }
       const s = cur.spec;
+      if (s._k === 'slide' && s._niv != null && s._j === 0 && !citite.size && Date.now() - T0 < 120000 && !D.toate().some((e) => e.k === 'f' && e.f === 'din-prima')) D.adauga({ k: 'f', f: 'din-prima' });
       if (s._k === 'statie') statieNoua(s); else S = null;
       if (s._k === 'harta') { sel = clamp(prev && prev.spec._niv != null ? prev.spec._niv : urmatorulNefacut(), 0, NIV.length - 1); }
     },
@@ -395,7 +446,9 @@ export function creeazaNivele(api, opt = {}) {
       }
       return false;
     },
-    timp(dt, cur) { const s = cur.spec; if (s._k === 'slide' && s._niv != null) sec[s._niv] = (sec[s._niv] || 0) + dt; },
+    timp(dt, cur) { const s = cur.spec; if (s._k === 'slide' && s._niv != null && !s._recit) { sec[s._niv] = (sec[s._niv] || 0) + dt; secTot[s._niv] = (secTot[s._niv] || 0) + dt; } },
+    // la plecarea din pagină: timpul din nivelurile neterminate nu se pierde
+    laPlecare() { for (const k in sec) { if (sec[k] > 30 && !citite.has(+k)) { const n = NIV[k]; D.adauga({ k: 'tm', d: n.deck, n: n.id, mat: n.mat, sec: Math.round(sec[k]) }); sec[k] = 0; } } },
     laHarta() { if (mod !== 'niveluri' || !api.FLAT.length) { mod = 'niveluri'; api.pune(faNiveluri(), 0); } else api.show(0); },
     laFinal() { if (citit) return; if (mod === 'niveluri') api.show(api.FLAT.length - 1); else { const i = api.FLAT.findIndex((s) => s._k === 'final'); if (i >= 0) api.show(i); else { mod = 'niveluri'; api.pune(faNiveluri(), 0); api.show(api.FLAT.length - 1); } } },
     grup(s) { return s._runda ? 'Runda de stații' : s._k === 'harta' ? 'Harta' : s._k === 'final' ? 'Final' : s._k === 'rfinal' ? 'Runda' : s._niv != null ? `${multi ? NIV[s._niv].scurt + ' · ' : `Nivelul ${NIV[s._niv].k + 1} · `}${NIV[s._niv].titlu}` : 'La final'; },

@@ -50,7 +50,7 @@
   --spus:var(--verde);
   --nespus:#6A6A6A;
 
-  /* accentul paginii: materia, dacă nu e aleasă o culoare din cufăr */
+  /* accentul paginii: culoarea materiei */
   --acc:var(--roz);
   --acc-text:#000000;           /* textul pus peste accent */
 
@@ -67,23 +67,8 @@
 [data-materie="fiziopat"]{--acc:var(--m-fiziopat)}
 [data-materie="ospe"],[data-materie="unix"]{--acc:var(--alb)}
 
-/* culorile din cufăr (setul Modulului 2). Se aplică pe <html data-culoare="…"> și înlocuiesc accentul materiei în deck-uri. */
-:root[data-culoare="albastru"] body{--acc:var(--albastru)}
-:root[data-culoare="verde"] body{--acc:var(--verde)}
-:root[data-culoare="galben"] body{--acc:var(--galben)}
-:root[data-culoare="portocaliu"] body{--acc:var(--portocaliu)}
-:root[data-culoare="violet"] body{--acc:var(--violet)}
-:root[data-culoare="roz"] body{--acc:var(--roz)}
-:root[data-culoare="turcoaz"] body{--acc:#00E5C8}
-:root[data-culoare="lime"] body{--acc:#B6FF00}
-:root[data-culoare="magenta"] body{--acc:#FF2BD6}
-:root[data-culoare="alb"] body{--acc:#FFFFFF}
-:root[data-culoare="azur"] body{--acc:#2979FF;--acc-text:#FFFFFF}
-:root[data-culoare="auriu"] body{--acc:#FFC400}
-:root[data-culoare="curcubeu"] body{--acc:#FF4FA3;animation:curcubeu 9s linear infinite}
-@property --acc{syntax:"<color>";inherits:true;initial-value:#FF4FA3}
-@keyframes curcubeu{0%{--acc:#FF4FA3}17%{--acc:#B14DFF}34%{--acc:#00B7FF}50%{--acc:#00E676}67%{--acc:#FFD600}84%{--acc:#FF8A00}100%{--acc:#FF4FA3}}
-@media (prefers-reduced-motion:reduce){:root[data-culoare="curcubeu"] body{animation:none}}
+/* raritățile realizărilor din cufăr */
+:root{--r-comun:var(--alb);--r-rar:var(--albastru);--r-epic:var(--violet);--r-legendar:var(--galben)}
 
 *{box-sizing:border-box}
 [hidden]{display:none!important}

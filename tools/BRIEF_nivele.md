@@ -24,11 +24,10 @@ Se spune cu voce tare, în formatul examenului materiei, apoi se bifează noțiu
 
 Noțiunile de bifat vin doar din materialul oficial (fișa, baremul, secțiunea de recapitulare a LP-ului). Nu se dau puncte și nu se calculează notă: se arată câte noțiuni s-au spus și care au lipsit.
 
-## Finalul nivelului
-- Contorul: stații spuse în total, azi, zile la rând. Numără stațiile spuse, nu rezultatul.
-- Cufărul: se deschide o dată după o stație spusă și dă o culoare la întâmplare pentru niveluri (comun, rar, epic, legendar).
-- „De reluat data viitoare”: noțiunile nespuse.
-- Contorul și cufărul NU apar între niveluri: după stație, o tastă duce direct în nivelul următor. Se văd la „Gata pe azi” (finalul de repriză) și pe pagina de cifre.
+## Finalul nivelului și finalul de repriză
+- După stație se văd noțiunile spuse și cele nespuse, apoi o tastă duce direct în nivelul următor. Nimic altceva între niveluri.
+- „Gata pe azi” (finalul de repriză): cât ai învățat (niveluri, timp activ, zile la rând), cufărul și „De reluat data viitoare”.
+- Cufărul dă realizări, nu culori: ce ai deblocat de la ultimul cufăr încoace (timp, niveluri, stații, zile, ritm, materii, repetat), plus câteva de noroc. Dacă n-ai deblocat nimic, arată cea mai apropiată. Albumul e pe pagina de cifre. Niciuna nu e despre note.
 - Totul stă pe dispozitivul celui care învață, printr-un singur strat de date (`comun/date.js`). Nimic nu se trimite nicăieri.
 
 ## Tehnic

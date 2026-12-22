@@ -176,11 +176,18 @@ body.tactil[data-fel="harta"] #navb,body.tactil[data-fel="statie"] #navb,body.ta
 .nvstats div{border-radius:16px;padding:14px 8px;text-align:center;box-shadow:inset 0 0 0 2px var(--linie-tare)}
 .nvstats b{display:block;font:700 42px/1 var(--f-titlu);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
 .nvstats span{display:block;margin-top:6px;font:600 11.5px/1.2 var(--f-text);color:var(--gri)}
-.nvdrop{font:600 16px/1.3 var(--f-text);border-radius:16px;padding:14px 16px;min-height:56px;box-shadow:inset 0 0 0 2px var(--galben)}
+.nvdrop{font:600 16px/1.3 var(--f-text);border-radius:18px;padding:15px 16px;min-height:58px;box-shadow:inset 0 0 0 2px var(--galben);cursor:pointer}
+.nvdrop.deschis{cursor:default}
 .nvdrop b{font:700 20px/1 var(--f-titlu)}
-.nvdrop small{display:block;margin-top:6px;font:500 12px/1.3 var(--f-text);color:var(--gri)}
-.nvrar{display:inline-block;font:700 10.5px/1 var(--f-text);letter-spacing:.1em;text-transform:uppercase;padding:5px 8px;border-radius:999px;margin-right:6px;vertical-align:middle;background:var(--negru);color:var(--alb);box-shadow:inset 0 0 0 1.5px var(--alb)}
-.nvrar.rar{background:var(--albastru);color:#000;box-shadow:none}.nvrar.epic{background:var(--violet);color:#000;box-shadow:none}.nvrar.legendar{background:var(--galben);color:#000;box-shadow:none}
+.nvdrop .nvrz{display:block;margin-top:9px;font:800 30px/1.05 var(--f-titlu);letter-spacing:-.02em}
+.nvdrop small{display:block;margin-top:7px;font:500 13px/1.35 var(--f-text);color:var(--gri)}
+.nvdrop small b{font:700 13px/1 var(--f-text);color:var(--alb)}
+.nvdrop .nvgr{font:700 10.5px/1 var(--f-text);letter-spacing:.12em;text-transform:uppercase;color:var(--gri);vertical-align:middle}
+.nvdrop.pop{animation:nvpop .45s cubic-bezier(.2,1.4,.4,1)}
+@keyframes nvpop{from{transform:scale(.9);opacity:.2}to{transform:none;opacity:1}}
+.nvrar{display:inline-block;font:700 10.5px/1 var(--f-text);letter-spacing:.1em;text-transform:uppercase;padding:5px 9px;border-radius:999px;margin-right:8px;vertical-align:middle;color:#000;background:var(--r-comun)}
+.nvrar.rar{background:var(--r-rar)}.nvrar.epic{background:var(--r-epic)}.nvrar.legendar{background:var(--r-legendar)}
+@media (prefers-reduced-motion:reduce){.nvdrop.pop{animation:none}}
 
 /* ================= pe verticală (telefon, tabletă ținută în picioare) ================= */
 body.portret #well,body.portret.wide #well,body.portret.script #well{left:10px;right:10px;top:max(10px,env(safe-area-inset-top,0px));width:auto;height:40%;border-radius:16px}
@@ -188,8 +195,8 @@ body.portret #txt,body.portret.wide #txt,body.portret.script #txt{left:16px;righ
 body.portret #txt::before{display:none}
 body.portret #title,body.portret.wide #title{font-size:21px;margin-bottom:9px}
 body.portret #foot{padding-right:112px;min-height:44px;max-height:17%;overflow-y:auto}
-body.portret[data-fel="harta"] #well,body.portret[data-fel="final"] #well,body.portret[data-fel="rfinal"] #well{height:26%}
-body.portret[data-fel="harta"] #txt,body.portret[data-fel="final"] #txt,body.portret[data-fel="rfinal"] #txt{top:calc(26% + max(22px,env(safe-area-inset-top,0px) + 12px))}
+body.portret[data-fel="harta"] #well,body.portret[data-fel="rfinal"] #well{height:26%}
+body.portret[data-fel="harta"] #txt,body.portret[data-fel="rfinal"] #txt{top:calc(26% + max(22px,env(safe-area-inset-top,0px) + 12px))}
 body.portret[data-fel="statie"] #well{height:34%}
 body.portret[data-fel="statie"] #txt{top:calc(34% + max(22px,env(safe-area-inset-top,0px) + 12px))}
 body.portret .sec{grid-template-columns:1fr;gap:3px}

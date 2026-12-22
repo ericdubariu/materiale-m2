@@ -2,7 +2,7 @@
 
 Pentru chaturile care fac sau convertesc deck-uri în `lp/<deck>/`. Regulile de conținut rămân cele din skill-ul `materiale-animate-site` (secțiunile 0A, 1, 3) și din `tools/BRIEF_nivele.md`. Aici e doar cum folosești motorul.
 
-**Pe scurt:** motorul, tema de culori, harta, stația, runda de stații, modul în doi, contorul și cufărul există o singură dată, în `comun/`. Un deck pe niveluri **nu mai are** `engine.js`, `kit2d.js`, `atlas.js`, CSS sau culori proprii. Tu scrii conținutul (`slides.js`) și desenele (`scenes2d.js`). Modelul gata făcut: `lp/histo-lp03-nivele/`.
+**Pe scurt:** motorul, tema de culori, harta, stația, runda de stații, modul în doi, evidența (timp, niveluri, stații) și cufărul cu realizări există o singură dată, în `comun/`. Un deck pe niveluri **nu mai are** `engine.js`, `kit2d.js`, `atlas.js`, CSS sau culori proprii. Tu scrii conținutul (`slides.js`) și desenele (`scenes2d.js`). Modelul gata făcut: `lp/histo-lp03-nivele/`.
 
 ## Cine ține ce
 
@@ -111,15 +111,17 @@ export const SCENES = { scenaMea, … };   // atlas și mosaic NU se mai export�
 
 - API-ul scenelor e cel vechi (`home`, `cams`, `anchors`, `labels`, `phase`, `draw(g, t, {i, bt, bd, k})`).
 - Dacă scena ta încarcă poze, folosește `img` primit ca parametru, nu `new Image()` cu cale scrisă de mână (în runda peste mai multe deck-uri, pagina e în alt folder).
-- **Culori:** fundalul scenei e negru și îl pune motorul; nu mai desena fundal. Contur alb pe negru (`OUTA`); în interiorul unui câmp deschis la culoare (`field`, câmpul de microscop) rămâne conturul închis (`OUT`). Culorile le iei din temă: `cul('albastru')`, `cul('verde')`, `cul('galben')`, `cul('portocaliu')`, `cul('violet')`, `cul('roz')`, `cul('acc')` (accentul curent), sau `pal(k)` pentru a k-a culoare din paletă. Aceeași structură are aceeași culoare în tot deck-ul.
+- **Culori:** fundalul scenei e negru și îl pune motorul; nu mai desena fundal. Contur alb pe negru (`OUTA`); în interiorul unui câmp deschis la culoare (`field`, câmpul de microscop) rămâne conturul închis (`OUT`). Culorile le iei din temă: `cul('albastru')`, `cul('verde')`, `cul('galben')`, `cul('portocaliu')`, `cul('violet')`, `cul('roz')`, `cul('acc')` (culoarea materiei), sau `pal(k)` pentru a k-a culoare din paletă. Aceeași structură are aceeași culoare în tot deck-ul.
 - Rămân neschimbate culorile consacrate (HE, arteră/venă) și pozele reale. Roșul nu se folosește pe desen cu sensul „important”.
 - La conversia unui deck vechi: `bgFill(g, '#2e1838', …)` și celelalte fundaluri închise devin negru; accentele roz-violet ale vechii teme devin culori din paletă.
 
 ## Ce face motorul singur (nu scrii nimic pentru astea)
 
-Harta nivelurilor (primul ecran), progresul nivelului sub kicker, stația cu ceas și bifat, trecerea cu o tastă în nivelul următor, „Doar citit” (fără stații), runda de stații (`#runda` și, peste mai multe deck-uri, `comun/runda.html?d=<folder>,<folder>`), modul în doi cu cod, finalul de repriză (contorul, cuferele, ce e de reluat), varianta pe verticală pentru telefon, butoanele înainte/înapoi pe ecrane tactile, selectorul de slide-uri, abrevierile și termenii de jos.
+Harta nivelurilor (primul ecran), progresul nivelului sub kicker, stația cu ceas și bifat, trecerea cu o tastă în nivelul următor, „Doar citit” (fără stații), runda de stații (`#runda` și, peste mai multe deck-uri, `comun/runda.html?d=<folder>,<folder>`), modul în doi cu cod, finalul de repriză („Gata pe azi”: cât ai învățat, cufărul cu realizările deblocate, ce e de reluat), varianta pe verticală pentru telefon, butoanele înainte/înapoi pe ecrane tactile, selectorul de slide-uri, abrevierile și termenii de jos.
 
-Evidența (stații spuse, niveluri citite, culori) stă pe dispozitiv și trece numai prin `comun/date.js`. Deck-ul nu scrie în `localStorage`.
+Evidența (timp activ, niveluri terminate, stații spuse, realizări) stă pe dispozitiv și trece numai prin `comun/date.js`. Deck-ul nu scrie în `localStorage`.
+
+Realizările din cufăr sunt în `comun/realizari.js` (lista de pornire: `research/realizari.md` din repo-ul privat). Deck-ul nu are nimic de făcut pentru ele: se calculează din evidență. Stelele din fundal sunt doar pe ecranele de interfață (pagina principală, cifrele, albumul, harta, cufărul); pe slide-uri fundalul e negru pur și scenele nu desenează stele.
 
 ## Verificare și predare
 

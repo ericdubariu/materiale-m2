@@ -4,8 +4,6 @@
 // Nivelurile (harta, stația, runda de stații, modul în doi, finalul de repriză) sunt în nivele.js.
 import { clamp } from './kit2d.js';
 import { atlas, mosaic } from './atlas.js';
-import { D } from './date.js';
-import { aplicaCuloare } from './tema.js';
 import { creeazaNivele, SCENE_NIVELE } from './nivele.js';
 
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -40,7 +38,6 @@ export function porneste(deckSauLista, opt = {}) {
   const LISTA = (Array.isArray(deckSauLista) ? deckSauLista : [deckSauLista]).map((d) => ({ ...d, BAZA: d.BAZA || new URL('./', location.href).href }));
   document.body.insertAdjacentHTML('afterbegin', SABLON);
   if (!document.body.dataset.materie) document.body.dataset.materie = LISTA[0].DECK.materie || 'histo';
-  aplicaCuloare(D.culoare());
 
   const $ = (id) => document.getElementById(id);
   const stage = $('stage'), well = $('well'), canvas = $('gl'), ov = $('ov');
@@ -318,7 +315,8 @@ export function porneste(deckSauLista, opt = {}) {
   /* ---------- bucla ---------- */
   let last = performance.now(), visible = true, paused = false, tActiv = performance.now();
   const activ = () => { tActiv = performance.now(); };
-  document.addEventListener('visibilitychange', () => { visible = !document.hidden; });
+  document.addEventListener('visibilitychange', () => { visible = !document.hidden; if (document.hidden) NV.laPlecare(); });
+  addEventListener('pagehide', () => NV.laPlecare());
   function frame(dt) {
     if (!cur || !cur.sc) return;
     const b = cur.beats[cur.k], sc = cur.sc;

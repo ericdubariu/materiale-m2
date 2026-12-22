@@ -53,7 +53,7 @@
       <p class="subsol" id="exNota" hidden>„De confirmat” înseamnă că facultatea n-a anunțat încă data, ora sau sala. Lista se actualizează când apar anunțurile.</p>
     </div>
   </main>
-  <footer class="subsol">Ce bifezi și ce numără site-ul rămâne pe dispozitivul tău: fără cont și fără nume. <span id="statsNote" hidden>Site-ul numără anonim vizitele (fără cookie-uri), ca să se vadă ce materiale sunt folosite.</span></footer>
+  <footer class="subsol">Ce numără site-ul (timp, niveluri, stații) rămâne pe dispozitivul tău: fără cont și fără nume. <span id="statsNote" hidden>Site-ul numără anonim vizitele (fără cookie-uri), ca să se vadă ce materiale sunt folosite.</span></footer>
 </div>
 
 <div id="viewer" hidden>
@@ -92,8 +92,11 @@
 </div>
 
 <script type="module">
+import './comun/stele.js';
 import { D } from './comun/date.js';
 import { MATERII } from './comun/tema.js';
+import { cufarDeDeschis } from './comun/realizari.js';
+try { sessionStorage.setItem('deschis', String(Date.now())); } catch {} // de aici se măsoară „Din prima”
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -134,8 +137,8 @@ function acum() {
   }
   const e = urmExamen();
   if (e) { const n = pesteZile(e.data); h.push(`<a href="#examene" data-tab="examene" data-materie="${esc(e.subj)}"><small>Următorul examen</small><b>${esc(e.materie)}</b><span>${esc(perioada(e))} · ${n <= 0 ? 'acum' : cateZile(n)}</span></a>`); }
-  const tot = D.statii().length;
-  if (tot) { const s = D.serie(), azi = D.azi(), cuf = D.cufereInchise(); h.push(`<a href="cifre.html"><small>Cifrele tale</small><b><span class="mare">${s.zile}</span> ${s.zile === 1 ? 'zi la rând' : 'zile la rând'}</b><span>${azi} ${azi === 1 ? 'stație spusă' : 'stații spuse'} azi · ${tot} în total${cuf ? ` · ${cuf} ${cuf === 1 ? 'cufăr' : 'cufere'} de deschis` : ''}</span></a>`); }
+  const zile = Object.keys(D.zile()).length;
+  if (zile) { const sr = D.serie(), azi = D.azi(), min = Math.round(azi.sec / 60); h.push(`<a href="cifre.html${D.demo ? '?demo' : ''}"><small>Cât ai învățat</small><b><span class="mare">${sr.zile}</span> ${sr.zile === 1 ? 'zi la rând' : 'zile la rând'}</b><span>azi: ${azi.niv} ${azi.niv === 1 ? 'nivel' : 'niveluri'}${min ? ` · ${min} min` : ''}${cufarDeDeschis() ? ' · cufărul te așteaptă' : ''}</span></a>`); }
   $('acum').innerHTML = h.join(''); $('acum').hidden = !h.length;
 }
 
