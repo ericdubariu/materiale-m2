@@ -71,12 +71,42 @@
       "tip": "lp",
       "modul": 2,
       "title": "LP 1 · Țesutul conjunctiv (III): cartilaj și os",
-      "sub": "Cartilaj hialin (HE, trahee), os compact uscat și șlefuit, os spongios (HE) · script OSPE + DD la fiecare lamă · recapitularea pe sl. 28–33 (conspectul pe ultimul)",
+      "sub": "Cartilaj hialin HE (trahee), os compact uscat și șlefuit, os spongios HE · un nivel pe lamă, cu stația ei la final · atlas pe lamele reale · script OSPE + DD la fiecare lamă · runda de stații în loc de recapitulare",
       "slides": 33,
-      "path": "lp/histo-lp01-anim/index.html",
+      "path": "lp/histo-lp01-nivele/index.html",
       "added": "2026-12-08",
-      "updated": "2026-12-17",
-      "ord": 10
+      "updated": "2026-12-22",
+      "ord": 10,
+      "nivele": {
+        "id": "histo-lp01",
+        "path": "lp/histo-lp01-nivele/index.html",
+        "lista": [
+          [
+            "baza",
+            "Baza: cartilaj și os",
+            5,
+            0
+          ],
+          [
+            "cartilaj",
+            "Cartilajul hialin",
+            17,
+            17
+          ],
+          [
+            "compact",
+            "Osul compact",
+            13,
+            15
+          ],
+          [
+            "spongios",
+            "Osul spongios",
+            18,
+            17
+          ]
+        ]
+      }
     },
     {
       "id": "genetica-lp03-anim",
