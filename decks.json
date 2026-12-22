@@ -459,6 +459,49 @@
       "added": "2026-12-11",
       "updated": "2026-12-22",
       "ord": 30
+    },
+    {
+      "id": "farma-lp04-anim",
+      "subj": "farma",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 4 · Antidepresive, anxiolitice și sedato-hipnotice",
+      "sub": "antidepresivele (ISRS, ISRN, triciclice, atipice): mecanism, indicații, reacții adverse, sindromul serotoninergic, intoxicația cu triciclice; transmisia GABA-ergică, benzodiazepinele și barbituricele, flumazenilul, intoxicația cu benzodiazepine și farmacocinetica lor; cele 3 cazuri clinice · temele OSPE 5 și 6 · un nivel pe clasă, cu stația lui la final · runda de stații în loc de recapitulare",
+      "slides": 33,
+      "path": "lp/farma-lp04-anim/index.html",
+      "added": "2026-12-22",
+      "updated": "2026-12-22",
+      "ord": 40,
+      "nivele": {
+        "id": "farma-lp04",
+        "path": "lp/farma-lp04-anim/index.html",
+        "lista": [
+          [
+            "isrs-isrn",
+            "ISRS și ISRN",
+            15,
+            12
+          ],
+          [
+            "triciclice-atipice",
+            "Triciclicele și atipicele",
+            14,
+            14
+          ],
+          [
+            "gaba-benzodiazepine",
+            "GABA, benzodiazepinele și barbituricele",
+            12,
+            15
+          ],
+          [
+            "intoxicatia-benzodiazepine",
+            "Intoxicația cu benzodiazepine",
+            9,
+            13
+          ]
+        ]
+      }
     }
   ]
 }

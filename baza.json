@@ -58,12 +58,13 @@
     "Tematica oficială OSPE pentru Modulul 2 (9 teme)",
     "Baremele reale ale celor 9 variante de la OSPE-ul din Modulul 1 și materialul OSPE al disciplinei din Modulul 1"
    ],
-   "adancime": "LP 1–3 au fost scrise pe 11.12.2026 din prezentările și materialele-suport oficiale și refăcute pe 19–22.12.2026 în forma de barem. Forma (ce se cere, câte noțiuni, în ce ordine) vine din compararea celor 27 de subiecte din baremele Modulului 1 cu materialele de LP. Cursurile disciplinei nu au fost folosite. LP 4–6 nu sunt încă făcute.",
-   "verificare": "O verificare independentă e consemnată la LP 2. La LP 1 și LP 3 nu e consemnat ce verificare independentă s-a făcut.",
+   "adancime": "LP 1–3 au fost scrise pe 11.12.2026 din prezentările și materialele-suport oficiale și refăcute pe 19–22.12.2026 în forma de barem. Forma (ce se cere, câte noțiuni, în ce ordine) vine din compararea celor 27 de subiecte din baremele Modulului 1 cu materialele de LP. Cursurile disciplinei nu au fost folosite. LP 4 (22.12.2026) e scris din prezentarea oficială, citită pagină cu pagină, cu tot cu figuri; nu are material-suport, iar răspunsul la cazul 3 nu e dat în LP și e alcătuit din celelalte pagini ale lui. LP 5–6 nu sunt încă făcute.",
+   "verificare": "O verificare independentă e consemnată la LP 2. La LP 1 și LP 3 nu e consemnat ce verificare independentă s-a făcut. LP 4: verificare automată și un verificator separat, care a comparat fiecare slide și fiecare noțiune din stații cu paginile prezentării.",
    "data": "2026-12-22",
    "presupus": [
     "Că fișa de examen are aceeași formă și în Modulul 2 ca în Modulul 1.",
-    "Materialul sintetic al disciplinei pentru OSPE-ul din Modulul 2 nu fusese publicat la această dată; când apare, materialele se aliniază la el."
+    "Materialul sintetic al disciplinei pentru OSPE-ul din Modulul 2 nu fusese publicat la această dată; când apare, materialele se aliniază la el.",
+    "La LP 4, prezentarea enumeră diferențele dintre benzodiazepine și barbiturice fără sensul lor; pentru inducția enzimatică și toleranță, sensul e luat din materialul Modulului 1 și e marcat ca atare."
    ]
   },
   "curs": {
