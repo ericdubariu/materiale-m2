@@ -237,7 +237,31 @@
       "path": "lp/fizio-lp03-anim/index.html",
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "ord": 30
+      "ord": 30,
+      "nivele": {
+        "id": "fizio-lp03",
+        "path": "lp/fizio-lp03-nivele/index.html",
+        "lista": [
+          [
+            "hipoacuzii",
+            "Hipoacuziile și acumetria fonetică",
+            12,
+            9
+          ],
+          [
+            "diapazoane",
+            "Probele cu diapazoane: Schwabach, Rinne, Weber",
+            14,
+            10
+          ],
+          [
+            "audiograma",
+            "Audiometria și audiogramele",
+            15,
+            10
+          ]
+        ]
+      }
     },
     {
       "id": "fizio-lp04-anim",
