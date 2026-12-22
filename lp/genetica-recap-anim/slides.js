@@ -1,7 +1,7 @@
-// Recapitularea Genetică LP 1–6 pentru examenul oral de LP (Modulul 2).
-// Strânge, pe fiecare LP, subiectele de oral și răspunsul scurt (din casetele „La oral spui așa” și din recapitulările deck-urilor LP 1–6).
-// Surse: caietul Csép 2021 și cartea 1 (Pașcanu), prin deck-urile genetica-lp01-anim … genetica-lp06-anim.
-// LP 4–6 sunt făcute pe capitolele PRESUPUSE (tematica oficială are doar LP 1–2).
+// Recapitularea Genetică LP 1–4 și LP 6 pentru examenul de LP (Modulul 2). Diagnosticul molecular (fostul LP 5) nu s-a predat la LP și a fost scos (22.12.2026).
+// Strânge, pe fiecare LP, subiectele de oral și răspunsul scurt (din casetele „La oral spui așa” și din recapitulările deck-urilor LP 1–4 și LP 6).
+// Surse: caietul Csép 2021 și cartea 1 (Pașcanu), prin deck-urile genetica-lp01-anim … genetica-lp04-anim și genetica-lp06-anim.
+// Tematica oficială are pagini pentru LP 1–4; LP 6 e făcut pe capitolele din caiet (pag. 59–78).
 
 export const GLOS = [
   ['LP', 'lucrarea practică'], ['ADN', 'acidul dezoxiribonucleic'], ['ARN', 'acidul ribonucleic'], ['ARNr', 'ARN ribozomal'],
@@ -37,25 +37,25 @@ const DECK = (n, sl) => `deck-ul LP ${n}${sl ? ', sl. ' + sl : ''}`;
 
 export const SLIDES = [
   {
-    deckName: 'Genetică · Recapitulare LP 1–6 pentru oral',
+    deckName: 'Genetică · Recapitulare LP 1–4 și LP 6 pentru oral',
     scene: 'cover6', anim: false, spec: 'Static: coperta LP 6 (arbore, Punnett, tipurile de transmitere, grupele sanguine), ca fundal al recapitulării.',
-    kick: 'Genetică · Recapitulare · Modulul 2', title: 'Toate cele 6 LP-uri, ca răspunsuri de oral',
-    hud: ['din deck-urile animate LP 1–6'],
+    kick: 'Genetică · Recapitulare · Modulul 2', title: 'Toate LP-urile ținute, ca răspunsuri de oral',
+    hud: ['din deck-urile animate LP 1–4 și LP 6'],
     points: [
       { h: 'Cum o folosești', d: ['câte 2 slide-uri pe LP: subiectul și ce spui, pe scurt, cu voce tare'] },
       { h: 'Unde nu știi', d: ['fiecare rând trimite la slide-urile din deck-ul LP-ului'] },
       { h: 'La final', d: ['capcanele din toate LP-urile și schema unui răspuns bun'] },
     ],
-    xtra: 'Formatul oralului (câte subiecte, cât timp) încă nu e anunțat; e presupus un oral clasic pe subiecte din LP-uri. LP 4–6 sunt făcute pe capitolele presupuse din caiet.',
+    xtra: 'Diagnosticul molecular (fostul LP 5) nu s-a predat la LP, deci nu mai e aici; deck-urile au rămas numerotate LP 1–4 și LP 6. Formatul examenului (oral sau scris, câte subiecte) încă nu e anunțat.',
   },
   {
-    scene: 'guide2', anim: false, spec: 'Static: 8 benzi cu părțile recapitulării și intervalele de slide-uri; jos, cum împarți ziua.',
-    sceneOpts: { rows: [['LP 1 · cromozomii, mitoza, meioza', '3–4'], ['LP 2 · citogenetica, cariotipul', '5–6'], ['LP 3 · mutațiile de număr', '7–8'], ['LP 4 · anomaliile structurale', '9–10'], ['LP 5 · diagnosticul molecular', '11–12'], ['LP 6 · ereditatea, ABO, Rh', '13–14'], ['Capcane + răspunsul bun', '15–16']], hot: [], groups: [[0, 1, 2], [3, 4, 5], [6]], apps: ['~20 min pe LP', 'spui cu voce tare\nfiecare rând', 'unde te încurci:\ndeschizi deck-ul LP-ului'] },
-    kick: 'Înainte să începi', title: 'Ziua dinaintea oralului: 6 LP-uri × ~20 de minute',
-    hud: ['recapitularea înainte de oral'],
+    scene: 'guide2', anim: false, spec: 'Static: 6 benzi cu părțile recapitulării și intervalele de slide-uri; jos, cum împarți ziua.',
+    sceneOpts: { rows: [['LP 1 · cromozomii, mitoza, meioza', '3–4'], ['LP 2 · citogenetica, cariotipul', '5–6'], ['LP 3 · mutațiile de număr', '7–8'], ['LP 4 · anomaliile structurale', '9–10'], ['LP 6 · ereditatea, ABO, Rh', '11–12'], ['Capcane + răspunsul bun', '13–14']], hot: [], groups: [[0, 1, 2], [3, 4], [5]], apps: ['~20 min pe LP', 'spui cu voce tare\nfiecare rând', 'unde te încurci:\ndeschizi deck-ul LP-ului'] },
+    kick: 'Înainte să începi', title: 'Ziua dinaintea examenului: 5 LP-uri × ~20 de minute',
+    hud: ['recapitularea înainte de examen'],
     points: [
       { h: 'LP 1–3', d: ['citogenetica „clasică”: cromozomul, diviziunea, cariotipul, sindroamele de număr'] },
-      { h: 'LP 4–6', d: ['anomaliile structurale, tehnicile moleculare, ereditatea și grupele sanguine'] },
+      { h: 'LP 4 și LP 6', d: ['anomaliile structurale, ereditatea și grupele sanguine'] },
       { h: 'Metoda', d: ['citești subiectul, acoperi răspunsul, îl spui cu voce tare, apoi verifici', 'ce iese greu: !!deschizi slide-ul indicat!! din deck-ul LP-ului'] },
     ],
   },
@@ -189,36 +189,6 @@ export const SLIDES = [
     },
   },
 
-  // ---------------- LP 5 ----------------
-  {
-    scene: 'recap5', anim: false, spec: 'Static: coperta LP 5, fără badge-uri.',
-    kick: 'LP 5 · Diagnosticul molecular', title: 'De la probă la PCR',
-    table: {
-      head: ['Subiectul', 'Ce spui (și unde găsești)'],
-      rows: [
-        ['La ce folosește', 'boli moștenite / dobândite: screening neonatal, purtători, prenatal, preimplantator, presimptomatic, medicină legală (' + DECK(5, '11') + ')'],
-        ['Extracția', 'sânge pe EDTA, celule bucale, țesut, lichid amniotic; frigider sub 3 zile, −80 °C nelimitat (' + DECK(5, '5') + ')'],
-        ['Puritatea', 'A260/A280: !!ADN 1,8, ARN 2!!; spectrofotometru sau fluorometru (' + DECK(5, '6') + ')'],
-        ['PCR', 'matriță, primeri (capătul 3′), Taq, dNTP; denaturare, hibridizare, extensie; 30–40 de cicluri (' + DECK(5, '13–14') + ')'],
-        ['Variantele', 'multiplex (o reacție), PCR-RFLP (enzime de restricție), ARMS (!!2 reacții!!), real-time (cuantificare) (' + DECK(5, '8') + ')'],
-      ],
-    },
-  },
-  {
-    scene: 'recap5', anim: false, spec: 'Static: coperta LP 5, fără badge-uri.',
-    kick: 'LP 5 · Gelul, secvențierea, alte metode', title: 'Citești gelul, secvența și știi ce face fiecare metodă',
-    table: {
-      head: ['Subiectul', 'Ce spui (și unde găsești)'],
-      rows: [
-        ['Gelul', 'agaroză, UV; o bandă = homozigot, două = !!heterozigot!! (RFLP); la ARMS contează coloana (' + DECK(5, '10, 16') + ')'],
-        ['Sanger', 'ddNTP fluorescente opresc catena; electroforeză capilară; citești de la fragmentul cel mai scurt (' + DECK(5, '9, 17') + ')'],
-        ['Southern', 'restricție, gel, denaturare, transfer pe membrană, sonde radioactive (' + DECK(5, '18') + ')'],
-        ['ASO, microarray', 'ASO: mutații cunoscute, purtători; microarray: mii de gene, SNP, expresie (' + DECK(5, '19') + ')'],
-        ['RFLP, linkage', 'amprenta ADN; linkage: marker care cosegregă cu boala, 1 cM = 1% recombinare, lod ≥ 3 (' + DECK(5, '20–21') + ')'],
-      ],
-    },
-  },
-
   // ---------------- LP 6 ----------------
   {
     scene: 'recap6', anim: false, spec: 'Static: coperta LP 6, fără badge-uri.',
@@ -253,7 +223,7 @@ export const SLIDES = [
   // ---------------- FINAL ----------------
   {
     scene: 'recap4', anim: false, spec: 'Static: coperta LP 4, fără badge-uri.',
-    kick: 'Capcane · LP 1–6', title: 'Perechile care se confundă, din toate LP-urile',
+    kick: 'Capcane · LP 1–4 și LP 6', title: 'Perechile care se confundă, din toate LP-urile',
     table: {
       head: ['Nu confunda', 'Diferența'],
       rows: [
@@ -263,7 +233,6 @@ export const SLIDES = [
         ['Turner / Klinefelter', 'ambii: hipogonadism hipergonadotrop și sterilitate; 45,X fete / 47,XXY băieți'],
         ['paracentrică / pericentrică', 'para = un braț, forma nu se schimbă; peri = prinde centromerul'],
         ['Prader-Willi / Angelman', 'lipsește copia !!paternă!! / maternă'],
-        ['multiplex / ARMS', 'o reacție, multe secvențe / 2 reacții, normală + variantă'],
         ['XD / XR', 'XD mai des la femei; XR mai des la bărbați'],
       ],
     },

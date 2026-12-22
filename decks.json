@@ -131,19 +131,6 @@
       "ord": 31
     },
     {
-      "id": "genetica-lp05-anim",
-      "subj": "genetica",
-      "tip": "lp",
-      "modul": 2,
-      "title": "LP 5 · Tehnici de diagnostic molecular",
-      "sub": "Extracția ADN și puritatea (A260/A280), PCR pas cu pas, multiplex, PCR-RFLP, ARMS-PCR, real-time, citirea gelului, secvențierea Sanger, Southern, ASO, microarray, RFLP, linkage · cum arată testul pe slide-urile 3–4, baza pe 5–10 · recapitularea pe sl. 23–27",
-      "slides": 27,
-      "path": "lp/genetica-lp05-anim/index.html",
-      "added": "2026-12-09",
-      "updated": "2026-12-10",
-      "ord": 32
-    },
-    {
       "id": "genetica-lp06-anim",
       "subj": "genetica",
       "tip": "lp",
@@ -161,12 +148,12 @@
       "subj": "genetica",
       "tip": "lp",
       "modul": 2,
-      "title": "Recapitulare LP 1–6 pentru oral",
+      "title": "Recapitulare LP 1–4 și LP 6 pentru oral",
       "sub": "Pe fiecare LP: subiectele de oral și ce spui, cu trimitere la slide-urile din deck-ul LP-ului; capcanele din toate LP-urile; schema unui răspuns bun",
-      "slides": 16,
+      "slides": 14,
       "path": "lp/genetica-recap-anim/index.html",
       "added": "2026-12-09",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "ord": 34
     },
     {
