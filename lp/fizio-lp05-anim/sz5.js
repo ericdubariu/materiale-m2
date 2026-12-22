@@ -1,16 +1,19 @@
 // Scenele Fiziologie LP 5: electroencefalografia. Desene în cod (Canvas 2D), pe negru, contur alb, culori pure.
-// Nu depinde de motor: fiecare scenă întoarce { home, anchors, draw(g, t, b) } ca în tools/BRIEF_deck.md.
-// Culorile stau toate în P; când apare tema comună, P se leagă la ea și nu se mai schimbă nimic altceva.
+// Fiecare scenă întoarce { home, anchors, draw(g, t, b) } (tools/GHID_motor_nivele.md). Fundalul negru îl pune motorul.
 export const W = 1000, H = 934;
 export const HOME = { x: 500, y: 467, z: 1 };
+import { cul } from '../../comun/tema.js';
+// culorile vin din tema comună (comun/tema.css); aici sunt doar numele lor
 export const P = {
   bg: '#000000', ink: '#FFFFFF', dim: '#8A8A8A', line: '#FFFFFF',
-  blue: '#00B7FF', green: '#00E676', yellow: '#FFD600', orange: '#FF8A00', violet: '#B14DFF', pink: '#FF4FA3',
-  pos: '#FF3B30', neg: '#00B7FF', // convenția din figurile LP-ului: + roșu, − albastru
-  skin: '#FFC9A3', bone: '#FFFFFF', csf: '#00B7FF', cortex: '#FF4FA3',
+  get blue() { return cul('albastru'); }, get green() { return cul('verde'); }, get yellow() { return cul('galben'); },
+  get orange() { return cul('portocaliu'); }, get violet() { return cul('violet'); }, get pink() { return cul('roz'); },
+  pos: '#FF3B30', get neg() { return cul('albastru'); }, // convenția din figurile LP-ului: + roșu, − albastru
+  skin: '#FFC9A3', bone: '#FFFFFF', get csf() { return cul('albastru'); }, get cortex() { return cul('roz'); },
 };
 // ritmurile au aceeași culoare în tot deck-ul
-export const RC = { beta: P.blue, alpha: P.green, theta: P.yellow, delta: P.violet, gamma: P.pink, path: P.orange, flat: P.ink };
+export const RC = { get beta() { return P.blue; }, get alpha() { return P.green; }, get alpha1() { return P.green; }, get theta() { return P.yellow; }, get delta() { return P.violet; }, get gamma() { return P.pink; }, get path() { return P.orange; }, flat: '#FFFFFF' };
+const colOf = (c) => (!c ? null : c === 'alb' ? P.ink : c[0] === '#' ? c : cul(c));
 
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const ease = (t) => { t = clamp(t); return t * t * (3 - 2 * t); };
@@ -21,7 +24,7 @@ const act = (b, k) => b.i < 0 || b.i === k;
 const al = (b, k, lo = 0.5) => (act(b, k) ? 1 : lo);
 const prog = (b, k, f = 0.7) => (b.i < 0 || b.i > k ? 1 : b.i < k ? 0 : RED ? 1 : ease(clamp(b.bt / (b.bd * f))));
 
-function bg(g) { g.fillStyle = P.bg; g.fillRect(-3000, -3000, 7000, 7000); }
+function bg() { /* fundalul îl pune motorul comun */ }
 function txt(g, s, x, y, size = 24, col = P.ink, o = {}) {
   g.save(); if (o.a !== undefined) g.globalAlpha *= clamp(o.a);
   g.font = `${o.w || 700} ${size}px Inter, system-ui, sans-serif`; g.textAlign = o.al || 'center'; g.textBaseline = 'middle'; g.fillStyle = col;
@@ -109,7 +112,7 @@ export function rows({ spec }) {
     draw(g, t, b) {
       bg(g);
       R.forEach((r, k) => {
-        const m = map[b.i], on = b.i < 0 || !m || m.includes(k), a = on ? 1 : 0.5, uv = r.uv || o.uv || 110, col = r.col || RC[r.k] || P.ink;
+        const m = map[b.i], on = b.i < 0 || !m || m.includes(k), a = on ? 1 : 0.5, uv = r.uv || o.uv || 110, col = colOf(r.col) || RC[r.k] || P.ink;
         box(g, x0 - 16, yc(k) - rh * 0.44, w + 32, rh * 0.88, { stroke: on ? P.ink : P.dim, lw: 3, a: on ? 1 : 0.7 });
         if (r.lab) txt(g, r.lab, x0 - 40, yc(k) - (r.sub ? 13 : 0), r.size || 24, col, { al: 'right', a });
         if (r.sub) txt(g, r.sub, x0 - 40, yc(k) + 17, 16, P.ink, { al: 'right', a, w: 500 });
@@ -402,5 +405,4 @@ export function conds() {
   };
 }
 
-function fallback() { return { home: HOME, anchors: [], draw(g) { bg(g); } }; }
-export const SCENES = { rows, stops, loop, dipole, elec, scalp, vm, eyes, sync, head, hypno, ilae, conds, fallback };
+export const SCENES = { rows, stops, loop, dipole, elec, scalp, vm, eyes, sync, head, hypno, ilae, conds };

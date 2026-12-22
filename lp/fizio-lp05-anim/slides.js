@@ -6,7 +6,7 @@
 //   lvl: nivelul slide-ului; id: numele stabil al slide-ului;
 //   station: { items: [[întrebarea, noțiunea, notă, id-ul slide-ului de recitit]], src, presupus } pe ultimul slide al nivelului;
 //   întrebările stației stau în `points`, ca să se vadă cu orice motor;
-//   LEVELS: n, id, title, min + from, to, station (numere de slide, de la 1).
+//   la final, DECK și NIVELE în forma motorului comun (tools/GHID_motor_nivele.md): stația fiecărui nivel se face din slide-ul lui de stație.
 
 export const GLOS = [
   ['EEG', 'electroencefalografia / electroencefalograma'], ['LP', 'lucrarea practică'], ['OSPE', 'examen practic obiectiv structurat (EN: objective structured practical examination)'],
@@ -42,18 +42,15 @@ const q = (...a) => a.map((s, i) => ({ h: `Întrebarea ${i + 1}`, d: [s] }));
 const SL = [
   /* ================= NIVELUL 1 · De unde vine semnalul ================= */
   {
-    lvl: 1, deckName: 'Fiziologie · LP 5 · Electroencefalografia',
-    scene: 'stops', sceneOpts: { stops: [['De unde vine semnalul', 'dipolul neuronal'], ['Ritmurile și aparatul', 'beta, alfa, teta, delta'], ['Conștiența, somnul', 'și moartea cerebrală'], ['Epilepsia', 'și probele din LP']] },
-    anim: false, spec: 'Static: cele patru niveluri ca opriri pe o linie; se aprinde oprirea punctului.',
-    kick: K + ' · Înainte să începi', title: 'Electroencefalografia: patru niveluri, două teme de OSPE', hud: ['tematica OSPE Fiziologie · temele 7 și 8'],
+    lvl: 1, scene: 'stops', sceneOpts: { stops: [['Două etape', 'din două lucrări diferite'], ['Un traseu sau o figură', 'și întrebări scurte'], ['Unitatea de măsură', 'Hz, µV']] },
+    anim: false, spec: 'Static: trei opriri pe o linie (două etape, un traseu sau o figură, unitatea de măsură); se aprinde oprirea punctului.',
+    kick: K + ' · Înainte să începi', title: 'La stație răspunzi scurt, pe un traseu sau pe o figură', hud: ['tematica OSPE Fiziologie · temele 7 și 8'],
     points: [
-      { h: 'De unde vine semnalul', d: ['ce măsoară EEG, dipolul, de ce neuronii piramidali'] },
-      { h: 'Ritmurile și aparatul', d: ['beta, alfa, teta, delta, cu cifre · sistemul 10–20'] },
-      { h: 'Conștiența, somnul, moartea cerebrală', d: ['tema 8 din tematica OSPE'] },
-      { h: 'Epilepsia și probele din LP', d: ['tema 7 din tematica OSPE · calculul mental și hiperventilația'] },
-      { h: 'La stație', d: ['răspunsuri scurte pe un traseu sau pe o figură; !!unitatea de măsură!! (Hz, µV) se spune mereu'] },
+      { h: 'Două etape', d: ['stația are două etape, din două lucrări practice diferite: 9 puncte + 1 din oficiu'] },
+      { h: 'Un traseu sau o figură', d: ['și câteva întrebări scurte; electroencefalografia acoperă temele 7 și 8 din tematica OSPE'] },
+      { h: 'Unitatea de măsură', d: ['!!unitatea de măsură!! (Hz, µV) se spune mereu, lângă fiecare valoare'] },
     ],
-    xtra: 'Stația de Fiziologie are 2 etape din 2 lucrări diferite, 9 puncte + 1 din oficiu. Forma vine din baremele anului trecut; pentru anul acesta nu e confirmată.',
+    xtra: 'Forma stației vine din baremele anului trecut; pentru anul acesta nu e confirmată.',
   },
   {
     lvl: 1, scene: 'scalp', sceneOpts: { mode: 'what' }, anim: false, spec: 'Static: secțiune prin cap (scalp, craniu, LCR, scoarță) cu un electrod sus și un rând de neuroni piramidali paraleli; se aprind pe rând electrodul, straturile, grupul de neuroni, un singur neuron încercuit.',
@@ -133,7 +130,7 @@ const SL = [
 
   /* ================= NIVELUL 2 · Ritmurile și aparatul ================= */
   {
-    lvl: 2, scene: 'rows', sceneOpts: { rows: [{ k: 'f2', lab: '2 Hz', col: '#00B7FF' }, { k: 'f4', lab: '4 Hz', col: '#00E676' }, { k: 'f16', lab: '16 Hz', col: '#FFD600' }, { k: 'fsum', lab: 'suma lor', col: '#FFFFFF', uv: 140 }], secs: 1, uv: 60, bars: false, map: [[0, 1, 2, 3], [0, 1, 2, 3], [0, 1, 2], [3]], anch: [[60, 40], [940, 40], [60, 330], [60, 720]] },
+    lvl: 2, scene: 'rows', sceneOpts: { rows: [{ k: 'f2', lab: '2 Hz', col: 'albastru' }, { k: 'f4', lab: '4 Hz', col: 'verde' }, { k: 'f16', lab: '16 Hz', col: 'galben' }, { k: 'fsum', lab: 'suma lor', col: 'alb', uv: 140 }], secs: 1, uv: 60, bars: false, map: [[0, 1, 2, 3], [0, 1, 2, 3], [0, 1, 2], [3]], anch: [[60, 40], [940, 40], [60, 330], [60, 720]] },
     anim: false, spec: 'Static: patru trasee de 1 secundă: unde sinusoidale de 2, 4 și 16 Hz cu aceeași amplitudine și, jos, suma lor (traseu neregulat).',
     kick: L2 + ' · Traseul', title: 'Traseul EEG e neregulat pentru că e o sumă de unde', hud: ['material LP · Figura 9'],
     points: [
@@ -203,7 +200,7 @@ const SL = [
     ],
   },
   {
-    lvl: 2, scene: 'rows', sceneOpts: { rows: [{ k: 'alpha', col: '#FFFFFF' }], secs: 2, anch: [] }, anim: false, spec: 'Static, fără etichete: un traseu de 2 secunde cu fusuri de 10 Hz, cu etalonul de 1 s și 50 µV.',
+    lvl: 2, scene: 'rows', sceneOpts: { rows: [{ k: 'alpha', col: 'alb' }], secs: 2, anch: [] }, anim: false, spec: 'Static, fără etichete: un traseu de 2 secunde cu fusuri de 10 Hz, cu etalonul de 1 s și 50 µV.',
     kick: L2 + ' · Stația', title: ST, hud: ['stația · traseul fără răspunsuri'],
     points: q('Determină frecvența undelor și numește ritmul.', 'Între ce valori de frecvență și de amplitudine se încadrează acest ritm?', 'În ce stare e subiectul? Are ochii închiși sau deschiși?', 'Ce se întâmplă cu traseul când deschide ochii?', 'Cum ar arăta, față de acesta, un traseu cu ritm delta?'),
     station: { items: [
@@ -228,7 +225,7 @@ const SL = [
     xtra: 'În baremul anului trecut pragul apare ca „sub 4 Hz”. Materialul de LP scrie „sub 4–5 Hz”: la examen dai varianta din LP.',
   },
   {
-    lvl: 3, scene: 'rows', sceneOpts: { rows: [{ k: 'n1', lab: 'N1', col: '#FFD600' }, { k: 'n2', lab: 'N2', col: '#FFD600', tags: [[1.25, 'fus de somn'], [2.72, 'complex K']] }, { k: 'n3', lab: 'N3', col: '#B14DFF' }], secs: 4, uv: 120, map: [[0], [1], [2], [0, 1, 2]], anch: [[60, 130], [60, 380], [60, 630], [950, 60]] },
+    lvl: 3, scene: 'rows', sceneOpts: { rows: [{ k: 'n1', lab: 'N1', col: 'galben' }, { k: 'n2', lab: 'N2', col: 'galben', tags: [[1.25, 'fus de somn'], [2.72, 'complex K']] }, { k: 'n3', lab: 'N3', col: 'violet' }], secs: 4, uv: 120, map: [[0], [1], [2], [0, 1, 2]], anch: [[60, 130], [60, 380], [60, 630], [950, 60]] },
     anim: false, spec: 'Static: trei trasee de 4 secunde: N1 (teta), N2 (fond teta cu un fus de somn și un complex K, etichetate), N3 (delta amplu).',
     kick: L3 + ' · Somnul NREM', title: 'Somnul cu unde lente: trei stadii, tot mai adânc', hud: ['material LP · Figura 11 A'],
     points: [
@@ -249,7 +246,7 @@ const SL = [
     ],
   },
   {
-    lvl: 3, scene: 'rows', sceneOpts: { rows: [{ k: 'alpha', lab: 'veghe relaxată' }, { k: 'n1', lab: 'N1', col: '#FFD600' }, { k: 'n3', lab: 'N3', col: '#B14DFF' }, { k: 'rem', lab: 'REM', col: '#FF4FA3' }, { k: 'flat', lab: 'moarte cerebrală', col: '#FFFFFF' }], secs: 3, uv: 120, x0: 300 },
+    lvl: 3, scene: 'rows', sceneOpts: { rows: [{ k: 'alpha', lab: 'veghe relaxată' }, { k: 'n1', lab: 'N1', col: 'galben' }, { k: 'n3', lab: 'N3', col: 'violet' }, { k: 'rem', lab: 'REM', col: 'roz' }, { k: 'flat', lab: 'moarte cerebrală', col: 'alb' }], secs: 3, uv: 120, x0: 300 },
     anim: false, spec: 'Static: cinci trasee de 3 secunde, unul sub altul: veghe relaxată (alfa), N1 (teta), N3 (delta), REM (rapid, mic), moarte cerebrală (linie dreaptă).',
     kick: L3 + ' · Stare și traseu', title: 'Fiecare stare are traseul ei', hud: ['recapitularea nivelului · tema OSPE 8'],
     points: [
@@ -261,7 +258,7 @@ const SL = [
     ],
   },
   {
-    lvl: 3, scene: 'rows', sceneOpts: { rows: [{ k: 'awake', lab: 'A', col: '#FFFFFF' }, { k: 'n3', lab: 'B', col: '#FFFFFF' }, { k: 'n2', lab: 'C', col: '#FFFFFF' }], secs: 4, uv: 120, x0: 130, anch: [] },
+    lvl: 3, scene: 'rows', sceneOpts: { rows: [{ k: 'awake', lab: 'A', col: 'alb' }, { k: 'n3', lab: 'B', col: 'alb' }, { k: 'n2', lab: 'C', col: 'alb' }], secs: 4, uv: 120, x0: 130, anch: [] },
     anim: false, spec: 'Static, fără etichete de răspuns: trei trasee de 4 secunde notate A (rapid, mic), B (lent, amplu), C (fond lent cu un fus și un complex bifazic), cu etalon.',
     kick: L3 + ' · Stația', title: ST, hud: ['stația · traseele fără răspunsuri'],
     points: q('Compară traseul B cu traseul A: frecvența și amplitudinea.', 'Ce spun cele două trasee despre activitatea neuronală și despre conștiență? Subiectul cu traseul A e conștient? Sub ce frecvență se pierde conștiența?', 'Traseul C e din somn: ce stadiu e și după ce elemente îl recunoști?', 'De ce se numește somnul REM „paradoxal”?', 'Ce arată EEG-ul în moartea cerebrală?'),
@@ -276,7 +273,7 @@ const SL = [
 
   /* ================= NIVELUL 4 · Epilepsia și probele din LP ================= */
   {
-    lvl: 4, scene: 'rows', sceneOpts: { rows: [{ k: 'sharp', lab: 'undă ascuțită', size: 19 }, { k: 'spike', lab: 'vârfuri', size: 19 }, { k: 'sw1', lab: 'complex vârf-', sub: 'undă lentă', size: 19 }, { k: 'poly', lab: 'polivârfuri', size: 19 }, { k: 'polysw', lab: 'complex polivârfuri-', sub: 'undă lentă', size: 19 }].map((r) => ({ ...r, col: '#FF8A00' })), secs: 3, uv: 130, x0: 320, map: [[0, 1, 2, 3, 4], [0, 1], [2, 4], [0, 1, 2, 3, 4]], anch: [[50, 36], [50, 180], [50, 480], [950, 36]] },
+    lvl: 4, scene: 'rows', sceneOpts: { rows: [{ k: 'sharp', lab: 'undă ascuțită', size: 19 }, { k: 'spike', lab: 'vârfuri', size: 19 }, { k: 'sw1', lab: 'complex vârf-', sub: 'undă lentă', size: 19 }, { k: 'poly', lab: 'polivârfuri', size: 19 }, { k: 'polysw', lab: 'complex polivârfuri-', sub: 'undă lentă', size: 19 }].map((r) => ({ ...r, col: 'portocaliu' })), secs: 3, uv: 130, x0: 320, map: [[0, 1, 2, 3, 4], [0, 1], [2, 4], [0, 1, 2, 3, 4]], anch: [[50, 36], [50, 180], [50, 480], [950, 36]] },
     anim: false, spec: 'Static: cinci trasee de 3 secunde cu tiparele din figura LP-ului: undă ascuțită, vârfuri, complex vârf-undă lentă, polivârfuri, complex polivârfuri-undă lentă.',
     kick: L4 + ' · Epilepsia pe EEG', title: 'Epilepsia pe EEG: vârful și complexul vârf-undă', hud: ['material LP · Figura 12 · tema OSPE 7'],
     points: [
@@ -320,7 +317,7 @@ const SL = [
     ],
   },
   {
-    lvl: 4, scene: 'rows', sceneOpts: { rows: [{ k: 'sw4', lab: 'stânga', sub: 'frontal', col: '#FFFFFF' }, { k: 'sw4', lab: 'stânga', sub: 'parietal', col: '#FFFFFF' }, { k: 'sw4', lab: 'dreapta', sub: 'frontal', col: '#FFFFFF' }, { k: 'sw4', lab: 'dreapta', sub: 'parietal', col: '#FFFFFF' }], secs: 4, uv: 140, anch: [] },
+    lvl: 4, scene: 'rows', sceneOpts: { rows: [{ k: 'sw4', lab: 'stânga', sub: 'frontal', col: 'alb' }, { k: 'sw4', lab: 'stânga', sub: 'parietal', col: 'alb' }, { k: 'sw4', lab: 'dreapta', sub: 'frontal', col: 'alb' }, { k: 'sw4', lab: 'dreapta', sub: 'parietal', col: 'alb' }], secs: 4, uv: 140, anch: [] },
     anim: false, spec: 'Static, fără etichete de răspuns: patru canale (stânga frontal și parietal, dreapta frontal și parietal), 4 secunde: fond normal, apoi aceeași descărcare repetată de complexe vârf-undă în toate canalele în același timp, apoi fond normal.',
     kick: L4 + ' · Stația', title: ST, hud: ['stația · traseul fără răspunsuri'],
     points: q('Ce element patologic apare pe traseu și ce afecțiune sugerează?', 'Ce se întâmplă cu neuronii când apare?', 'Debutul e focal sau generalizat? Argumentează. Ce se întâmplă cu conștiența?', 'Numește tipurile de crize generalizate și descrie absența.', 'Cum poate fi EEG-ul între crize?', 'Numește alte două utilizări ale EEG.'),
@@ -361,10 +358,22 @@ SL.forEach((s) => {
   s.station.items = s.station.items.map((it, k) => [it[0], it[1], it[2] || '', r[k]]); s.station.src = SRC[s.id];
 });
 
-// nivelurile, pentru motor și pentru calendar: n, id, titlu, minute estimate + primul și ultimul slide (de la 1) și slide-ul de stație
+// ---------- forma cerută de motorul comun (tools/GHID_motor_nivele.md) ----------
+export const DECK = { id: 'fizio-lp05', materie: 'fizio', materieNume: 'Fiziologie', modul: 2, scurt: 'LP 5', titlu: 'LP 5 · Electroencefalografia' };
+
 const LT = [['semnalul', 'De unde vine semnalul', 14], ['ritmurile', 'Ritmurile și aparatul', 14], ['constienta-somnul', 'Conștiența, somnul, moartea cerebrală', 10], ['epilepsia', 'Epilepsia și probele din LP', 10]];
-export const LEVELS = LT.map(([id, title, min], k) => {
-  const idx = SL.map((s, i) => (s.lvl === k + 1 ? i + 1 : 0)).filter(Boolean);
-  return { n: k + 1, id, title, min, from: idx[0], to: idx[idx.length - 1], station: idx[idx.length - 1] };
+const PRES = 'Forma stației vine din baremele anului trecut; pentru anul acesta nu e confirmată.';
+export const NIVELE = LT.map(([id, titlu, minute], k) => {
+  const all = SL.filter((s) => s.lvl === k + 1), st = all.find((s) => s.station);
+  return {
+    id, titlu, minute, slides: all.filter((s) => !s.station),
+    statie: {
+      scena: { scene: st.scene, sceneOpts: st.sceneOpts },
+      ordine: st.points.map((p) => p.d[0]),
+      secunde: 180, // o etapă din cele două ale stației de 6 minute
+      abrevieri: 'EEG OSPE LP Hz µV',
+      presupus: st.station.presupus ? 'Întrebări făcute după textul LP-ului; partea aceasta nu apare în baremele anului trecut.' : PRES,
+      items: st.station.items.map(([g, t, nota, la]) => ({ g: 'Întrebarea ' + g, t: nota === 'totul sau nimic' ? t + ' (totul sau nimic)' : t, la, ...(nota === 'presupus' || st.station.presupus ? { presupus: true } : {}) })),
+    },
+  };
 });
-export const SLIDES = SL;

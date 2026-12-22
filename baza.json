@@ -17,5 +17,68 @@
   "curs": {
    "nota": "Pe site nu sunt materiale de curs la Histologie."
   }
+ },
+ "fizio": {
+  "lp": {
+   "surse": [
+    "Materialele oficiale de lucrări practice ale disciplinei pentru Modulul 2 (8 capitole; cel de electroencefalografie e ediția 2026)",
+    "Tematica oficială OSPE pentru Modulul 2 (9 teme)",
+    "12 fișe de barem reale de la OSPE-ul disciplinei din 2025–2026, când materia se făcea în anul III, și răspunsul disciplinei la contestații",
+    "Regulamentul disciplinei"
+   ],
+   "adancime": [
+    "LP 5 (electroencefalografia), făcut pe 22.12.2026 direct pe niveluri: materialul oficial (18 pagini) citit integral, figurile privite pagină cu pagină. Stațiile folosesc itemii de electroencefalografie din cele 4 fișe de barem în care a picat; unde nu există barem (dipolii, stadiile somnului, clasificarea crizelor), noțiunile sunt luate din text și marcate „presupus”.",
+    "LP 3 (analizatorul auditiv): recitit integral pe 22.12.2026, pe materialul oficial și pe cele 3 fișe de barem cu etapă de auz; forma nouă, pe niveluri, nu e încă pe site.",
+    "LP 1, 2 și 4 sunt în forma din 10.12.2026: scrise din textul capitolelor de LP, înainte să existe baremele. Pe 19.12.2026 au fost comparate cu cele 12 bareme: cam o treime din text citită rând cu rând, restul verificat automat (cifre și termeni). Sunt corecte față de LP, dar au în jur de un sfert de text în afara tematicii și răspunsuri-model mai lungi decât cere examenul. La LP 4, partea de electromiografie urmează capitolul vechi, nu materialul din 2026."
+   ],
+   "verificare": [
+    "LP 5 și LP 3: verificare automată și un verificator separat de cel care le-a scris, cu sursa și baremele alături (la LP 5 și pe desene, față de figurile din material). Ce a găsit a fost corectat.",
+    "LP 1, 2 și 4: nu e consemnată nicio verificare independentă făcută la scriere, deci le socotim neverificate independent. Desenele și animațiile lor nu au fost reverificate față de figurile din LP."
+   ],
+   "data": "2026-12-22",
+   "presupus": [
+    "Forma stației (două etape, câte un traseu sau o figură cu 2–5 întrebări scurte) vine din baremele anului trecut; nu există încă un barem de anul II pentru acest modul.",
+    "La electroencefalografie, materialul oficial descrie proba de hiperventilație, dar nu scrie ce rezultat dă, deși tema e în tematica OSPE.",
+    "Tematica OSPE leagă absența de complexele vârf-undă; în materialul oficial legătura nu e scrisă."
+   ]
+  },
+  "curs": {
+   "nota": "Pe site nu sunt materiale de curs la Fiziologie. Cursurile disciplinei nu au fost citite."
+  }
+ },
+ "farma": {
+  "lp": {
+   "surse": [
+    "Prezentările oficiale de LP ale disciplinei și materialele-suport ale lor (unde există: LP 1–3)",
+    "Tematica oficială OSPE pentru Modulul 2 (9 teme)",
+    "Baremele reale ale celor 9 variante de la OSPE-ul din Modulul 1 și materialul OSPE al disciplinei din Modulul 1"
+   ],
+   "adancime": "LP 1–3 au fost scrise pe 11.12.2026 din prezentările și materialele-suport oficiale și refăcute pe 19–22.12.2026 în forma de barem. Forma (ce se cere, câte noțiuni, în ce ordine) vine din compararea celor 27 de subiecte din baremele Modulului 1 cu materialele de LP. Cursurile disciplinei nu au fost folosite. LP 4–6 nu sunt încă făcute.",
+   "verificare": "O verificare independentă e consemnată la LP 2. La LP 1 și LP 3 nu e consemnat ce verificare independentă s-a făcut.",
+   "data": "2026-12-22",
+   "presupus": [
+    "Că fișa de examen are aceeași formă și în Modulul 2 ca în Modulul 1.",
+    "Materialul sintetic al disciplinei pentru OSPE-ul din Modulul 2 nu fusese publicat la această dată; când apare, materialele se aliniază la el."
+   ]
+  },
+  "curs": {
+   "nota": "Pe site nu sunt materiale de curs la Farmacologie. Cursurile publicate de disciplină nu au fost citite."
+  }
+ },
+ "fiziopat": {
+  "lp": {
+   "surse": [
+    "Cele 3 prezentări oficiale de LP ale disciplinei pentru Modulul 2 și cele 6 cazuri clinice",
+    "Tematica și regulamentul disciplinei"
+   ],
+   "adancime": "La 22.12.2026 au fost citite integral doar regulamentul și tematica. Prezentările de LP nu au fost încă citite în adâncime și pe site nu există încă materiale de Fiziopatologie pentru acest modul.",
+   "data": "2026-12-22",
+   "presupus": [
+    "Lista oficială de subiecte pentru examenul practic nu fusese publicată; forma examenului e presupusă după cea din Modulul 1."
+   ]
+  },
+  "curs": {
+   "nota": "Pe site nu sunt materiale de curs la Fiziopatologie."
+  }
  }
 }
