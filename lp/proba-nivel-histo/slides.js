@@ -1,6 +1,6 @@
 // NIVEL DE PROBĂ · Histologie LP 3 · o singură lamă (cerebelul), de la zero până la stație.
 // Conținutul medical vine NESCHIMBAT din deck-ul LP 3 (slides_base.js); aici e doar ordinea nouă:
-// ghicești → înveți cu „spui întâi” → spui stația și bifezi noțiunile → contorul + cufărul.
+// înveți lama normal → spui stația o singură dată, la final, și bifezi noțiunile → contorul + cufărul.
 import { SLIDES as BASE, GLOS, TERMS } from './slides_base.js';
 
 const by = (f) => { const s = BASE.find(f); if (!s) throw new Error('slide lipsă în slides_base.js'); return s; };
@@ -9,9 +9,6 @@ const cb1 = by((s) => s.scene === 'atlas' && s.sceneOpts.img === 'cb1');
 const dd = by((s) => s.scene === 'ddPair' && s.sceneOpts.a === 'cb');
 
 const K = 'Histologie · LP 3 · Nivelul 2';
-
-// „spui întâi”: ask = apare titlul punctului, spui ce știi, apoi → arată textul.
-const ask = (s, kick) => ({ ...s, kick: kick || s.kick, ask: true });
 
 // noțiunile stației, în ordinea fișei (recunoaștere → descriere → DD); textul e cel din secțiunea de recapitulare a LP 3
 const ITEMS = [
@@ -37,31 +34,21 @@ export const SLIDES = [
   {
     deckName: 'Nivel de probă · Histologie LP 3',
     scene: 'nvPath', kick: 'Nivel de probă · ~12 minute', title: 'Un nivel = o lamă, de la zero până la stația spusă cu voce tare',
-    hud: ['nivel de probă'], anim: false, spec: 'Traseul nivelului, fix: 4 opriri legate cu o linie; oprirea punctului se aprinde.',
+    hud: ['nivel de probă'], anim: false, spec: 'Traseul nivelului, fix: 3 opriri legate cu o linie; oprirea punctului se aprinde.',
     points: [
-      { h: 'Ghicești', d: ['vezi lama fără etichete și spui ce crezi că e'] },
-      { h: 'Înveți cu „spui întâi”', d: ['apare titlul punctului și structura; spui ce știi, apoi **→** arată textul'] },
-      { h: 'Spui stația', d: ['ca la OSPE, cu voce tare; apoi bifezi ce noțiuni ai spus'] },
+      { h: 'Înveți lama', d: ['slide-urile din deck-ul LP 3, citite normal, fără ghicit'] },
+      { h: 'Spui stația', d: ['o singură dată, la final: ca la OSPE, cu voce tare; apoi bifezi ce noțiuni ai spus'] },
       { h: 'Contorul și cufărul', d: ['contorul numără stațiile spuse, nu nota; la final deschizi un cufăr'] },
     ],
     xtra: 'Probă de format: textul medical e cel din deck-ul LP 3, neschimbat. Navighezi tot cu săgeata dreapta sau swipe.',
     beatDur: 5,
   },
-  {
-    scene: 'atlas', sceneOpts: { ...cb1.sceneOpts, marks: [] }, ask: true,
-    kick: K + ' · Ghicește întâi', title: 'Ce lamă e asta?',
-    hud: ['poză reală · ob. mic'], anim: false, spec: 'Poza reală (LP 3 oficial), fixă, fără cercuri și fără etichete.',
-    points: [
-      { h: 'Ce organ e și ce colorație?', d: ['!!cerebel!!, colorație **HE**'] },
-      { h: 'După ce îl recunoști la ob. mic?', d: ['substanța cenușie !!la exterior!!, în 3 straturi; substanța albă în interior'] },
-    ],
-  },
-  ask(scene('cbLow'), K + ' · Ob. mic · HE'),
-  ask(scene('cbLayers'), K + ' · Ob. mare · Straturile · HE'),
-  ask(scene('cbPurk'), K + ' · Ob. mare · Celula Purkinje · HE'),
-  ask(scene('cbWhy'), K + ' · De ce arată așa?'),
-  { ...cb1, ask: 'blind', kick: K + ' · Pe lama reală · Ob. mic · HE', title: 'Ce e în fiecare cerc?', hud: ['poză reală · ob. mic'] },
-  ask(dd, K + ' · Diagnostic diferențial'),
+  { ...scene('cbLow'), kick: K + ' · Ob. mic · HE' },
+  { ...scene('cbLayers'), kick: K + ' · Ob. mare · Straturile · HE' },
+  { ...scene('cbPurk'), kick: K + ' · Ob. mare · Celula Purkinje · HE' },
+  { ...scene('cbWhy'), kick: K + ' · De ce arată așa?' },
+  { ...cb1, kick: K + ' · Pe lama reală · Ob. mic · HE' },
+  { ...dd, kick: K + ' · Diagnostic diferențial' },
   {
     scene: 'atlas', sceneOpts: { ...cb1.sceneOpts, marks: [] },
     kick: K + ' · Stația', title: 'Spune stația cu voce tare, ca la OSPE',

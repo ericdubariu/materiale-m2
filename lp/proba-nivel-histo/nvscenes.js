@@ -6,10 +6,10 @@ const HOME = { x: 500, y: 467, z: 1 };
 function bg(g) { const gr = g.createLinearGradient(0, 0, 0, 934); gr.addColorStop(0, '#2e1838'); gr.addColorStop(1, '#140a1a'); g.fillStyle = gr; g.fillRect(-2000, -2000, 5000, 5000); }
 const acc = () => getComputedStyle(document.documentElement).getPropertyValue('--histo').trim() || '#C2558C';
 
-// traseul nivelului: 4 opriri
+// traseul nivelului: 3 opriri
 function nvPath() {
-  const P = [[210, 700], [400, 330], [640, 620], [810, 250]];
-  const names = ['ghicești', 'înveți', 'spui stația', 'cufărul'];
+  const P = [[230, 660], [510, 330], [790, 600]];
+  const names = ['înveți', 'spui stația', 'cufărul'];
   return {
     home: HOME, anchors: P.map(([x, y]) => [x, y - 78]),
     labels: P.map(([x, y], k) => ({ at: [x, y + 92], html: names[k] })),
@@ -28,9 +28,8 @@ function nvPath() {
         g.beginPath(); g.arc(x, y, on ? 58 + 3 * Math.sin(t * 3) : 50, 0, 7); g.fill(); g.shadowBlur = 0; g.stroke();
         g.strokeStyle = on ? '#fff' : 'rgba(255,255,255,.5)'; g.lineWidth = 7; g.lineCap = 'round'; g.lineJoin = 'round';
         g.beginPath();
-        if (k === 0) { g.arc(x, y - 8, 17, Math.PI, 0.35 * Math.PI); g.lineTo(x, y + 14); g.moveTo(x, y + 27); g.lineTo(x, y + 28); }
-        else if (k === 1) { g.rect(x - 20, y - 22, 40, 44); g.moveTo(x - 10, y - 8); g.lineTo(x + 10, y - 8); g.moveTo(x - 10, y + 6); g.lineTo(x + 10, y + 6); }
-        else if (k === 2) { g.roundRect(x - 11, y - 28, 22, 36, 11); g.moveTo(x - 22, y - 2); g.arc(x, y - 2, 22, Math.PI, 0, true); g.moveTo(x, y + 20); g.lineTo(x, y + 30); }
+        if (k === 0) { g.rect(x - 20, y - 22, 40, 44); g.moveTo(x - 10, y - 8); g.lineTo(x + 10, y - 8); g.moveTo(x - 10, y + 6); g.lineTo(x + 10, y + 6); }
+        else if (k === 1) { g.roundRect(x - 11, y - 28, 22, 36, 11); g.moveTo(x - 22, y - 2); g.arc(x, y - 2, 22, Math.PI, 0, true); g.moveTo(x, y + 20); g.lineTo(x, y + 30); }
         else { g.roundRect(x - 26, y - 6, 52, 30, 5); g.moveTo(x - 26, y - 6); g.arc(x, y - 6, 26, Math.PI, 0); g.moveTo(x, y + 2); g.lineTo(x, y + 12); }
         g.stroke(); g.restore();
       });
