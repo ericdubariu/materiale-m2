@@ -293,12 +293,54 @@
       "tip": "lp",
       "modul": 2,
       "title": "LP 4 · Electromiografia, conducerea nervoasă și preparatul neuromuscular",
-      "sub": "electromiografia și cele trei trasee + ritmul Piper, neuropatia vs miopatia, viteza de conducere nervoasă pe nervul ulnar, secusa, sumația, tetanosul și oboseala · temele OSPE 1, 2 și 9 · recapitulare la final (sl. 31–37)",
-      "slides": 37,
-      "path": "lp/fizio-lp04-anim/index.html",
+      "sub": "unitatea motorie și electromiograful, cele trei trasee și ritmul Piper, boala neuronului motor vs. miopatia, secusa și pragul, sumația, tetanosul și oboseala, viteza de conducere nervoasă · temele OSPE 1, 2 și 9 · un nivel pe temă, cu stația lui la final · runda de stații în loc de recapitulare",
+      "slides": 31,
+      "path": "lp/fizio-lp04-nivele/index.html",
       "added": "2026-12-10",
-      "updated": "2026-12-10",
-      "ord": 40
+      "updated": "2026-12-22",
+      "ord": 40,
+      "nivele": {
+        "id": "fizio-lp04",
+        "path": "lp/fizio-lp04-nivele/index.html",
+        "lista": [
+          [
+            "um",
+            "Unitatea motorie, contracțiile, electromiograful",
+            15,
+            9
+          ],
+          [
+            "trasee",
+            "Recrutarea și traseele EMG",
+            11,
+            8
+          ],
+          [
+            "neuron-miopatie",
+            "Boala neuronului motor vs. miopatia",
+            11,
+            12
+          ],
+          [
+            "secusa",
+            "Stimularea, secusa și pragul",
+            13,
+            15
+          ],
+          [
+            "tetanos",
+            "Superpoziția, tetanosul, oboseala",
+            13,
+            14
+          ],
+          [
+            "conducerea",
+            "Viteza de conducere nervoasă",
+            11,
+            8
+          ]
+        ]
+      }
     },
     {
       "id": "fizio-lp05-anim",
