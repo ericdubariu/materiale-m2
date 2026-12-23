@@ -3,15 +3,25 @@
  "histo": {
   "lp": {
    "surse": [
-    "Materialele oficiale de LP ale disciplinei pentru Modulul 2 (2026–2027): textul și pozele preparatelor",
-    "Tematica oficială a examenului practic OSPE pentru Modulul 2: lista preparatelor și paginile din îndrumătorul de lucrări practice",
-    "Fișa de evaluare OSPE a disciplinei: recunoaștere, descriere, diagnostic diferențial"
+    "Materialele oficiale de LP ale disciplinei pentru Modulul 2 (2026–2027), 4 lucrări: textul și pozele preparatelor",
+    "Tematica disciplinei pentru Modulul 2 și tematica oficială a examenului practic OSPE (10 preparate)",
+    "Fișa de evaluare OSPE a disciplinei, cea folosită în Modulul 1: recunoaștere, descriere, diagnostic diferențial"
    ],
-   "adancime": "Textul fiecărui LP urmează materialul oficial al lucrării; din afara lui nu s-a adăugat materie. Cercurile de pe poze sunt puse doar unde materialul disciplinei arată structura.",
-   "verificare": "Fiecare material a trecut printr-o verificare automată (text, abrevieri, ce e marcat ca punctat) și printr-un al doilea verificator, separat de cel care l-a scris, care l-a comparat cu sursa.",
+   "adancime": [
+    "Materialele au fost scrise pe 08–10.12.2026 din materialul oficial al fiecărei lucrări, citit integral; pe 17.12.2026 s-a scos din ele tot ce nu era în materialul de LP. La trecerea pe niveluri (22–23.12.2026) textul a rămas în mare același; noi sunt nivelurile și noțiunile stațiilor. Îndrumătorul de lucrări practice trecut în tematica OSPE nu e consemnat ca sursă de text. Cursurile nu au fost folosite.",
+    "LP 1 (cartilaj și os): comparat din nou cu materialul oficial la trecerea pe niveluri; s-au scos animațiile cu procese pe care LP-ul nu le descrie și câteva detalii din afara lui.",
+    "LP 2 (țesutul nervos): comparat pe 23.12.2026 cu materialul oficial, text și toate cele 19 pagini. Două poze cu impregnație argentică erau întoarse cu 180° față de LP și au fost îndreptate; cercurile au fost mutate pe neuronii arătați de săgețile disciplinei; denumirile sunt cele din materialul de LP («scoarța cerebrală», «impregnație argentică»), cu varianta din tematică în paranteză.",
+    "LP 3 (sistemul nervos): la trecerea pe niveluri nu a fost comparat din nou cu materialul oficial; au fost verificate doar noțiunile stațiilor față de slide-uri.",
+    "LP 4 (țesutul muscular): comparat la trecerea pe niveluri cu materialul oficial (cercuri mutate pe structură, o imagine numită ca în LP, conspect completat). Mușchiul cardiac nu e în tematica modulului și nu apare în materiale.",
+    "Anunțurile și materialele disciplinei nu au fost recitite după 10.12.2026."
+   ],
+   "verificare": "Toate materialele trec printr-o verificare automată (text tăiat, abrevieri, ce e marcat ca punctat). La LP 1, 2 și 4, la trecerea pe niveluri, un al doilea verificator, separat de cel care a scris, a comparat materialul cu sursa oficială. La LP 3, al doilea verificator a privit doar stațiile. Pentru materialele inițiale (08–10.12.2026), o verificare separată e consemnată doar la LP 2.",
+   "data": "2026-12-23",
    "presupus": [
-    "Fișa de evaluare e cea folosită în Modulul 1; pentru Modulul 2 nu a apărut alta.",
-    "Țesutul muscular cardiac nu e în tematica modulului și nu apare în materiale."
+    "Fișa de evaluare e cea folosită în Modulul 1; pentru Modulul 2 nu am găsit alta (ultima căutare: 10.12.2026).",
+    "Că la recunoaștere se spun denumirile din materialul de LP, nu cele din tematică: «scoarța cerebrală» (tematica: «creier»), «impregnație argentică» (tematica: «impregnație Golgi»), jejun la mușchiul neted (tematica: «ileon»). Materialele le dau pe amândouă.",
+    "La LP 2, materialul de LP are 2 lame (neuronul în HE și astrocitul), iar tematica 3 (și neuronul în impregnație); în material sunt toate trei.",
+    "La LP 2, în diagnosticul diferențial dintre neuronul în HE și cel în impregnație, diferența de nucleu e dedusă, nu scrisă în LP."
    ]
   },
   "curs": {
