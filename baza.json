@@ -99,5 +99,32 @@
   "curs": {
    "nota": "Pe site nu sunt materiale de curs la Fiziopatologie."
   }
+ },
+ "genetica": {
+  "lp": {
+   "surse": [
+    "Caietul de lucrări practice al disciplinei (ediția 2021) și cartea de aplicații practice din bibliografie, pe paginile din tematica oficială a lucrărilor",
+    "Grile reale din testele de la lucrări (anul acesta și ani trecuți) și exercițiile din caiet",
+    "Fișa disciplinei dintr-un an anterior, pentru felul în care se dă examenul practic"
+   ],
+   "adancime": [
+    "LP 4 (anomaliile structurale, nomenclatura, exercițiul cu formulă) și LP 6 (arborele genealogic, ereditatea monogenică, ABO și Rh) au fost rescrise pe niveluri pe 23.12.2026, din materialele făcute anterior pe paginile din tematică: conținutul a rămas, s-au scurtat textul și s-au scos dublurile. La finalul fiecărui nivel e o problemă de același tip cu exercițiile din caiet, cu date noi.",
+    "LP 6 nu are pagini în tematica oficială: e făcut pe capitolele corespunzătoare din caiet și din carte.",
+    "LP 1–3 sunt încă în forma veche (făcute pe paginile din tematică, cu secțiune de recapitulare la final)."
+   ],
+   "verificare": [
+    "LP 4 și LP 6: verificare automată și un verificator separat de cel care le-a scris, cu caietul, cartea și materialul vechi alături: fiecare slide pe text, fiecare problemă rezolvată din nou, desenele privite pe foi și, la cele animate, pe cadre. Ce a găsit a fost corectat.",
+    "LP 1–3: verificate la facerea lor, cu aceeași metodă; nu au fost reverificate acum."
+   ],
+   "data": "2026-12-23",
+   "presupus": [
+    "Forma examenului practic final nu e confirmată de disciplină; materialele presupun probleme de rezolvat (arbore genealogic, formulă citogenetică, risc).",
+    "Nu există barem: noțiunile de bifat din stații sunt pașii rezolvării din caiet și din carte.",
+    "Cele două surse nu spun la fel pe cine marchează săgeata din arbore (probandul sau consultandul); materialul o spune acolo unde apare."
+   ]
+  },
+  "curs": {
+   "nota": "Pe site nu sunt materiale de curs la Genetică."
+  }
  }
 }
