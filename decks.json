@@ -808,6 +808,49 @@
           ]
         ]
       }
+    },
+    {
+      "id": "farma-lp05-anim",
+      "subj": "farma",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 5 · Analgezice opioide. Miorelaxante",
+      "sub": "opioidele: grupele, calea durerii, mecanismul la sinapsă, receptorii μ, κ și δ, toleranța și dependența, sindromul de abstinență, supradoza și antidotul; miorelaxantele (curarizantele depolarizante și non-depolarizante, centralele, dantrolenul); cele 3 cazuri clinice · tema OSPE 7 (opioidele) · un nivel pe temă, cu stația lui la final · runda de stații în loc de recapitulare",
+      "slides": 27,
+      "path": "lp/farma-lp05-anim/index.html",
+      "added": "2026-12-23",
+      "updated": "2026-12-23",
+      "ord": 50,
+      "nivele": {
+        "id": "farma-lp05",
+        "path": "lp/farma-lp05-anim/index.html",
+        "lista": [
+          [
+            "opioide-mecanism",
+            "Opioidele: grupe și mecanism",
+            12,
+            14
+          ],
+          [
+            "receptori-caz1",
+            "Receptorii opioizi și cazul 1",
+            11,
+            13
+          ],
+          [
+            "dependenta-supradoza",
+            "Dependența, sevrajul, supradoza",
+            14,
+            16
+          ],
+          [
+            "miorelaxante",
+            "Miorelaxantele",
+            12,
+            10
+          ]
+        ]
+      }
     }
   ]
 }
