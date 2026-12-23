@@ -1,4 +1,4 @@
-// Scenele cartoon 2D ale Histo LP 2 (Modulul 2): țesutul nervos — neuronul piramidal (HE și impregnație Golgi), astrocitul protoplasmatic.
+// Scenele cartoon 2D ale Histo LP 2 (Modulul 2): țesutul nervos — neuronul piramidal (HE și impregnație argentică), astrocitul protoplasmatic.
 // Tema: fundal negru pur, contur alb pe negru; țesuturile rămân în culorile colorației lor (HE, argint). Kit-ul e cel comun.
 import { OUT, OUTA, clamp, lerp, ease, srand, rr, blob, paint, bb, glowRing, field, arrow } from '../../comun/kit2d.js';
 import { cul } from '../../comun/tema.js';
@@ -107,7 +107,7 @@ function three(names, labels) {
     },
   };
 }
-const cover = () => three(['he', 'ag', 'as'], ['neuron piramidal · HE', 'neuron piramidal · Golgi', 'astrocit protoplasmatic · argentic']);
+const cover = () => three(['he', 'ag', 'as'], ['neuron piramidal · HE', 'neuron piramidal · impregnație argentică', 'astrocit protoplasmatic · argentic']);
 const recap = () => three(['he', 'ag', 'as']);
 
 // clasificarea: țesut nervos → neuroni + celule gliale; SNC vs SNP

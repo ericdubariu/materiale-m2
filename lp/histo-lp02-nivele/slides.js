@@ -1,4 +1,4 @@
-// Histo LP 2 · Modulul 2 · țesutul nervos: neuronul piramidal (HE și impregnație Golgi), astrocitul protoplasmatic. PE NIVELURI.
+// Histo LP 2 · Modulul 2 · țesutul nervos: neuronul piramidal (HE și impregnație argentică), astrocitul protoplasmatic. PE NIVELURI.
 // Textul vine din LP 2 oficial (Disciplina de Histologie, UMFST, an II, modulul II, 2026–2027) și din tematica modulului;
 // e textul deck-ului histo-lp02-anim, neschimbat. Aici e doar împărțirea pe niveluri și stațiile (jos, la NIVELE).
 // `xtra` = avertisment scurt (chenarul albastru), nu materie.
@@ -25,7 +25,7 @@ export const TERMS = [
   ['scoarț', 'scoarța cerebrală', 'stratul de la suprafața creierului'],
 ];
 
-const T1 = 'HE · scoarța cerebrală', T2 = 'impregnație Golgi · scoarța cerebrală', T3 = 'impregnație argentică · scoarța cerebrală';
+const T1 = 'HE · scoarța cerebrală', T2 = 'impregnație argentică · scoarța cerebrală', T3 = 'impregnație argentică · scoarța cerebrală';
 
 const S = [
   {
@@ -58,8 +58,8 @@ const S = [
       { h: 'Descrierea · max 6 p', d: ['**ob. mic** (unde e celula), apoi **ob. mare** (pericarionul, nucleul, prelungirile)'] },
       { h: 'DD · 2 p', d: ['**o singură lamă**: lama + colorația + organul (0,5 p) și !!3 trăsături × 0,5 p!!'] },
     ],
-    why: 'La LP 2 colorația face diferența: același neuron piramidal apare și în HE, și în impregnație Golgi. Dacă greșești colorația, pierzi punctul eliminatoriu.',
-    xtra: 'Presupus: fișa e cea oficială a disciplinei (Histologie, „O.S.P.E. – Fișa de evaluare”); pentru M2 nu a apărut una nouă. Tematica scrie «creier» și «impregnație Golgi»; materialul de LP scrie «scoarța cerebrală» și «impregnație argentică». Lista din LP are 2 lame (neuronul HE și astrocitul), tematica 3 (și neuronul în impregnație).',
+    why: 'La LP 2 colorația face diferența: același neuron piramidal apare și în HE, și în impregnație argentică. Dacă greșești colorația, pierzi punctul eliminatoriu.',
+    xtra: 'Presupus: fișa e cea oficială a disciplinei; pentru M2 nu am găsit una nouă. Materialul de LP scrie «scoarța cerebrală» și «impregnație argentică» și are 2 lame; tematica scrie «creier» și «impregnație Golgi» și are 3 (și neuronul în impregnație).',
     beatDur: 6,
   },
   // ---------------- LAMA 1 · NEURON PIRAMIDAL HE ----------------
@@ -87,13 +87,13 @@ const S = [
     beatDur: 7,
   },
   {
-    scene: 'ddPair', sceneOpts: { a: 'he', b: 'ag', l: 'neuron piramidal HE (lama ta)', r: 'neuron piramidal Golgi (lama 2)' }, kick: 'Lama 1 · Diagnostic diferențial', title: 'Neuron piramidal HE vs. Golgi: 1 asemănare, 3 diferențe',
-    hud: ['stânga: HE', 'dreapta: Golgi'], anim: false, spec: 'Două câmpuri fixe față în față; criteriul punctului se încercuiește.',
+    scene: 'ddPair', sceneOpts: { a: 'he', b: 'ag', l: 'neuron piramidal HE (lama ta)', r: 'neuron piramidal în impregnație (lama 2)' }, kick: 'Lama 1 · Diagnostic diferențial', title: 'Neuron piramidal: HE vs. impregnație argentică, 1 asemănare, 3 diferențe',
+    hud: ['stânga: HE', 'dreapta: impregnație argentică'], anim: false, spec: 'Două câmpuri fixe față în față; criteriul punctului se încercuiește.',
     points: [
       { h: 'Asemănarea', d: ['aceeași celulă: **neuronul piramidal din scoarța cerebrală**, pericarion triunghiular, vârful spre suprafață'] },
-      { h: 'Citoplasma', d: ['HE: !!eozinofilă!!', 'Golgi: **neagră**'] },
-      { h: 'Nucleul', d: ['HE: **rotund**, vizibil', 'Golgi: celula e toată neagră'] },
-      { h: 'Prelungirile', d: ['HE: pornesc din pericarion, **necolorate în negru**', 'Golgi: !!colorate în negru, ca și celula!!'] },
+      { h: 'Citoplasma', d: ['HE: !!eozinofilă!!', 'impregnație: **neagră**'] },
+      { h: 'Nucleul', d: ['HE: **rotund**, vizibil', 'impregnație: celula e toată neagră'] },
+      { h: 'Prelungirile', d: ['HE: pornesc din pericarion, **necolorate în negru**', 'impregnație: !!colorate în negru, ca și celula!!'] },
     ],
     xtra: 'Diferența de nucleu e dedusă: LP-ul scrie doar că impregnațiile colorează celula și prelungirile în negru.',
     beatDur: 8,
@@ -105,7 +105,7 @@ const S = [
       { tm: 'Recunoașterea', at: '0:00–0:20', tx: 'Preparatul este o secțiune prin !!scoarța cerebrală!! (în tematică: creier), colorată !!hematoxilină-eozină!!, pe care studiez **neuronul piramidal**.' },
       { tm: 'Ob. mic', at: '0:20–0:50', tx: 'La suprafață observ **meningele**: arahnoida și pia mater; dedesubt, **scoarța cerebrală**, în care identific **celula piramidală**.' },
       { tm: 'Ob. mare', at: '0:50–1:50', tx: 'Neuronul are **pericarionul de formă triunghiulară**, cu **citoplasmă eozinofilă** și **nucleu rotund**. Din **vârfurile triunghiului** pleacă una sau mai multe **dendrite**, bogat ramificate, care formează arborele dendritic, iar din **mijlocul bazei** pleacă **un axon**. Celula e așezată cu !!vârful spre suprafața scoarței!! și baza spre profunzimea ei.' },
-      { tm: 'DD', at: '1:50–2:40', tx: 'Îl diferențiez de **neuronul piramidal din scoarța cerebrală, în impregnație Golgi**. Asemănare: aceeași celulă, cu pericarion triunghiular. Diferențe: **citoplasma** (eozinofilă vs. neagră), **nucleul** (rotund, vizibil vs. celula toată neagră), **prelungirile** (necolorate în negru vs. negre, ca și celula).' },
+      { tm: 'DD', at: '1:50–2:40', tx: 'Îl diferențiez de **neuronul piramidal din scoarța cerebrală, în impregnație argentică** (în tematică: impregnație Golgi). Asemănare: aceeași celulă, cu pericarion triunghiular. Diferențe: **citoplasma** (eozinofilă vs. neagră), **nucleul** (rotund, vizibil vs. celula toată neagră), **prelungirile** (necolorate în negru vs. negre, ca și celula).' },
       { tm: 'Concluzia', at: '2:40–2:50', tx: 'Deci: **neuron piramidal, scoarța cerebrală** (în tematică: creier), **colorație HE**.' },
     ],
     durs: [8, 10, 22, 18, 4],
@@ -139,7 +139,7 @@ const S = [
   // ---------------- LAMA 2 · NEURON PIRAMIDAL GOLGI ----------------
   {
     scene: 'agRec', kick: 'Lama 2 · Neuron piramidal · ' + T2, title: 'Celule negre, triunghiulare, cu vârful spre suprafață',
-    hud: ['Lama 2 din 3', '<b>impregnație Golgi</b>'], anim: false, spec: 'Câmp fix: fond deschis, galben-bej, cu neuroni piramidali negri, cu prelungiri lungi; structura punctului se încercuiește; pe punctul 3, o săgeată spre suprafață.',
+    hud: ['Lama 2 din 3', '<b>impregnație argentică</b>'], anim: false, spec: 'Câmp fix: fond deschis, galben-bej, cu neuroni piramidali negri, cu prelungiri lungi; structura punctului se încercuiește; pe punctul 3, o săgeată spre suprafață.',
     points: [
       { h: 'Impregnația argentică', d: ['celula și prelungirile apar !!negre!!'] },
       { h: 'Pericarionul', d: ['**triunghiular**'] },
@@ -150,17 +150,17 @@ const S = [
   },
   {
     scene: 'agMare', kick: 'Lama 2 · Ob. mare · ' + T2, title: 'Dendrite din vârfuri, un singur axon din mijlocul bazei',
-    hud: ['impregnație Golgi · ob. mare'], anim: false, spec: 'Un neuron piramidal negru mare: pericarion triunghiular, dendrita din vârf urcă și se ramifică, dendrite din colțurile bazei coboară lateral, un axon subțire coboară drept din mijlocul bazei; structura punctului se încercuiește.',
+    hud: ['impregnație argentică · ob. mare'], anim: false, spec: 'Un neuron piramidal negru mare: pericarion triunghiular, dendrita din vârf urcă și se ramifică, dendrite din colțurile bazei coboară lateral, un axon subțire coboară drept din mijlocul bazei; structura punctului se încercuiește.',
     points: [
       { h: 'Pericarionul', d: ['!!formă triunghiulară!!'] },
-      { h: 'Dendrita din vârf', d: ['din **vârful** îndreptat spre suprafață pleacă o dendrită bogat ramificată: **arbore dendritic**'] },
-      { h: 'Dendritele din celelalte vârfuri', d: ['din **colțurile bazei**, bogat ramificate'] },
+      { h: 'Dendrita din vârf (principală)', d: ['din **vârful** îndreptat spre suprafață pleacă o dendrită bogat ramificată: **arbore dendritic**'] },
+      { h: 'Dendritele din celelalte vârfuri (secundare)', d: ['din **colțurile bazei**, bogat ramificate'] },
       { h: 'Axonul', d: ['!!un singur axon, din mijlocul bazei!!'] },
     ],
     beatDur: 7,
   },
   {
-    scene: 'agWhy', kick: 'Lama 2 · De ce arată așa?', title: 'Aceeași celulă: HE arată pericarionul, argintul o umple de negru',
+    scene: 'agWhy', kick: 'Lama 2 · De ce arată așa?', title: 'Același tip de celulă: în HE vezi pericarionul, în impregnație toată celula e neagră',
     hud: ['HE · impregnație argentică'], anim: false,
     spec: 'Desen fix, două câmpuri alăturate cu aceeași celulă: stânga în HE (pericarionul eozinofil și nucleul rotund), dreapta în impregnație argentică (celula și prelungirile negre). Câmpul punctului se încercuiește.',
     points: [
@@ -171,52 +171,54 @@ const S = [
     beatDur: 7.5,
   },
   {
-    scene: 'ddPair', sceneOpts: { a: 'ag', b: 'as', l: 'neuron piramidal Golgi (lama ta)', r: 'astrocit protoplasmatic (lama 3)' }, kick: 'Lama 2 · Diagnostic diferențial', title: 'Neuron piramidal vs. astrocit, ambele în argint: 1 asemănare, 3 diferențe',
+    scene: 'ddPair', sceneOpts: { a: 'ag', b: 'as', l: 'neuron piramidal în impregnație (lama ta)', r: 'astrocit protoplasmatic (lama 3)' }, kick: 'Lama 2 · Diagnostic diferențial', title: 'Neuron piramidal vs. astrocit, ambele în argint: 1 asemănare, 3 diferențe',
     hud: ['stânga: neuron', 'dreapta: astrocit'], anim: false, spec: 'Două câmpuri fixe față în față; criteriul punctului se încercuiește.',
     points: [
       { h: 'Asemănarea', d: ['ambele: **impregnație argentică**, scoarța cerebrală, celule **negre** cu prelungiri'] },
       { h: 'Corpul celular', d: ['neuron: **pericarion triunghiular**', 'astrocit: !!corp foarte mic!!'] },
-      { h: 'Prelungirile', d: ['neuron: dendrite bogat ramificate din vârfuri + !!un singur axon!!', 'astrocit: **foarte multe prelungiri scurte, groase**, bogat ramificate, cu asperități'] },
+      { h: 'Prelungirile', d: ['neuron: dendrite bogat ramificate din vârfuri + !!un singur axon!!', 'astrocit: **foarte multe prelungiri scurte, groase**, bogat ramificate, uneori cu asperități'] },
       { h: 'Așezarea', d: ['neuron: !!vârful spre suprafața scoarței!!', 'astrocit: **în jurul neuronilor piramidali**'] },
     ],
     beatDur: 8,
   },
   {
-    scene: 'script', sceneOpts: { f: 'ag' }, layout: 'script', kick: 'Lama 2 · La OSPE · ' + T2, title: 'Ce spui cu voce tare: neuronul piramidal Golgi',
+    scene: 'script', sceneOpts: { f: 'ag' }, layout: 'script', kick: 'Lama 2 · La OSPE · ' + T2, title: 'Ce spui cu voce tare: neuronul piramidal în impregnație argentică',
     hud: ['script de 2–3 minute'], anim: false, spec: 'Câmpul desenat, fix, lângă scriptul cronometrat.',
     script: [
-      { tm: 'Recunoașterea', at: '0:00–0:20', tx: 'Preparatul este o secțiune prin !!scoarța cerebrală!!, colorată prin !!impregnație argentică!! (în tematică: impregnație Golgi), pe care studiez **neuronul piramidal**.' },
+      { tm: 'Recunoașterea', at: '0:00–0:20', tx: 'Preparatul este o secțiune prin !!scoarța cerebrală!! (în tematică: creier), colorată prin !!impregnație argentică!! (în tematică: impregnație Golgi), pe care studiez **neuronul piramidal**.' },
       { tm: 'Ob. mic', at: '0:20–0:45', tx: 'Impregnația argentică colorează **atât celula, cât și prelungirile ei, în negru**. Observ celule negre, triunghiulare, cu **vârful spre suprafața scoarței**.' },
       { tm: 'Ob. mare', at: '0:45–1:45', tx: 'Neuronul are **pericarionul triunghiular**. Din **vârfurile triunghiului** pleacă una sau mai multe **dendrite**, bogat ramificate, care formează **arborele dendritic**, iar din **mijlocul bazei** pleacă !!un singur axon!!. Celula e așezată cu vârful spre suprafața scoarței și baza spre profunzimea ei.' },
-      { tm: 'DD', at: '1:45–2:35', tx: 'Îl diferențiez de **astrocitul protoplasmatic din scoarța cerebrală**, tot în impregnație argentică. Asemănare: ambele sunt celule negre, cu prelungiri. Diferențe: **corpul** (pericarion triunghiular vs. corp foarte mic), **prelungirile** (dendrite + un axon vs. foarte multe prelungiri scurte, groase, cu asperități), **așezarea** (vârful spre suprafață vs. în jurul neuronilor).' },
+      { tm: 'DD', at: '1:45–2:35', tx: 'Îl diferențiez de **astrocitul protoplasmatic din scoarța cerebrală**, tot în impregnație argentică. Asemănare: ambele sunt celule negre, cu prelungiri. Diferențe: **corpul** (pericarion triunghiular vs. corp foarte mic), **prelungirile** (dendrite + un axon vs. foarte multe prelungiri scurte, groase, uneori cu asperități), **așezarea** (vârful spre suprafață vs. în jurul neuronilor).' },
       { tm: 'Concluzia', at: '2:35–2:45', tx: 'Deci: **neuron piramidal, scoarța cerebrală, impregnație argentică** (în tematică: impregnație Golgi).' },
     ],
     durs: [8, 9, 22, 18, 4],
   },
   {
     scene: 'atlas', sceneOpts: { img: 'ag1', W: 1600, H: 916, marks: [
-      { x: 800, y: 365, rx: 40, lab: 'pericarion triunghiular', lx: 1040, ly: 447 },
-      { x: 680, y: 560, rx: 40, lab: 'pericarion triunghiular', lx: 680, ly: 642 },
-      { x: 1095, y: 660, rx: 40, lab: 'pericarion triunghiular', lx: 1095, ly: 742 },
+      { x: 800, y: 551, rx: 40, lab: 'pericarion triunghiular', lx: 800, ly: 633 },
+      { x: 1312, y: 185, rx: 40, lab: 'pericarion triunghiular', lx: 1312, ly: 267 },
+      { x: 505, y: 256, rx: 40, lab: 'pericarion triunghiular', lx: 505, ly: 338 },
     ] },
     kick: 'Lama 2 · Pe lama reală · Impregnație argentică', title: 'Neuroni piramidali pe lamă: triunghiuri negre, cu prelungiri',
-    hud: ['poză reală'], anim: false, spec: 'Poza reală (LP 2 oficial), fixă, cu 3 cercuri aprinse pe rând.',
+    hud: ['poză reală'], anim: false, spec: 'Poza reală (LP 2 oficial, în orientarea din LP), fixă, cu 3 cercuri aprinse pe rând, pe cei trei neuroni arătați de săgețile disciplinei.',
     points: [
-      { h: 'Pericarion', d: ['!!triunghiular!!, vârful spre suprafața scoarței (în poza asta, în jos)'] },
+      { h: 'Pericarion', d: ['!!triunghiular!!, vârful spre suprafața scoarței'] },
       { h: 'Pericarion', d: ['din vârf pleacă dendrita'] },
       { h: 'Pericarion', d: ['negru, cu prelungiri'] },
     ],
   },
   {
     scene: 'atlas', sceneOpts: { img: 'ag2', W: 1600, H: 916, marks: [
-      { x: 1080, y: 378, rx: 32, lab: 'pericarion', lx: 1080, ly: 515 },
-      { x: 1065, y: 455, rx: 30, ry: 45, lab: 'dendrita din vârf', lx: 1065, ly: 620 },
+      { x: 1156, y: 325, rx: 32, lab: 'pericarion', lx: 1010, ly: 325 },
+      { x: 1160, y: 232, rx: 25, ry: 50, lab: 'dendrita din vârf', lx: 1330, ly: 232 },
+      { x: 1182, y: 382, rx: 22, lab: 'axon', lx: 1290, ly: 400 },
     ] },
-    kick: 'Lama 2 · Pe lama reală · Impregnație argentică', title: 'Pericarionul și dendrita din vârf, pe micrografie',
-    hud: ['poză reală'], anim: false, spec: 'Poza reală (LP 2 oficial), fixă, cu 2 cercuri aprinse pe rând (axonul nu se vede sigur în poza asta).',
+    kick: 'Lama 2 · Pe lama reală · Impregnație argentică', title: 'Pericarionul, dendrita din vârf și axonul, pe micrografie',
+    hud: ['poză reală'], anim: false, spec: 'Poza reală (LP 2 oficial), fixă, cu 3 cercuri aprinse pe rând, pe neuronul arătat de săgețile disciplinei.',
     points: [
       { h: 'Pericarion', d: ['**triunghiular**, negru'] },
-      { h: 'Dendrita', d: ['!!pleacă din vârful triunghiului!!, ramificată'] },
+      { h: 'Dendrita', d: ['!!pleacă din vârful triunghiului!!'] },
+      { h: 'Axon', d: ['!!din mijlocul bazei!!, unul singur'] },
     ],
   },
   {
@@ -269,12 +271,12 @@ const S = [
     beatDur: 6.5,
   },
   {
-    scene: 'ddPair', sceneOpts: { a: 'as', b: 'ag', l: 'astrocit protoplasmatic (lama ta)', r: 'neuron piramidal Golgi (lama 2)' }, kick: 'Lama 3 · Diagnostic diferențial', title: 'Astrocit vs. neuron piramidal, ambele în argint: 1 asemănare, 3 diferențe',
+    scene: 'ddPair', sceneOpts: { a: 'as', b: 'ag', l: 'astrocit protoplasmatic (lama ta)', r: 'neuron piramidal în impregnație (lama 2)' }, kick: 'Lama 3 · Diagnostic diferențial', title: 'Astrocit vs. neuron piramidal, ambele în argint: 1 asemănare, 3 diferențe',
     hud: ['stânga: astrocit', 'dreapta: neuron'], anim: false, spec: 'Două câmpuri fixe față în față; criteriul punctului se încercuiește.',
     points: [
       { h: 'Asemănarea', d: ['ambele: **impregnație argentică**, scoarța cerebrală, celule **negre** cu prelungiri'] },
       { h: 'Corpul celular', d: ['astrocit: !!corp foarte mic!!', 'neuron: **pericarion triunghiular**'] },
-      { h: 'Prelungirile', d: ['astrocit: !!foarte multe, scurte, groase!!, bogat ramificate, cu asperități', 'neuron: **dendrite** din vârfuri + **un singur axon** din mijlocul bazei'] },
+      { h: 'Prelungirile', d: ['astrocit: !!foarte multe, scurte, groase!!, bogat ramificate, uneori cu asperități', 'neuron: **dendrite** din vârfuri + **un singur axon** din mijlocul bazei'] },
       { h: 'Așezarea', d: ['astrocit: **în jurul neuronilor piramidali**', 'neuron: **vârful spre suprafața scoarței**'] },
     ],
     beatDur: 8,
@@ -283,10 +285,10 @@ const S = [
     scene: 'script', sceneOpts: { f: 'as' }, layout: 'script', kick: 'Lama 3 · La OSPE · ' + T3, title: 'Ce spui cu voce tare: astrocitul protoplasmatic',
     hud: ['script de 2–3 minute'], anim: false, spec: 'Câmpul desenat, fix, lângă scriptul cronometrat.',
     script: [
-      { tm: 'Recunoașterea', at: '0:00–0:20', tx: 'Preparatul este o secțiune prin !!scoarța cerebrală!!, colorată prin !!impregnație argentică!! (în tematică: impregnație Golgi), pe care studiez **astrocitul protoplasmatic**, o celulă glială.' },
+      { tm: 'Recunoașterea', at: '0:00–0:20', tx: 'Preparatul este o secțiune prin !!scoarța cerebrală!! (în tematică: creier), colorată prin !!impregnație argentică!! (în tematică: impregnație Golgi), pe care studiez **astrocitul protoplasmatic**, o celulă glială.' },
       { tm: 'Ob. mic', at: '0:20–0:50', tx: 'Celulele gliale se pun în evidență prin **impregnații cu săruri de argint sau aur**; fiind vorba de o impregnație argentică, celulele apar **negre**. Astrocitul protoplasmatic îl caut **în jurul neuronilor piramidali** din scoarța cerebrală.' },
       { tm: 'Ob. mare', at: '0:50–1:40', tx: 'Astrocitul protoplasmatic apare ca o celulă cu un **corp foarte mic**, cu **foarte multe prelungiri scurte, groase și bogat ramificate**, ca o stea de mare; uneori, pe suprafața prelungirilor sunt prezente **asperități**. Se găsește în **substanța cenușie**.' },
-      { tm: 'DD', at: '1:40–2:30', tx: 'Îl diferențiez de **neuronul piramidal din scoarța cerebrală, în impregnație Golgi**. Asemănare: ambele sunt celule negre, cu prelungiri. Diferențe: **corpul** (foarte mic vs. pericarion triunghiular), **prelungirile** (foarte multe, scurte, groase vs. dendrite din vârfuri și un singur axon), **așezarea** (în jurul neuronilor vs. cu vârful spre suprafața scoarței).' },
+      { tm: 'DD', at: '1:40–2:30', tx: 'Îl diferențiez de **neuronul piramidal din scoarța cerebrală, în impregnație argentică** (în tematică: impregnație Golgi). Asemănare: ambele sunt celule negre, cu prelungiri. Diferențe: **corpul** (foarte mic vs. pericarion triunghiular), **prelungirile** (foarte multe, scurte, groase vs. dendrite din vârfuri și un singur axon), **așezarea** (în jurul neuronilor vs. cu vârful spre suprafața scoarței).' },
       { tm: 'Concluzia', at: '2:30–2:40', tx: 'Deci: **astrocit protoplasmatic, scoarța cerebrală, impregnație argentică** (în tematică: impregnație Golgi).' },
     ],
     durs: [8, 12, 18, 18, 4],
@@ -302,13 +304,13 @@ const S = [
     points: [
       { h: 'Astrocit', d: ['**negru**, mic'] },
       { h: 'Astrocit', d: ['!!multe prelungiri!!'] },
-      { h: 'Astrocit', d: ['printre neuroni'] },
+      { h: 'Astrocit', d: ['aspect de **stea de mare**'] },
     ],
   },
   {
     scene: 'atlas', sceneOpts: { img: 'astro2', W: 1600, H: 916, marks: [
       { x: 482, y: 354, rx: 95, lab: 'corp mic + prelungiri scurte, groase', lx: 482, ly: 656 },
-      { x: 799, y: 371, rx: 85, lab: 'astrocit protoplasmatic', lx: 959, ly: 481 },
+      { x: 815, y: 420, rx: 85, lab: 'astrocit protoplasmatic', lx: 990, ly: 520 },
       { x: 585, y: 575, rx: 95, lab: 'astrocit protoplasmatic', lx: 585, ly: 767 },
     ] },
     kick: 'Lama 3 · Pe lama reală · Ob. mare', title: 'La ob. mare: corp mic, prelungiri scurte și groase',
@@ -340,12 +342,12 @@ const S = [
     table: {
       head: ['Lama', 'Ob. mic', 'Ob. mare', 'DD'],
       rows: [
-        ['Neuron piramidal · **HE** · scoarța cerebrală', 'meninge + scoarță; identifici celula piramidală', '!!pericarion triunghiular, eozinofil, nucleu rotund!!; vârful spre suprafață', 'neuron piramidal Golgi (lama 2)'],
-        ['Neuron piramidal · **Golgi** · scoarța cerebrală', 'celule **negre**, triunghiulare', 'dendrite din vârfuri + !!un singur axon din mijlocul bazei!!', 'astrocit protoplasmatic (lama 3)'],
-        ['Astrocit protoplasmatic · **argentic** · scoarța cerebrală', 'în jurul neuronilor piramidali', '!!corp foarte mic, prelungiri scurte, groase, ramificate!!, asperități', 'neuron piramidal Golgi (lama 2)'],
+        ['Neuron piramidal · **HE** · scoarța cerebrală', 'meninge + scoarță; identifici celula piramidală', '!!pericarion triunghiular, eozinofil, nucleu rotund!!; vârful spre suprafață', 'neuron piramidal în impregnație argentică (lama 2)'],
+        ['Neuron piramidal · **impregnație argentică** · scoarța cerebrală', 'celule **negre**, triunghiulare', 'dendrite din vârfuri + !!un singur axon din mijlocul bazei!!', 'astrocit protoplasmatic (lama 3)'],
+        ['Astrocit protoplasmatic · **argentic** · scoarța cerebrală', 'în jurul neuronilor piramidali', '!!corp foarte mic, prelungiri scurte, groase, ramificate!!, uneori asperități', 'neuron piramidal în impregnație argentică (lama 2)'],
       ],
     },
-    warn: 'Capcane: **colorația** e punctul eliminatoriu: același neuron piramidal e și în HE, și în Golgi. **Axonul pleacă din mijlocul bazei**, nu din vârf. Astrocitul **protoplasmatic** e în substanța **cenușie**; cel **fibros**, în substanța albă.',
+    warn: 'Capcane: **colorația** e punctul eliminatoriu: același neuron piramidal e și în HE, și în impregnație argentică. **Axonul pleacă din mijlocul bazei**, nu din vârf. Astrocitul **protoplasmatic** e în substanța **cenușie**; cel **fibros**, în substanța albă.',
     beatDur: 6,
   },
   {
@@ -354,9 +356,9 @@ const S = [
     hud: ['conspect · fundal alb'], anim: false, spec: 'Pagina de conspect, fixă: textul sus și cele trei lame desenate simplu, cu legendă numerotată.',
     points: [
       { h: 'Textul (sub 100 de cuvinte)', d: ['îl copiezi sus, pe pagină'] },
-      { h: 'Cele trei desene', d: ['!!neuron piramidal HE, neuron piramidal Golgi, astrocit!!, cu liniile spre numere și legenda alături, ca să le recunoști pe lamă'] },
+      { h: 'Cele trei desene', d: ['!!neuron piramidal HE, neuron piramidal în impregnație, astrocit!!, cu liniile spre numere și legenda alături, ca să le recunoști pe lamă'] },
     ],
-    why: 'Pagina se poate printa: PDF-ul cu conspectul e în același folder cu deck-ul.',
+    why: 'Pagina se poate printa: PDF-ul cu conspectul e lângă deck, pe site.',
     beatDur: 6,
   },
 ];
@@ -364,11 +366,11 @@ const S = [
 const P = (img, cap) => ({ img, cap });
 const INS = {
   heRec: [P('z_scoarta_0', 'Arahnoida pe lamă'), P('z_scoarta_1', 'Pia mater pe lamă'), P('z_scoarta_2', 'Scoarța cerebrală pe lamă'), P('z_hepir_1', 'Celulă piramidală pe lamă')],
-  heMare: [P('z_hepir_1', 'Pericarion triunghiular în HE'), P('z_hepir_0', 'Nucleu rotund în HE'), P('z_golgi_1', 'Dendrite (în argint)'), P('z_golgi_3', 'Axon (în argint)'), P('hepir', 'Vârful spre suprafață')],
+  heMare: [P('z_hepir_1', 'Pericarion triunghiular în HE'), P('z_hepir_0', 'Neuroni piramidali în HE'), P('z_golgi_1', 'Dendrite (în argint)'), P('z_golgi_3', 'Axon (în argint)'), P('hepir', 'Vârful spre suprafață')],
   agRec: [P('z_ag1_0', 'Neuron negru pe lamă'), P('z_ag1_1', 'Pericarion triunghiular'), P('z_ag1_2', 'Vârful spre suprafață')],
   agMare: [P('z_golgi_0', 'Pericarion pe lamă'), P('z_golgi_1', 'Dendrita din vârf'), P('z_golgi_2', 'Dendrită din colțul bazei'), P('z_golgi_3', 'Axonul pe lamă')],
-  agWhy: [P('z_hepir_1', 'Același neuron în HE'), P('z_ag1_0', 'Același neuron în argint'), P('golgi', 'Prelungirile întregi')],
-  asRec: [P('z_astro_0', 'Astrocit negru pe lamă'), P('astro', 'Neuron piramidal printre astrocite'), P('z_astro_1', 'Astrocit printre neuroni')],
+  agWhy: [P('z_hepir_1', 'Neuron piramidal în HE'), P('z_ag1_0', 'Neuron piramidal în argint'), P('golgi', 'Prelungirile întregi')],
+  asRec: [P('z_astro_0', 'Astrocit negru pe lamă'), P('astro', 'Astrocite pe lamă, la ob. mic'), P('z_astro_1', 'Astrocit pe lamă')],
   asMare: [P('z_astro2_0', 'Corp foarte mic'), P('z_astro2_1', 'Foarte multe prelungiri'), P('z_astro2_2', 'Prelungiri scurte, groase'), P('z_astro3_0', 'Asperități pe lamă')],
 };
 S.forEach((s) => { if (INS[s.scene]) s.insets = INS[s.scene]; });
@@ -406,28 +408,28 @@ export const NIVELE = [
       I('Ob. mare', 'dendritele: din vârfurile triunghiului, una sau mai multe, bogat ramificate (arbore dendritic)', 'heMare'),
       I('Ob. mare', 'axonul: unul, din mijlocul bazei', 'heMare'),
       I('Ob. mare', 'orientarea celulei: vârful spre suprafața scoarței, baza spre profunzimea ei', 'heMare'),
-      I('DD', 'lama de comparat cu neuronul în HE: neuronul piramidal din scoarța cerebrală, în impregnație Golgi', 'script-he'),
-      I('DD', 'asemănarea HE – Golgi: aceeași celulă, cu pericarion triunghiular, vârful spre suprafață', 'dd-he'),
-      I('DD', 'diferența de citoplasmă: HE eozinofilă, Golgi neagră', 'dd-he'),
-      I('DD', 'diferența de nucleu: HE rotund, vizibil; Golgi, celula toată neagră', 'dd-he'),
-      I('DD', 'diferența de prelungiri: HE necolorate în negru; Golgi negre, ca și celula', 'dd-he'),
+      I('DD', 'lama de comparat cu neuronul în HE: neuronul piramidal din scoarța cerebrală, în impregnație argentică (în tematică: impregnație Golgi)', 'script-he'),
+      I('DD', 'asemănarea HE – impregnație: aceeași celulă, cu pericarion triunghiular, vârful spre suprafață', 'dd-he'),
+      I('DD', 'diferența de citoplasmă: HE eozinofilă; în impregnație, neagră', 'dd-he'),
+      I('DD', 'diferența de nucleu: HE rotund, vizibil; în impregnație, celula toată neagră', 'dd-he'),
+      I('DD', 'diferența de prelungiri: HE necolorate în negru; în impregnație, negre, ca și celula', 'dd-he'),
     ]),
   },
   {
-    id: 'piramidal-golgi', titlu: 'Neuronul piramidal în impregnație Golgi', minute: 15,
+    id: 'piramidal-golgi', titlu: 'Neuronul piramidal în impregnație argentică', minute: 15,
     slides: sl('agRec', 'agMare', 'agWhy', 'at-ag1', 'at-ag2', 'at-golgi', 'dd-ag', 'script-ag'),
     statie: statie('at-golgi', [
-      I('Recunoașterea', 'neuron piramidal, scoarța cerebrală, impregnație argentică (în tematică: impregnație Golgi)', 'script-ag', { elim: true }),
+      I('Recunoașterea', 'neuron piramidal, scoarța cerebrală (în tematică: creier), impregnație argentică (în tematică: impregnație Golgi)', 'script-ag', { elim: true }),
       I('Ob. mic', 'impregnația argentică colorează atât celula, cât și prelungirile ei, în negru', 'script-ag'),
       I('Ob. mic', 'orientarea: vârful spre suprafața scoarței, baza spre profunzime', 'agRec'),
       I('Ob. mare', 'pericarionul la ob. mare: formă triunghiulară', 'agMare'),
       I('Ob. mare', 'dendrita din vârf: pleacă din vârful îndreptat spre suprafață, bogat ramificată (arbore dendritic)', 'agMare'),
       I('Ob. mare', 'dendrite și din colțurile bazei, bogat ramificate', 'agMare'),
       I('Ob. mare', 'axonul: un singur axon, din mijlocul bazei', 'agMare'),
-      I('DD', 'lama de comparat cu neuronul Golgi: astrocitul protoplasmatic din scoarța cerebrală, în impregnație argentică', 'script-ag'),
+      I('DD', 'lama de comparat cu neuronul în impregnație: astrocitul protoplasmatic din scoarța cerebrală, în impregnație argentică', 'script-ag'),
       I('DD', 'asemănarea neuron – astrocit: impregnație argentică, celule negre cu prelungiri', 'dd-ag'),
       I('DD', 'diferența de corp celular: neuron, pericarion triunghiular; astrocit, corp foarte mic', 'dd-ag'),
-      I('DD', 'diferența de prelungiri: neuron, dendrite din vârfuri și un singur axon; astrocit, foarte multe, scurte, groase, cu asperități', 'dd-ag'),
+      I('DD', 'diferența de prelungiri: neuron, dendrite din vârfuri și un singur axon; astrocit, foarte multe, scurte, groase, uneori cu asperități', 'dd-ag'),
       I('DD', 'diferența de așezare: neuron, vârful spre suprafața scoarței; astrocit, în jurul neuronilor piramidali', 'dd-ag'),
     ]),
   },
@@ -435,7 +437,7 @@ export const NIVELE = [
     id: 'astrocit', titlu: 'Astrocitul protoplasmatic', minute: 15,
     slides: sl('asRec', 'asMare', 'gliaWhere', 'at-astro', 'at-astro2', 'at-astro3', 'dd-as', 'script-as'),
     statie: statie('at-astro2', [
-      I('Recunoașterea', 'astrocit protoplasmatic, scoarța cerebrală, impregnație argentică (în tematică: impregnație Golgi)', 'script-as', { elim: true }),
+      I('Recunoașterea', 'astrocit protoplasmatic, scoarța cerebrală (în tematică: creier), impregnație argentică (în tematică: impregnație Golgi)', 'script-as', { elim: true }),
       I('Ob. mic', 'celulele gliale se pun în evidență prin impregnații cu săruri de argint sau aur', 'script-as'),
       I('Ob. mic', 'impregnație argentică: celulele apar colorate în negru', 'asRec'),
       I('Ob. mic', 'astrocitul protoplasmatic îl cauți în jurul neuronilor piramidali din scoarța cerebrală', 'asRec'),
@@ -445,7 +447,7 @@ export const NIVELE = [
       I('Ob. mare', 'aspectul astrocitului: stea de mare', 'asMare'),
       I('Ob. mare', 'uneori, asperități pe suprafața prelungirilor', 'asMare'),
       I('Ob. mare', 'astrocitul protoplasmatic stă în substanța cenușie (cel fibros, în substanța albă)', 'gliaWhere'),
-      I('DD', 'lama de comparat cu astrocitul: neuronul piramidal din scoarța cerebrală, în impregnație Golgi', 'script-as'),
+      I('DD', 'lama de comparat cu astrocitul: neuronul piramidal din scoarța cerebrală, în impregnație argentică (în tematică: impregnație Golgi)', 'script-as'),
       I('DD', 'asemănarea astrocit – neuron: impregnație argentică, celule negre cu prelungiri', 'dd-as'),
       I('DD', 'diferența de corp celular: astrocit, corp foarte mic; neuron, pericarion triunghiular', 'dd-as'),
       I('DD', 'diferența de prelungiri: astrocit, foarte multe, scurte, groase; neuron, dendrite din vârfuri și un singur axon', 'dd-as'),
