@@ -851,6 +851,61 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fiziopat-lp01-anim",
+      "subj": "fiziopat",
+      "tip": "lp",
+      "modul": 2,
+      "title": "LP 1 · Miastenia gravis. Distrofia musculară Duchenne",
+      "sub": "miastenia gravis: definiția și formele, placa motorie, cele trei atacuri ale anticorpilor, de ce slăbiciunea e fluctuantă, diagnosticul diferențial și cele două crize; distrofia Duchenne: gena și distrofina, cele 5 etape ale mecanismului, semnele, diagnosticul diferențial pe mecanism; cele 2 cazuri clinice · un nivel pe temă, cu subiectul lui la final · runda de stații în loc de recapitulare",
+      "slides": 41,
+      "path": "lp/fiziopat-lp01-anim/index.html",
+      "added": "2026-12-23",
+      "updated": "2026-12-23",
+      "ord": 10,
+      "nivele": {
+        "id": "fiziopat-lp01",
+        "path": "lp/fiziopat-lp01-anim/index.html",
+        "lista": [
+          [
+            "mg-baza",
+            "Miastenia: ce este",
+            13,
+            12
+          ],
+          [
+            "mg-mecanism",
+            "Miastenia: mecanismul",
+            13,
+            12
+          ],
+          [
+            "mg-diagnostic",
+            "Miastenia: diagnosticul",
+            14,
+            12
+          ],
+          [
+            "dmd-baza",
+            "Duchenne: gena și distrofina",
+            10,
+            13
+          ],
+          [
+            "dmd-mecanism",
+            "Duchenne: mecanismul",
+            12,
+            15
+          ],
+          [
+            "dmd-diagnostic",
+            "Duchenne: diagnosticul",
+            15,
+            14
+          ]
+        ]
+      }
     }
   ]
 }

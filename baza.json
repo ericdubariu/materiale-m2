@@ -89,17 +89,27 @@
  "fiziopat": {
   "lp": {
    "surse": [
-    "Cele 3 prezentări oficiale de LP ale disciplinei pentru Modulul 2 și cele 6 cazuri clinice",
-    "Tematica și regulamentul disciplinei"
+    "Prezentările oficiale de LP ale disciplinei pentru Modulul 2 (3 lucrări) și cele 6 cazuri clinice",
+    "Tematica și regulamentul disciplinei",
+    "Lista de subiecte de la examenul practic din Modulul 1 (doar pentru forma subiectelor)"
    ],
-   "adancime": "La 22.12.2026 au fost citite integral doar regulamentul și tematica. Prezentările de LP nu au fost încă citite în adâncime și pe site nu există încă materiale de Fiziopatologie pentru acest modul.",
-   "data": "2026-12-22",
+   "adancime": [
+    "LP 1 (miastenia gravis, distrofia musculară Duchenne), făcut pe 23.12.2026 direct pe niveluri: prezentarea oficială (35 de slide-uri) și cele două cazuri clinice citite integral, text și pagină cu pagină. În material intră doar ce e în LP; epidemiologia și tratamentul sunt scurtate. Desenele sunt proprii, nu figurile din LP. Unde LP-ul se contrazice (de câte ori crește CK, vârsta la care se pierde mersul, vârsta decesului), pe slide e varianta de pe pagina temei, iar cealaltă e semnalată în chenar.",
+    "LP 2 și LP 3: încă necitite în adâncime; nu au materiale pe site.",
+    "Anunțurile disciplinei au fost citite ultima dată pe 22.12.2026."
+   ],
+   "verificare": [
+    "LP 1: verificare automată și un verificator separat de cel care l-a scris, cu prezentarea oficială și cazurile alături (fiecare tabel pe pagina din LP, cifrele, sensurile, noțiunile stațiilor, desenele privite pe foi și pe cadre). A găsit, între altele, două scheme legate altfel decât în LP, durate luate greșit din cazul clinic și definiția unei boli lipsă; au fost corectate. Nu există o a doua sursă a disciplinei (barem sau listă de subiecte) cu care să se compare."
+   ],
+   "data": "2026-12-23",
    "presupus": [
-    "Lista oficială de subiecte pentru examenul practic nu fusese publicată; forma examenului e presupusă după cea din Modulul 1."
+    "Lista oficială de subiecte pentru examenul practic nu era publicată: subiectele de la finalul nivelurilor sunt formulate după forma listei din Modulul 1 (definiție și forme, mecanism, diagnostic pozitiv și diferențial), iar noțiunile de bifat sunt luate din slide-urile LP-ului, nu dintr-un barem.",
+    "Forma examenului (scris, două subiecte) e cea din Modulul 1; regulamentul spune doar «format clasic, pe baza listei de subiecte».",
+    "Desenul semnului Gowers și cel al cadrului de citire ilustrează expresii din LP; LP-ul nu are figuri pentru ele."
    ]
   },
   "curs": {
-   "nota": "Pe site nu sunt materiale de curs la Fiziopatologie."
+   "nota": "Pe site nu sunt materiale de curs la Fiziopatologie. Cursurile disciplinei nu au fost citite."
   }
  },
  "genetica": {
