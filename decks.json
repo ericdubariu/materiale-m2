@@ -197,12 +197,48 @@
       "tip": "lp",
       "modul": 2,
       "title": "LP 6 · Arborele genealogic, ereditatea monogenică, ABO și Rh",
-      "sub": "Ancheta și simbolurile, AD, AR, XD, XR, legată de Y, Punnett și tabelele de segregare, Hardy-Weinberg, ABO (H, Bombay, secretor), paternitatea, Rh și boala hemolitică · exercițiile din caiet rezolvate · recapitularea pe sl. 27–31",
-      "slides": 31,
-      "path": "lp/genetica-lp06-anim/index.html",
+      "sub": "Ancheta și simbolurile arborelui, autozomal dominant și recesiv, dominant și recesiv legat de X, legat de Y, pătratul Punnett și tabelele de segregare, Hardy-Weinberg, ABO (H, Bombay, secretor), paternitatea, Rh și boala hemolitică · un nivel pe temă, cu o problemă de rezolvat cu voce tare la final · runda de stații în loc de recapitulare",
+      "slides": 28,
+      "path": "lp/genetica-lp06-nivele/index.html",
       "added": "2026-12-09",
-      "updated": "2026-12-10",
-      "ord": 33
+      "updated": "2026-12-23",
+      "ord": 33,
+      "nivele": {
+        "id": "genetica-lp06",
+        "path": "lp/genetica-lp06-nivele/index.html",
+        "lista": [
+          [
+            "arborele",
+            "Arborele genealogic",
+            12,
+            12
+          ],
+          [
+            "autozomal",
+            "Autozomal: AD și AR",
+            15,
+            10
+          ],
+          [
+            "legat-x",
+            "Legat de X: XR și XD",
+            15,
+            12
+          ],
+          [
+            "riscul",
+            "Riscul și Hardy-Weinberg",
+            10,
+            8
+          ],
+          [
+            "abo-rh",
+            "ABO, Rh, paternitatea",
+            15,
+            11
+          ]
+        ]
+      }
     },
     {
       "id": "genetica-recap-anim",
